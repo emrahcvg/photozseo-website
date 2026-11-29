@@ -5,7 +5,7 @@ const starter = PLANS[1];
 
 export const download: PageSet = {
   en: {
-    title: 'photoZseo for iPhone & iPad: SEO Product Photo app (App Store)',
+    title: 'photoZseo for iPhone & iPad: SEO Product Photo App',
     desc: `Download photoZseo: SEO Product Photo free on the App Store. Shoot product photos, resize them for ${APP.marketplaces} marketplaces, remove backgrounds and auto-fill SEO titles, descriptions and alt text. iOS 17+.`,
     crumb: 'iPhone & iPad app',
     kicker: 'Now on the App Store',
@@ -86,7 +86,7 @@ export const download: PageSet = {
     updatedLabel: 'Updated',
   },
   tr: {
-    title: 'iPhone ve iPad için photoZseo: SEO Product Photo uygulaması (App Store)',
+    title: 'iPhone ve iPad için photoZseo: SEO Product Photo',
     desc: `photoZseo: SEO Product Photo'yu App Store'dan ücretsiz indir. Ürün fotoğrafı çek, ${APP.marketplaces} pazaryerine göre boyutlandır, arka planı kaldır, SEO başlık, açıklama ve alt metni otomatik doldur. iOS 17+.`,
     crumb: 'iPhone ve iPad uygulaması',
     kicker: "App Store'da yayında",

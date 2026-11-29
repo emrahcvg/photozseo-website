@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'Rozszerzenie Chrome photoZseo – zdjęcia produktów dla marketplace',
+  title: 'Rozszerzenie Chrome photoZseo: zdjęcia na marketplace',
   desc: 'Darmowe rozszerzenie Chrome dla sprzedawców: zbieraj zdjęcia produktów, zmieniaj rozmiar pod Amazon, Etsy i Shopify, nazwy SEO, eksport do ZIP lub CSV.',
   crumb: 'Rozszerzenie Chrome',
   kicker: 'Rozszerzenie Chrome · Zacznij za darmo',

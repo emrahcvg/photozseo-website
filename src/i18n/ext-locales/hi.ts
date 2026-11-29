@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'photoZseo Chrome एक्सटेंशन — मार्केटप्लेस प्रोडक्ट इमेज रीसाइज़र',
+  title: 'photoZseo Chrome एक्सटेंशन — मार्केटप्लेस इमेज रीसाइज़र',
   desc: 'ऑनलाइन सेलर्स के लिए फ्री Chrome एक्सटेंशन: ब्राउज़ करते हुए प्रोडक्ट फोटो इकट्ठा करें, Amazon, Etsy, Shopify के इमेज साइज़ में रीसाइज़ करें, SEO नाम दें, ZIP या CSV एक्सपोर्ट करें।',
   crumb: 'Chrome एक्सटेंशन',
   kicker: 'Chrome एक्सटेंशन · फ्री में शुरू करें',

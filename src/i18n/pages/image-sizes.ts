@@ -15,7 +15,7 @@ const SRC = {
 
 export const imageSizes: PageSet = {
   en: {
-    title: 'Marketplace product image sizes 2026: Amazon, eBay, Etsy, Shopify, Walmart, Trendyol',
+    title: 'Marketplace Image Sizes 2026: Amazon, eBay, Etsy',
     desc: 'Product photo sizes, formats and background rules for Amazon, eBay, Etsy, Shopify, Walmart, Google Shopping, TikTok Shop, Trendyol and Hepsiburada, with links to each official seller guide.',
     crumb: 'Marketplace image sizes',
     kicker: 'Guide · Product photo specs',
@@ -96,7 +96,7 @@ export const imageSizes: PageSet = {
     updatedLabel: 'Checked',
   },
   tr: {
-    title: 'Pazaryeri ürün görseli ölçüleri 2026: Trendyol, Hepsiburada, Amazon, Etsy, eBay, Shopify',
+    title: 'Pazaryeri görsel ölçüleri 2026 | photoZseo',
     desc: 'Trendyol, Hepsiburada, Amazon, eBay, Etsy, Shopify, Walmart, Google Alışveriş ve TikTok Shop için ürün fotoğrafı ölçüleri, formatlar ve arka plan kuralları; her birinin resmî satıcı rehberine bağlantıyla.',
     crumb: 'Pazaryeri görsel ölçüleri',
     kicker: 'Rehber · Ürün fotoğrafı ölçüleri',

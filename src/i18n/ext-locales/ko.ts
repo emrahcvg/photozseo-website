@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'photoZseo Chrome 확장 프로그램 — 마켓플레이스 상품 이미지 리사이즈',
+  title: 'photoZseo Chrome 확장 프로그램 — 마켓 상품 이미지 리사이즈',
   desc: '온라인 셀러를 위한 무료 Chrome 확장 프로그램. 보고 있는 상품 이미지를 모아 Amazon, Etsy, Shopify 등 마켓플레이스 이미지 사이즈로 리사이즈하고 SEO 파일명으로 ZIP·CSV 내보내기.',
   crumb: 'Chrome 확장 프로그램',
   kicker: 'Chrome 확장 프로그램 · 무료로 시작',

@@ -30,7 +30,7 @@ export const meta: Record<Lang, PageMeta> = {
     defaultDesc: 'photoZseo turns iPhone product photos into marketplace-ready listings with AI SEO for Amazon, Shopify, Etsy, Trendyol and 40+ more marketplaces.',
   },
   tr: {
-    homeTitle: 'photoZseo — iPhone ve iPad için SEO Ürün Fotoğrafı Uygulaması',
+    homeTitle: 'photoZseo — iPhone/iPad SEO Ürün Fotoğrafı Uygulaması',
     homeDesc: 'Ürün fotoğraflarını 46 pazaryerine göre boyutlandıran, arka planı kaldıran ve SEO başlık, açıklama, alt metni dolduran ücretsiz iPhone ve iPad uygulaması.',
     a11yTitle: 'Erişilebilirlik Beyanı | photoZseo',
     a11yDesc: "photoZseo WCAG 2.1 AA'yı izler: VoiceOver, Dinamik Yazı, renk körlüğüne uygun paletler, RTL düzenler ve iPhone, iPad ile web'de klavye gezintisi.",

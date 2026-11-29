@@ -84,7 +84,7 @@ export const pricing: PageSet = {
     updatedLabel: 'Prices checked',
   },
   tr: {
-    title: 'photoZseo Fiyatları 2026: Ücretsiz, Starter, Pro ve Business planları',
+    title: 'photoZseo Fiyatları 2026: Ücretsiz, Starter, Pro, Business',
     desc: `photoZseo ücretsiz indirilir ve ücretsiz planı vardır. Ücretli planlar: Starter ${usd(starter.monthly!)}/ay, Pro ${usd(pro.monthly!)}/ay, Business ${usd(business.monthly!)}/ay. Yıllık planlar %40 daha ucuzdur ve ${TRIAL_DAYS} gün ücretsiz deneme içerir.`,
     crumb: 'Fiyatlar',
     kicker: 'Fiyatlar · iPhone ve iPad',

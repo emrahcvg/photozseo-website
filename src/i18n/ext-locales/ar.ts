@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'إضافة photoZseo لمتصفح Chrome — تغيير حجم صور المنتجات',
+  title: 'إضافة photoZseo لـ Chrome — تغيير حجم صور المنتج',
   desc: 'إضافة Chrome مجانية للبائعين: اجمع صور المنتجات أثناء التصفح، وغيّر حجمها لمقاسات Amazon وEtsy وShopify وTrendyol، وسمّها لتحسين SEO وصدّرها بصيغة ZIP أو CSV.',
   crumb: 'إضافة Chrome',
   kicker: 'إضافة Chrome · ابدأ مجانًا',

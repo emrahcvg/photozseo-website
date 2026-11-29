@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'photoZseo Chrome 扩展程序 — 电商平台商品图片尺寸调整',
+  title: 'photoZseo Chrome 扩展程序：电商平台图片尺寸调整',
   desc: '面向跨境卖家的免费Chrome扩展程序:浏览时收集商品图片,一键调整为亚马逊、Etsy、Shopify等平台图片尺寸,SEO命名,导出ZIP或CSV。',
   crumb: 'Chrome 扩展程序',
   kicker: 'Chrome 扩展程序 · 免费开始使用',

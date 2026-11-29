@@ -64,7 +64,7 @@ export const alternatives: PageSet = {
     updatedLabel: 'Updated',
   },
   tr: {
-    title: 'photoZseo alternatifleri: Photoroom, Canva, Pixelcut ve diğer ürün fotoğrafı uygulamaları',
+    title: 'photoZseo alternatifleri: Photoroom, Canva, Pixelcut',
     desc: 'photoZseo\'nun pazaryeri satıcıları için Photoroom, Pixelcut, Picsart, Canva ve Claid.ai ile karşılaştırması: arka plan kaldırma, pazaryeri ölçüleri, SEO metni ve CSV ilan dosyaları.',
     crumb: 'Alternatifler',
     kicker: 'Karşılaştırma',

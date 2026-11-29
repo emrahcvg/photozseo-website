@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'photoZseo Chrome 拡張機能 — マーケットプレイス商品画像リサイズ',
+  title: 'photoZseo Chrome拡張機能 — マーケット商品画像リサイズ',
   desc: '無料のChrome拡張機能。閲覧中の商品画像を集め、Amazon・Etsy・Shopify等の画像サイズに一括リサイズ。SEOファイル名でZIP・CSV出力。',
   crumb: 'Chrome 拡張機能',
   kicker: 'Chrome 拡張機能 · 無料で開始',

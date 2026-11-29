@@ -3,7 +3,7 @@ import { APP } from '../facts';
 
 export const about: PageSet = {
   en: {
-    title: 'About photoZseo: product photo and listing tools for online sellers',
+    title: 'About photoZseo: product photo and listing tools',
     desc: 'photoZseo makes product photo and listing tools for independent online sellers: an iPhone & iPad app and a Chrome extension.',
     crumb: 'About',
     kicker: 'About us',
@@ -61,7 +61,7 @@ export const about: PageSet = {
     updatedLabel: 'Updated',
   },
   tr: {
-    title: 'photoZseo hakkında: online satıcılar için ürün fotoğrafı ve ilan araçları',
+    title: 'photoZseo hakkında: online satıcılar için fotoğraf araçları',
     desc: "photoZseo, bağımsız online satıcılar için ürün fotoğrafı ve ilan araçları geliştirir: iPhone ve iPad uygulaması ve Chrome eklentisi.",
     crumb: 'Hakkında',
     kicker: 'Hakkımızda',

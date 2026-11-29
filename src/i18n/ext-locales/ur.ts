@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'photoZseo Chrome ایکسٹینشن — پروڈکٹ تصاویر کا سائز تبدیل کریں',
+  title: 'photoZseo Chrome ایکسٹینشن — مارکیٹ پلیس امیج ری سائزر',
   desc: 'فروخت کرنے والوں کے لیے مفت Chrome ایکسٹینشن: براؤزنگ میں پروڈکٹ تصاویر جمع کریں، Amazon، Etsy، Shopify، Trendyol کے سائز میں بدلیں، ZIP یا CSV بنائیں۔',
   crumb: 'Chrome ایکسٹینشن',
   kicker: 'Chrome ایکسٹینشن · مفت شروع کریں',

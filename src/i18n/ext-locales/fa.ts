@@ -1,7 +1,7 @@
 import type { ExtContent } from '../extension';
 
 const c: ExtContent = {
-  title: 'افزونه Chrome برای تغییر اندازه عکس محصول — photoZseo',
+  title: 'افزونه Chrome برای تغییر اندازه عکس — photoZseo',
   desc: 'افزونه رایگان Chrome برای فروشندگان: عکس محصول را هنگام گشت‌وگذار جمع کنید، با اندازه Amazon، Etsy، Shopify و Trendyol تطبیق دهید و ZIP یا CSV بگیرید.',
   crumb: 'افزونه Chrome',
   kicker: 'افزونه Chrome · شروع رایگان',

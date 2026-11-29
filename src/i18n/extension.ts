@@ -78,7 +78,7 @@ export interface ExtContent {
 }
 
 const en: ExtContent = {
-  title: 'photoZseo Chrome Extension — Product Image Resizer for Marketplaces',
+  title: 'photoZseo Chrome Extension: Product Image Resizer',
   desc: 'Free Chrome extension for online sellers: collect product photos while you browse, resize them to Amazon, Etsy, Shopify and Trendyol sizes, rename for SEO, export ZIP or CSV.',
   crumb: 'Chrome extension',
   kicker: 'Chrome extension · Free to start',
@@ -195,7 +195,7 @@ const en: ExtContent = {
 };
 
 const tr: ExtContent = {
-  title: 'photoZseo Chrome Eklentisi — Pazaryeri Ürün Görseli Boyutlandırma',
+  title: 'photoZseo Chrome Eklentisi: Pazaryeri Görsel Boyutlandırma',
   desc: 'Satıcılar için ücretsiz Chrome eklentisi: gezinirken ürün görsellerini topla, Trendyol, Hepsiburada, Amazon ve Etsy ölçülerine boyutlandır, SEO adı ver, ZIP veya Excel indir.',
   crumb: 'Chrome eklentisi',
   kicker: 'Chrome eklentisi · Ücretsiz başla',
