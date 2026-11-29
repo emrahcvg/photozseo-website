@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../i18n/ui';
 import { useTranslations, defaultLang } from '../i18n/ui';
+import { FEATURE_EXTRA } from '../i18n/feature-extra';
 
 interface Props {
   slug: 'seo-filenames' | 'platform-presets';
@@ -12,6 +13,8 @@ const t = useTranslations(lang);
 const prefix = lang === defaultLang ? '' : `/${lang}`;
 
 const key = (suffix: string) => `feature.${slug}.${suffix}` as any;
+// Ek içerik şimdilik yalnızca İngilizce (çeviriler ayrı turda).
+const extra = lang === defaultLang ? FEATURE_EXTRA[slug] : undefined;
 ---
 
 <section class="feat-hero">
@@ -48,6 +51,35 @@ const key = (suffix: string) => `feature.${slug}.${suffix}` as any;
     ))}
   </ol>
 </section>
+
+{extra && (
+  <section class="feat-extra">
+    <h2 class="section-title">{extra.examplesTitle}</h2>
+    <p>{extra.examplesIntro}</p>
+    <table class="feat-table">
+      <thead><tr><th>{extra.examplesHead[0]}</th><th>{extra.examplesHead[1]}</th></tr></thead>
+      <tbody>
+        {extra.examples.map(([a, b]) => (<tr><td>{a}</td><td><code>{b}</code></td></tr>))}
+      </tbody>
+    </table>
+    <p>{extra.examplesNote}</p>
+
+    <h2 class="section-title">{extra.faqTitle}</h2>
+    <div class="feat-faq">
+      {extra.faqs.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+
+    <h2 class="section-title">{extra.guidesTitle}</h2>
+    <ul class="feat-guides">
+      {extra.guides.map((g) => (<li><a href={g.href}>{g.label}</a></li>))}
+    </ul>
+  </section>
+)}
 
 <section class="feat-related">
   <h2 class="section-title">{t('feature.related')}</h2>
@@ -161,6 +193,34 @@ const key = (suffix: string) => `feature.${slug}.${suffix}` as any;
   .feat-how {
     padding: 3rem 0;
   }
+  .feat-extra {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 0 3rem;
+  }
+  .feat-extra p { color: inherit; opacity: 0.85; line-height: 1.65; }
+  .feat-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2rem 0;
+    font-size: 0.95rem;
+  }
+  .feat-table th, .feat-table td {
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid rgba(128,128,128,0.25);
+  }
+  .feat-table code { font-size: 0.9em; word-break: break-all; }
+  .feat-faq { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 2rem; }
+  .feat-faq details {
+    border: 1px solid rgba(128,128,128,0.25);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+  }
+  .feat-faq summary { cursor: pointer; font-weight: 600; }
+  .feat-faq details p { margin: 0.6rem 0 0; }
+  .feat-guides { padding-left: 1.2rem; line-height: 1.8; }
+  .feat-guides a { text-decoration: underline; text-underline-offset: 3px; }
   .feat-steps {
     list-style: none;
     padding: 0;
