@@ -1,5 +1,6 @@
 ---
 title: "Toptancı Ürün Kataloğu Nasıl Hazırlanır 2026: Fotoğraf ve B2B Fiyat Listesi"
+seoTitle: "Toptancı Katalog Fotoğrafı ve B2B Fiyat Listesi"
 description: "Binlerce ürünü olan toptancılar için tutarlı görsel standardı, tedarikçi görsellerini düzeltme, B2B fiyat listesi, teklif ve pazaryerine geçiş rehberi."
 pubDate: 2026-11-27
 readingMinutes: 8

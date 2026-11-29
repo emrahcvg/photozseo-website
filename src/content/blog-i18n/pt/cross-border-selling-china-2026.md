@@ -1,5 +1,6 @@
 ---
 title: "Vendas internacionais em 2026: como os vendedores independentes alcançam 1,4 bilhão de compradores chineses sem um ICP"
+seoTitle: "Vender para a China sem ICP (2026)"
 description: "Um guia prático de 2026 para Temu, SHEIN, DHgate, Made-in-China e Global Sources para vendedores independentes que não possuem uma entidade chinesa ou licença ICP."
 pubDate: 2026-05-12
 readingMinutes: 10

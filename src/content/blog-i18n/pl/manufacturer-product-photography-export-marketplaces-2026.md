@@ -1,5 +1,6 @@
 ---
 title: "Fotografia produktowa producenta na eksport i rynki 2026"
+seoTitle: "Fotografia produktowa producenta na eksport"
 description: "Jak producent może fotografować własne produkty i sprzedawać bezpośrednio lub eksportować: spójne zdjęcia, warianty kolorystyczne, kody HS, kopie wielojęzyczne i rynki."
 pubDate: 2026-11-27
 readingMinutes: 7

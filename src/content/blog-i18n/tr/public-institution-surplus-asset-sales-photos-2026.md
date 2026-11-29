@@ -1,5 +1,6 @@
 ---
 title: "Kurumlar için hurda ve fazla malzeme satış fotoğrafı nasıl çekilir: demirbaş numaralı envanter rehberi 2026"
+seoTitle: "Kurumlar İçin Fazla Varlık Satışı Fotoğrafları"
 description: "Kamu kurumu, okul, hastane, dernek ve şirketler için fazla, hurda ve demirbaş satış fotoğrafı: ortak çekim listesi, demirbaş no ile dosya adı, CSV ve denetime hazır arşiv."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "Vendita su Trendyol e Hepsiburada: suggerimenti sulle foto dei prodotti per i marketplace turchi"
+seoTitle: "Foto prodotto Trendyol e Hepsiburada"
 description: "Guida pratica alle foto dei prodotti per Trendyol e Hepsiburada, i mercati più grandi della Turchia: dimensioni, sfondi bianchi, foto di ritratti di moda, nomi di file turchi e file di elenchi."
 pubDate: 2026-11-26
 readingMinutes: 5

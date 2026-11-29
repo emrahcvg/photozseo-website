@@ -1,5 +1,6 @@
 ---
 title: "Vender en Trendyol y Hepsiburada: consejos sobre fotografías de productos para los mercados turcos"
+seoTitle: "Fotos de producto en Trendyol y Hepsiburada"
 description: "Guía práctica de fotografías de productos para Trendyol y Hepsiburada, los mercados más grandes de Turquía: tamaños, fondos blancos, fotografías de retratos de moda, nombres de archivos turcos y archivos de listado."
 pubDate: 2026-11-26
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "商品数据 Feed 图像要求：Google Merchant Center 和元目录 (2026)"
+seoTitle: "商品数据源图片规则：Google 与 Meta（2026）"
 description: "Google Merchant Center 和元目录源的图像规格：最小像素、建议大小、格式、文件限制以及图像被标记的原因。"
 pubDate: 2026-11-27
 readingMinutes: 6

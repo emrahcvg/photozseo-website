@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO：产品摄影如何实际移动排名"
+seoTitle: "Etsy SEO：商品图片如何影响排名"
 description: "为什么在 Etsy 上找到正确的照片 - 文件名结构、替代文本以及映射到 Etsy 图像爬虫的规格。"
 pubDate: 2026-05-09
 readingMinutes: 4

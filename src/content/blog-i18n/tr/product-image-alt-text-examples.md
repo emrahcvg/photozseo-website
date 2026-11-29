@@ -1,5 +1,6 @@
 ---
 title: "Ürün görselleri için alternatif metin: 12 örnek ve basit bir formül"
+seoTitle: "Ürün Görseli Alt Metni: 12 Örnek ve Formül"
 description: "Google, alternatif metni bir görselin en önemli meta verisi olarak adlandırır. Giyim, ev eşyaları ve elektronik cihazlara yönelik iyi ve kötü örnekleri içeren ürün görseli alt metni yazmak için basit bir formül."
 pubDate: 2026-11-26
 readingMinutes: 5

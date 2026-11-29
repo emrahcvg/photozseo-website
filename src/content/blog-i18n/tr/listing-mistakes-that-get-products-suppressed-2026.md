@@ -1,5 +1,6 @@
 ---
 title: "Listelemelerin gizlenmesine veya reddedilmesine neden olan ürün listeleme hataları (2026)"
+seoTitle: "Ürünü Gizleten İlan Hataları"
 description: "Amazon listelemeleri neden engelleniyor, eBay fotoğrafları engelleniyor ve Etsy listeleri kaldırılıyor: resim, başlık ve özellik nedenleri, resmi sayfalarla karşılaştırılarak kontrol ediliyor."
 pubDate: 2026-11-27
 readingMinutes: 7

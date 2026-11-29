@@ -1,5 +1,6 @@
 ---
 title: "대량 제품 목록 소프트웨어: Amazon, eBay, Etsy, Shopify 및 Trendyol에서 CSV/XLSX 업로드가 작동하는 방식(2026)"
+seoTitle: "대량 상품 등록 소프트웨어 가이드(2026)"
 description: "제품 대량 업로드 방법: 각 플랫폼의 템플릿, Amazon, eBay, Etsy, Shopify 및 Trendyol에 대한 필수 필드 및 이미지 URL 규칙과 체크리스트."
 pubDate: 2026-11-27
 readingMinutes: 7

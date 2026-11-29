@@ -1,5 +1,6 @@
 ---
 title: "製品写真 SEO 2026: Google と ChatGPT が実際に読み取る 13 フィールド"
+seoTitle: "商品写真SEO: 重要な13項目"
 description: "2026 年の検索エンジンと LLM が製品リストから何を抽出するかを分野ごとに分類し、両方の方向性を変える 13 のインプットを示します。"
 pubDate: 2026-05-12
 readingMinutes: 9

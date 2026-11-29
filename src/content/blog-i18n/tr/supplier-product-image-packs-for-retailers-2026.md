@@ -1,5 +1,6 @@
 ---
 title: "Bayilere ürün görseli paketi nasıl hazırlanır? Tedarikçi rehberi 2026"
+seoTitle: "Perakendeciler İçin Tedarikçi Görsel Paketleri"
 description: "Tedarikçiler için bayi görsel paketi: klasör düzeni, dosya adlandırma, boyut katmanları, kullanım izni notu ve fotoğrafları SKU ile eşleyen CSV."
 pubDate: 2026-11-27
 readingMinutes: 7

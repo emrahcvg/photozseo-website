@@ -1,5 +1,6 @@
 ---
 title: "Shopify 产品图片尺寸 2026：为什么 2048 × 2048 px 是安全的选择"
+seoTitle: "2026 年 Shopify 商品图片尺寸：用 2048×2048"
 description: "Shopify 建议方形产品照片使用 2048 × 2048 像素。这就是为什么方形图像对您的主题很重要，文件应该有多大，以及如何保持页面快速。"
 pubDate: 2026-11-26
 readingMinutes: 4

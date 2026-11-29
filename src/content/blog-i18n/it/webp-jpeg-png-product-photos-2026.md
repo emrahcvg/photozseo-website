@@ -1,5 +1,6 @@
 ---
 title: "WebP, JPEG e PNG per le foto dei prodotti: un punto di riferimento per il 2026"
+seoTitle: "WebP, JPEG o PNG per foto prodotto (2026)"
 description: "Un punto di riferimento del 2026 di WebP, JPEG e PNG per la fotografia di prodotti: dimensione del file, qualità visiva, supporto del marketplace e formato corretto per piattaforma."
 pubDate: 2026-05-12
 readingMinutes: 8

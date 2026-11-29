@@ -1,5 +1,6 @@
 ---
 title: "2026 年の B2B 調達プラットフォームの工場 OEM カタログ写真: バイヤーが見るべきもの"
+seoTitle: "B2B調達向け工場OEMカタログ写真"
 description: "OEM/ODM 工場が購入者向けのカタログを撮影する方法: 製品ページの画像、サンプルと詳細の写真、RFQ の返信、チェックリスト付きの見積書 PDF。"
 pubDate: 2026-11-27
 readingMinutes: 8

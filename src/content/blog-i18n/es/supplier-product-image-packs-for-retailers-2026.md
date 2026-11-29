@@ -1,5 +1,6 @@
 ---
 title: "Paquete de imágenes de productos de proveedores para minoristas: cómo crear uno en 2026"
+seoTitle: "Paquetes de imágenes de proveedor para tiendas"
 description: "Cómo los proveedores crean un paquete de imágenes de producto para revendedores: estructura de carpetas, nombres de archivos, niveles de tamaño, una nota de derechos de uso y un CSV de asignación de SKU."
 pubDate: 2026-11-27
 readingMinutes: 7

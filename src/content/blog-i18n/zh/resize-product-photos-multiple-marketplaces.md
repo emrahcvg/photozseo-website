@@ -1,5 +1,6 @@
 ---
 title: "如何同时调整多个市场的产品照片大小"
+seoTitle: "为多个电商平台调整商品图片尺寸"
 description: "Amazon、eBay、Etsy、Shopify 和 Trendyol 各自需要不同的图像尺寸。拍摄一次并导出每个市场版本的分步工作流程 - 尺寸、背景、压缩和文件名。"
 pubDate: 2026-11-26
 readingMinutes: 5

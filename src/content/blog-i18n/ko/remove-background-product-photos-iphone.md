@@ -1,5 +1,6 @@
 ---
 title: "iPhone 제품 사진의 배경을 제거하는 방법 (3가지 방법)"
+seoTitle: "iPhone으로 상품 사진 배경 제거하기"
 description: "iPhone의 제품 사진에서 배경을 제거하는 세 가지 방법: 내장된 사진 컷아웃, 순백색 마켓플레이스 배경, 전체 카탈로그에 대한 일괄 제거 - 모두 장치에서 가능합니다."
 pubDate: 2026-11-26
 readingMinutes: 5

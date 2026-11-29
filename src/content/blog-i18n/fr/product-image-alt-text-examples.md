@@ -1,5 +1,6 @@
 ---
 title: "Texte alternatif pour les images de produits : 12 exemples et une formule simple"
+seoTitle: "Texte alt des images produit : 12 exemples"
 description: "Google appelle le texte alternatif les métadonnées les plus importantes pour une image. Une formule simple pour rédiger le texte alternatif de l'image d'un produit, avec de bons et de mauvais exemples pour les vêtements, les articles ménagers et l'électronique."
 pubDate: 2026-11-26
 readingMinutes: 5

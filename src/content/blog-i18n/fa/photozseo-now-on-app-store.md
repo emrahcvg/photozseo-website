@@ -1,5 +1,6 @@
 ---
 title: "photoZseo اکنون در App Store است: یک عکس محصول، 46 بازار"
+seoTitle: "photoZseo در App Store: 46 بازار"
 description: "photoZseo: عکس محصول SEO در App Store برای iPhone و iPad زنده است. دانلود رایگان با طرح رایگان؛ برنامه های پرداخت شده از $9.99 در ماه. در اینجا آمده است که چه کاری انجام می دهد و چقدر هزینه دارد."
 pubDate: 2026-11-26
 readingMinutes: 4

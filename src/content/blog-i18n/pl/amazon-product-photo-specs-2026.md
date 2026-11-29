@@ -1,5 +1,6 @@
 ---
 title: "Wymagania dotyczące zdjęć produktów Amazon w 2026 r"
+seoTitle: "Wymagania Amazon dla zdjęć produktów 2026"
 description: "Dokładne rozmiary, typy plików i zasady tła, które Amazon narzuca na zdjęciach produktów — oraz sposób ich przekazania przy pierwszym przesyłaniu."
 pubDate: 2026-05-08
 readingMinutes: 5

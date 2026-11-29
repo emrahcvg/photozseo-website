@@ -1,5 +1,6 @@
 ---
 title: "電子商取引用の B2B 見積ビルダー: 2026 年の VAT、IBAN、HS コードおよび電子署名"
+seoTitle: "B2B見積作成: VAT・IBAN・HSコード(2026)"
 description: "B2B 見積もりを作成するインディーズ電子商取引販売者向けの 2026 年の参考資料 — VAT モード、IBAN、HS コード、インコタームズ 2020、電子署名の合法性、および実践的なワークフロー。"
 pubDate: 2026-05-12
 readingMinutes: 10

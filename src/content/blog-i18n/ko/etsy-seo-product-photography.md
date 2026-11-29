@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: 제품 사진이 실제로 순위를 움직이는 방법"
+seoTitle: "Etsy SEO: 상품 사진이 순위에 미치는 영향"
 description: "Etsy에서 올바른 사진이 발견되는 이유 — 파일 이름 구조, 대체 텍스트 및 Etsy의 이미지 크롤러에 매핑되는 사양."
 pubDate: 2026-05-09
 readingMinutes: 4

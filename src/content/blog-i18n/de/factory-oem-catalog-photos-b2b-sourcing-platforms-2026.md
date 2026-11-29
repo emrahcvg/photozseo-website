@@ -1,5 +1,6 @@
 ---
 title: "Fotos von Werks-OEM-Katalogen für B2B-Sourcing-Plattformen im Jahr 2026: Was Käufer sehen müssen"
+seoTitle: "OEM-Katalogfotos für B2B-Beschaffungsplattformen"
 description: "So sollte eine OEM/ODM-Fabrik einen käuferorientierten Katalog fotografieren: Produktseitenbilder, Muster- und Detailfotos, RFQ-Antworten und ein Angebots-PDF mit Checkliste."
 pubDate: 2026-11-27
 readingMinutes: 8

@@ -1,5 +1,6 @@
 ---
 title: "Fehler bei der Produktauflistung, die dazu führen, dass Angebote unterdrückt oder abgelehnt werden (2026)"
+seoTitle: "Listing-Fehler, die Produkte unterdrücken"
 description: "Warum Amazon-Einträge unterdrückt, eBay-Fotos blockiert und Etsy-Einträge entfernt werden: Ursachen für Bild, Titel und Attribute, überprüft mit offiziellen Seiten."
 pubDate: 2026-11-27
 readingMinutes: 7

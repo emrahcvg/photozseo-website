@@ -1,5 +1,6 @@
 ---
 title: "Fotografia de produto com iPhone para comércio eletrônico: uma configuração prática para 2026"
+seoTitle: "Fotos de produtos com iPhone: setup 2026"
 description: "Como tirar fotos de produtos com o celular: luz, fundo, sete ângulos, configurações da câmera, fluxo de edição e checklist que prepara as listagens."
 pubDate: 2026-11-27
 readingMinutes: 7

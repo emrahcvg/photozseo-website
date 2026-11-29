@@ -1,5 +1,6 @@
 ---
 title: "Vender lotes de existencias en línea 2026: flujo de trabajo de fotografías y listados para comerciantes"
+seoTitle: "Vender lotes de stock online: fotos y listados"
 description: "Cómo los almacenistas fotografían rápidamente cientos de artículos excedentes, en liquidación y con cajas dañadas, los venden como lotes o unidades individuales y mantienen listados honestos y fáciles de buscar."
 pubDate: 2026-11-27
 readingMinutes: 7

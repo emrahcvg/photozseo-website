@@ -1,5 +1,6 @@
 ---
 title: "Najlepsze narzędzia do tworzenia list produktów dla sprzedawców internetowych w 2026 r. (i jak wybrać)"
+seoTitle: "Najlepsze narzędzia do ofert produktów (2026)"
 description: "Istnieją cztery rodzaje narzędzi do tworzenia list produktów: menedżerowie wielokanałowi, narzędzia do tworzenia kanałów, narzędzia do przygotowywania zdjęć i szablony marketplace. Oto jak wybrać właściwy."
 pubDate: 2026-11-27
 readingMinutes: 7

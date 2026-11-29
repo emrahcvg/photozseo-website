@@ -1,5 +1,6 @@
 ---
 title: "ای کامرس کے لیے B2B کوٹ بلڈر: 2026 میں VAT، IBAN، HS کوڈز اور ای دستخط"
+seoTitle: "B2B کوٹ بلڈر: VAT، IBAN اور HS کوڈ (2026)"
 description: "B2B کوٹس بنانے والے انڈی ای کامرس بیچنے والوں کے لیے 2026 کا حوالہ — VAT طریقوں، IBAN، HS کوڈز، Incoterms 2020، e-signature کی قانونی حیثیت اور ایک عملی ورک فلو۔"
 pubDate: 2026-05-12
 readingMinutes: 10

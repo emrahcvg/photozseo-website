@@ -1,5 +1,6 @@
 ---
 title: "photoZseo لـ Chrome مباشر: قم بإعداد صور منتجات السوق من متصفحك"
+seoTitle: "photoZseo لـ Chrome متاح الآن: صور الأسواق"
 description: "ملحق photoZseo Chrome موجود الآن في متجر Chrome الإلكتروني. اجمع صور المنتج أثناء التصفح، وقم بتغيير حجمها لتناسب الأسواق، وأعد تسميتها لتحسين محركات البحث، وقم بتصدير ملفات ZIP أو CSV أو Excel. مجاني للبدء."
 pubDate: 2026-11-27
 readingMinutes: 4

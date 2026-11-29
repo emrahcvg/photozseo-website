@@ -1,5 +1,6 @@
 ---
 title: "Erreurs de liste de produits qui entraînent la suppression ou le rejet des listes (2026)"
+seoTitle: "Erreurs de fiche qui suppriment vos produits"
 description: "Pourquoi les listings Amazon sont supprimés, les photos eBay sont bloquées et les listings Etsy sont supprimés : causes de l'image, du titre et des attributs, vérifiées par rapport aux pages officielles."
 pubDate: 2026-11-27
 readingMinutes: 7

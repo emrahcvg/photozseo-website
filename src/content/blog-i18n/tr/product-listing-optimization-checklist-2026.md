@@ -1,5 +1,6 @@
 ---
 title: "2026 için ürün listeleme optimizasyonu kontrol listesi: başlıklar, görseller, özellikler ve açıklamalar"
+seoTitle: "Ürün İlanı Optimizasyonu Kontrol Listesi (2026)"
 description: "2026'da ürün listelemeleri nasıl optimize edilir: başlıklar, görseller, nitelikler, açıklamalar, alternatif metin ve dosya adları için doğrulanmış platform sınırlamalarıyla birlikte pratik bir kontrol listesi."
 pubDate: 2026-11-27
 readingMinutes: 7

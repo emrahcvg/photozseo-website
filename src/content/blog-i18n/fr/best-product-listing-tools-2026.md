@@ -1,5 +1,6 @@
 ---
 title: "Meilleurs outils de liste de produits pour les vendeurs en ligne en 2026 (et comment choisir)"
+seoTitle: "Meilleurs outils de fiches produit (2026)"
 description: "Il existe quatre types d'outils de liste de produits : les gestionnaires multicanaux, les outils de flux, les outils de préparation de photos et les modèles de place de marché. Voici comment choisir le bon."
 pubDate: 2026-11-27
 readingMinutes: 7

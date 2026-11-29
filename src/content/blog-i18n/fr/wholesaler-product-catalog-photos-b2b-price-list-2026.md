@@ -1,5 +1,6 @@
 ---
 title: "Photos du catalogue de produits du grossiste et liste de prix B2B 2026"
+seoTitle: "Photos catalogue grossiste et tarifs B2B 2026"
 description: "Comment les grossistes disposant de milliers de SKU établissent une norme photo cohérente, corrigent les images des fournisseurs, publient des listes de prix et des devis B2B et se déplacent vers les marchés."
 pubDate: 2026-11-27
 readingMinutes: 8

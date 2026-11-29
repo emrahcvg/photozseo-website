@@ -1,5 +1,6 @@
 ---
 title: "Tailles des photos TikTok Shop : le guide complet 2026"
+seoTitle: "Tailles photo TikTok Shop : guide 2026"
 description: "Chaque taille d'image, rapport hauteur/largeur et format requis par TikTok Shop – couvrant les photos de produits, la bannière principale et les vignettes de vente en direct."
 pubDate: 2026-05-10
 readingMinutes: 4

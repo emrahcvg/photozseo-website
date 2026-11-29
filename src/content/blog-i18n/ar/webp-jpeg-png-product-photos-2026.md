@@ -1,5 +1,6 @@
 ---
 title: "WebP vs JPEG vs PNG لصور المنتج: معيار 2026"
+seoTitle: "WebP أم JPEG أم PNG لصور المنتج (2026)"
 description: "معيار 2026 لـ WebP وJPEG وPNG لتصوير المنتجات - حجم الملف والجودة المرئية ودعم السوق والتنسيق المناسب لكل نظام أساسي."
 pubDate: 2026-05-12
 readingMinutes: 8

@@ -1,5 +1,6 @@
 ---
 title: "Redimensionador de imágenes masivo gratuito para comercio electrónico: qué buscar y cómo hacerlo (2026)"
+seoTitle: "Redimensionador masivo gratis para ecommerce"
 description: "Cómo cambiar el tamaño de las fotos de productos por lotes de forma gratuita para Amazon, Etsy y Shopify: herramientas integradas del sistema operativo, herramientas del navegador y las trampas de calidad que arruinan los listados."
 pubDate: 2026-11-27
 readingMinutes: 7

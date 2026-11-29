@@ -1,5 +1,6 @@
 ---
 title: "电子商务 B2B 报价生成器：2026 年增值税、IBAN、HS 代码和电子签名"
+seoTitle: "B2B 报价生成器：VAT、IBAN 与 HS 编码（2026）"
 description: "独立电子商务卖家构建 B2B 报价的 2026 年参考 — 增值税模式、IBAN、HS 代码、2020 年国际贸易术语解释通则、电子签名合法性和实用工作流程。"
 pubDate: 2026-05-12
 readingMinutes: 10

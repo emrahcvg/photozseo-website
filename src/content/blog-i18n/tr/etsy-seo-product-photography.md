@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: ürün fotoğrafçılığı aslında sıralamaları nasıl etkiliyor?"
+seoTitle: "Etsy SEO: Ürün Fotoğrafı Sıralamayı Etkiler"
 description: "Etsy'de neden doğru fotoğraf bulunur? Dosya adı yapısı, alternatif metin ve Etsy'nin resim tarayıcısıyla eşleşen özellikler."
 pubDate: 2026-05-09
 readingMinutes: 4

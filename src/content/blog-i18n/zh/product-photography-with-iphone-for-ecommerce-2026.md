@@ -1,5 +1,6 @@
 ---
 title: "使用 iPhone 进行电子商务产品摄影：实用的 2026 年设置"
+seoTitle: "用 iPhone 拍摄商品：2026 年布置方案"
 description: "如何用手机拍摄产品照片：光线、背景、七个角度、相机设置、编辑流程和准备清单的清单。"
 pubDate: 2026-11-27
 readingMinutes: 7

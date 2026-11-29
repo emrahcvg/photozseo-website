@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO : comment la photographie de produits fait réellement évoluer les classements"
+seoTitle: "SEO Etsy : photos produit et classement"
 description: "Pourquoi la bonne photo est trouvée sur Etsy : structure du nom de fichier, texte alternatif et spécifications correspondant au robot d'exploration d'images de Etsy."
 pubDate: 2026-05-09
 readingMinutes: 4

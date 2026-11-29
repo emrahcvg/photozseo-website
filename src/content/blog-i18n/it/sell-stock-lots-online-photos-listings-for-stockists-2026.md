@@ -1,5 +1,6 @@
 ---
 title: "Vendere lotti azionari online 2026: flusso di lavoro per foto ed inserzioni per i rivenditori"
+seoTitle: "Vendere lotti di stock: foto e schede"
 description: "Come i rivenditori fotografano velocemente centinaia di articoli in eccedenza, in liquidazione e con scatole danneggiate, li vendono in lotti o singolarmente e mantengono elenchi onesti e ricercabili."
 pubDate: 2026-11-27
 readingMinutes: 7

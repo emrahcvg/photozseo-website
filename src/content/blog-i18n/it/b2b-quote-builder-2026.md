@@ -1,5 +1,6 @@
 ---
 title: "Generatore di preventivi B2B per e-commerce: IVA, IBAN, codici HS e firma elettronica nel 2026"
+seoTitle: "Preventivi B2B: IVA, IBAN e codici HS (2026)"
 description: "Un riferimento per il 2026 per i venditori di e-commerce indipendenti che creano preventivi B2B: modalità IVA, IBAN, codici HS, Incoterms 2020, legalità della firma elettronica e un flusso di lavoro pratico."
 pubDate: 2026-05-12
 readingMinutes: 10

@@ -1,5 +1,6 @@
 ---
 title: "Sprzedaż na Trendyol i Hepsiburada: wskazówki dotyczące zdjęć produktów dla tureckich rynków"
+seoTitle: "Trendyol i Hepsiburada: porady do zdjęć"
 description: "Praktyczne wskazówki dotyczące zdjęć produktów dla Trendyol i Hepsiburada, największych tureckich rynków: rozmiary, białe tło, portretowe zdjęcia mody, tureckie nazwy plików i pliki z listami."
 pubDate: 2026-11-26
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "Produkty lokalnych producentów gminnych: zdjęcia i przewodnik po ofertach online na rok 2026"
+seoTitle: "Produkty lokalnych wytwórców: zdjęcia i oferty"
 description: "W jaki sposób gmina może fotografować i umieszczać w jednym spójnym katalogu produkty lokalnych producentów i spółdzielni kobiecych, o wspólnym standardzie wizualnym, i zamieszczać w nich listę produktów."
 pubDate: 2026-11-27
 readingMinutes: 8

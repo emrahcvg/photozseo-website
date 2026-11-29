@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop 사진 크기: 2026년 전체 가이드"
+seoTitle: "TikTok Shop 사진 크기: 2026 완벽 가이드"
 description: "TikTok Shop에는 제품 사진, 메인 배너, 실시간 판매 타일 등 모든 이미지 크기, 종횡비 및 형식이 필요합니다."
 pubDate: 2026-05-10
 readingMinutes: 4

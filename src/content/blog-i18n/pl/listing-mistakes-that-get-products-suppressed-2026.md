@@ -1,5 +1,6 @@
 ---
 title: "Błędy w listach produktów powodujące pomijanie lub odrzucanie ofert (2026 r.)"
+seoTitle: "Błędy w ofertach blokujące produkty (2026)"
 description: "Dlaczego wpisy Amazon są blokowane, zdjęcia eBay są blokowane, a wpisy Etsy usuwane: przyczyny obrazu, tytułu i atrybutów sprawdzone na oficjalnych stronach."
 pubDate: 2026-11-27
 readingMinutes: 7

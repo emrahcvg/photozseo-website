@@ -1,5 +1,6 @@
 ---
 title: "photoZseo para Chrome está ativo: prepare fotos de produtos do mercado em seu navegador"
+seoTitle: "photoZseo para Chrome já está no ar: fotos"
 description: "A extensão photoZseo Chrome está agora na Chrome Web Store. Colete fotos de produtos enquanto você navega, redimensione-as para mercados, renomeie-as para SEO e exporte ZIP, CSV ou Excel. Grátis para começar."
 pubDate: 2026-11-27
 readingMinutes: 4

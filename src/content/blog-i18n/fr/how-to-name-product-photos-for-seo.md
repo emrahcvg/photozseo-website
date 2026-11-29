@@ -1,5 +1,6 @@
 ---
 title: "Comment nommer des photos de produits pour le référencement (avec des exemples)"
+seoTitle: "Nommer ses photos produit pour le SEO"
 description: "Google recommande des noms de fichiers image courts et descriptifs au lieu de IMG_0421.jpg. Voici un modèle de dénomination simple pour les photos de produits, avec des exemples pour les marchés et les boutiques en ligne."
 pubDate: 2026-11-26
 readingMinutes: 4

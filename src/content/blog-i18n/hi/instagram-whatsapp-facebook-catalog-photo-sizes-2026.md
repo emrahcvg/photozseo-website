@@ -1,5 +1,6 @@
 ---
 title: "Instagram, WhatsApp और फेसबुक कैटलॉग फोटो आकार (2026 गाइड)"
+seoTitle: "Instagram, WhatsApp, Facebook फ़ोटो साइज़ 2026"
 description: "Instagram दुकानें, Facebook Shops और WhatsApp कैटलॉग फोटो आकार: वर्ग अनुपात, न्यूनतम 500 पिक्सल, 8 एमबी सीमा, क्रॉपिंग नियम और कौन सा अनुपात सुरक्षित है।"
 pubDate: 2026-11-27
 readingMinutes: 5

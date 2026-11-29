@@ -1,5 +1,6 @@
 ---
 title: "Chrome 的 photoZseo 已上线：从浏览器准备市场产品照片"
+seoTitle: "photoZseo Chrome 版上线：电商平台图片"
 description: "photoZseo Chrome 扩展现已在 Chrome 网上商店上架。在浏览时收集产品照片，根据市场调整其大小，为 SEO 重命名并导出 ZIP、CSV 或 Excel。免费开始。"
 pubDate: 2026-11-27
 readingMinutes: 4

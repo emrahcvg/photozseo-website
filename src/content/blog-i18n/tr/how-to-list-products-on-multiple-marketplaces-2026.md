@@ -1,5 +1,6 @@
 ---
 title: "Ürünleri aynı anda birden fazla pazaryerinde listeleme (2026 iş akışı)"
+seoTitle: "Ürünleri Birçok Pazaryerine Birden Listeleyin"
 description: "Adım adım çok kanallı bir iş akışı: bir ana ürün kaydı, bir kaynak fotoğraf seti, ardından pazara göre yeniden boyutlandırma, Amazon, eBay ve Etsy için başlıklar ve kontroller."
 pubDate: 2026-11-27
 readingMinutes: 7

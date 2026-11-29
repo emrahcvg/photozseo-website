@@ -1,5 +1,6 @@
 ---
 title: "Alternativtext für Produktbilder: 12 Beispiele und eine einfache Formel"
+seoTitle: "Alt-Text für Produktbilder: 12 Beispiele"
 description: "Google nennt Alt-Text die wichtigsten Metadaten für ein Bild. Eine einfache Formel zum Schreiben von Alternativtexten für Produktbilder mit guten und schlechten Beispielen für Kleidung, Haushaltswaren und Elektronik."
 pubDate: 2026-11-26
 readingMinutes: 5

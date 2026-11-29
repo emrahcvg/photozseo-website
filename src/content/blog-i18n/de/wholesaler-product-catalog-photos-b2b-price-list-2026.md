@@ -1,5 +1,6 @@
 ---
 title: "Fotos des Großhändler-Produktkatalogs und B2B-Preisliste 2026"
+seoTitle: "Großhandel: Katalogfotos & B2B-Preisliste 2026"
 description: "Wie Großhändler mit Tausenden von SKUs einen einheitlichen Fotostandard aufbauen, Lieferantenbilder korrigieren, B2B-Preislisten und Angebote herausgeben und auf Marktplätze umsteigen."
 pubDate: 2026-11-27
 readingMinutes: 8

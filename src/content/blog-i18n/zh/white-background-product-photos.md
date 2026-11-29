@@ -1,5 +1,6 @@
 ---
 title: "白色背景产品照片：RGB 255 规则解释"
+seoTitle: "白底商品图片：RGB 255 规则"
 description: "Amazon 和 Walmart 需要纯白色主图像（RGB 255、255、255）。为什么近白色会失败，如何检查背景，以及如何从 iPhone 照片中获得纯白色。"
 pubDate: 2026-11-26
 readingMinutes: 4

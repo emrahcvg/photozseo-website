@@ -1,5 +1,6 @@
 ---
 title: "Stok Mal Online Nasıl Satılır 2026: Stokçular İçin Fotoğraf ve İlan Rehberi"
+seoTitle: "Stok Partilerini Online Satın: Fotoğraf ve İlan"
 description: "Stokçular yüzlerce fazla stok, tasfiye ve ambalajı hasarlı ürünü nasıl hızlı fotoğraflar, parti olarak satar ve dürüst, aranabilir ilan hazırlar."
 pubDate: 2026-11-27
 readingMinutes: 7

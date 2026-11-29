@@ -1,5 +1,6 @@
 ---
 title: "So benennen Sie Produktfotos für SEO (mit Beispielen)"
+seoTitle: "Produktfotos SEO-gerecht benennen"
 description: "Google empfiehlt kurze, beschreibende Bilddateinamen anstelle von IMG_0421.jpg. Hier ist ein einfaches Benennungsmuster für Produktfotos, mit Beispielen für Marktplätze und Online-Shops."
 pubDate: 2026-11-26
 readingMinutes: 4

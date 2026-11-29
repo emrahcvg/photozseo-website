@@ -1,5 +1,6 @@
 ---
 title: "سرحد پار فروخت 2026: انڈی بیچنے والے ICP کے بغیر 1.4 B چینی خریداروں تک کیسے پہنچتے ہیں"
+seoTitle: "ICP کے بغیر چین میں فروخت (2026)"
 description: "Temu, SHEIN, DHgate, Made-in-China اور Global Sources کے لیے ایک عملی 2026 گائیڈ انڈی بیچنے والوں کے لیے جن کے پاس چینی ادارہ یا ICP لائسنس نہیں ہے۔"
 pubDate: 2026-05-12
 readingMinutes: 10

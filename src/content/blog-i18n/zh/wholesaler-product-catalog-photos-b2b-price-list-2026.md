@@ -1,5 +1,6 @@
 ---
 title: "2026 年批发商产品目录照片和 B2B 价目表"
+seoTitle: "批发商目录图片与 B2B 价格表（2026）"
 description: "拥有数千个 SKU 的批发商如何建立一致的照片标准、修复供应商图像、发布 B2B 价目表和报价以及转移到市场。"
 pubDate: 2026-11-27
 readingMinutes: 8

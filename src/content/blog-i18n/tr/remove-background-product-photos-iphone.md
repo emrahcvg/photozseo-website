@@ -1,5 +1,6 @@
 ---
 title: "İPhone'daki ürün fotoğraflarından arka plan nasıl kaldırılır (3 yol)"
+seoTitle: "iPhone'da Ürün Fotoğrafı Arka Planını Kaldırma"
 description: "iPhone'daki ürün fotoğraflarından arka planı kaldırmanın üç yolu: Yerleşik Fotoğraflar kesme, saf beyaz pazar yeri arka planı ve tüm kataloğun toplu olarak kaldırılması; bunların tümü aygıtta."
 pubDate: 2026-11-26
 readingMinutes: 5

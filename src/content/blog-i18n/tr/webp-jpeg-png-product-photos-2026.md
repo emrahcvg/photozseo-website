@@ -1,5 +1,6 @@
 ---
 title: "Ürün fotoğrafları için WebP, JPEG ve PNG: 2026 karşılaştırması"
+seoTitle: "Ürün Fotoğrafları: WebP, JPEG, PNG (2026)"
 description: "Ürün fotoğrafçılığı için 2026 WebP, JPEG ve PNG karşılaştırması — dosya boyutu, görsel kalite, pazar desteği ve platform başına doğru format."
 pubDate: 2026-05-12
 readingMinutes: 8

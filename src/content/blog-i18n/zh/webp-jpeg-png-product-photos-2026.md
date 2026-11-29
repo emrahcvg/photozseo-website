@@ -1,5 +1,6 @@
 ---
 title: "产品照片的 WebP、JPEG、PNG：2026 年基准"
+seoTitle: "商品图片格式：WebP、JPEG 与 PNG（2026）"
 description: "2026 年产品摄影的 WebP、JPEG 和 PNG 基准 — 文件大小、视觉质量、市场支持以及每个平台的正确格式。"
 pubDate: 2026-05-12
 readingMinutes: 8

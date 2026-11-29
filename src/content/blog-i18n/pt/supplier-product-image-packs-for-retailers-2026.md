@@ -1,5 +1,6 @@
 ---
 title: "Pacote de imagens de produtos de fornecedores para varejistas: como construir um em 2026"
+seoTitle: "Pacotes de imagens de fornecedores p/ varejistas"
 description: "Como os fornecedores criam um pacote de imagens de produtos para revendedores: estrutura de pastas, nomenclatura de arquivos, níveis de tamanho, uma nota de direitos de uso e um CSV de mapeamento de SKU."
 pubDate: 2026-11-27
 readingMinutes: 7

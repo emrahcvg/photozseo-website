@@ -1,5 +1,6 @@
 ---
 title: "Tekst alternatywny dla zdjęć produktów: 12 przykładów i prosta formuła"
+seoTitle: "Tekst alternatywny zdjęć: 12 przykładów i wzór"
 description: "Google nazywa tekst alternatywny najważniejszymi metadanymi obrazu. Prosta formuła do pisania tekstu alternatywnego obrazu produktu, z dobrymi i złymi przykładami dotyczącymi odzieży, artykułów gospodarstwa domowego i elektroniki."
 pubDate: 2026-11-26
 readingMinutes: 5

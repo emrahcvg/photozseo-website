@@ -1,5 +1,6 @@
 ---
 title: "Foto di vendita di asset in eccedenza per le istituzioni: come fotografare ed elencare l'inventario nel 2026"
+seoTitle: "Foto per vendite di beni in eccedenza"
 description: "Come enti pubblici, scuole, ospedali, organizzazioni non profit e aziende possono fotografare in modo coerente gli articoli in eccedenza e di scarto, denominare i file in base al numero di risorsa e mantenere un archivio pronto per la verifica."
 pubDate: 2026-11-27
 readingMinutes: 7

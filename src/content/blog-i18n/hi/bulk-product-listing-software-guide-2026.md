@@ -1,5 +1,6 @@
 ---
 title: "थोक उत्पाद सूचीकरण सॉफ़्टवेयर: CSV/XLSX अपलोड Amazon, eBay, Etsy, Shopify और Trendyol (2026) पर कैसे काम करते हैं"
+seoTitle: "बल्क प्रोडक्ट लिस्टिंग सॉफ़्टवेयर गाइड (2026)"
 description: "उत्पादों को थोक में कैसे अपलोड करें: Amazon, eBay, Etsy, Shopify और Trendyol के लिए प्रत्येक प्लेटफ़ॉर्म का टेम्पलेट, आवश्यक फ़ील्ड और छवि URL नियम, साथ ही एक चेकलिस्ट।"
 pubDate: 2026-11-27
 readingMinutes: 7

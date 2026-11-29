@@ -1,5 +1,6 @@
 ---
 title: "Tailles des photos des catalogues Instagram, WhatsApp et Facebook (guide 2026)"
+seoTitle: "Tailles photo Instagram, WhatsApp, Facebook 2026"
 description: "Tailles des photos des catalogues Instagram Shops, Facebook Shops et WhatsApp : rapport carré, 500 px minimum, limite de 8 Mo, règles de recadrage et quel rapport est sûr."
 pubDate: 2026-11-27
 readingMinutes: 5

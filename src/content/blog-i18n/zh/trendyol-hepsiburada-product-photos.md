@@ -1,5 +1,6 @@
 ---
 title: "在 Trendyol 和 Hepsiburada 上销售：土耳其市场的产品照片提示"
+seoTitle: "Trendyol 与 Hepsiburada 商品图片技巧"
 description: "土耳其最大的市场 Trendyol 和 Hepsiburada 的实用产品照片指南：尺寸、白色背景、肖像时尚照片、土耳其语文件名和列表文件。"
 pubDate: 2026-11-26
 readingMinutes: 5

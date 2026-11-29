@@ -1,5 +1,6 @@
 ---
 title: "E-ticaret için ücretsiz toplu resim yeniden boyutlandırıcı: nelere dikkat edilmeli ve nasıl yapılmalı (2026)"
+seoTitle: "E-ticaret İçin Ücretsiz Toplu Boyutlandırma"
 description: "Ürün fotoğraflarını Amazon, Etsy ve Shopify için ücretsiz olarak toplu olarak yeniden boyutlandırma: yerleşik işletim sistemi araçları, tarayıcı araçları ve listelemeleri bozan kalite tuzakları."
 pubDate: 2026-11-27
 readingMinutes: 7

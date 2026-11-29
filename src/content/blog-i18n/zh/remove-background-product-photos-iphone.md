@@ -1,5 +1,6 @@
 ---
 title: "如何去除iPhone上产品照片的背景（3种方法）"
+seoTitle: "在 iPhone 上去除商品图片背景"
 description: "在 iPhone 上删除产品照片背景的三种方法：内置照片剪切、纯白色市场背景以及整个目录的批量删除 - 全部在设备上。"
 pubDate: 2026-11-26
 readingMinutes: 5

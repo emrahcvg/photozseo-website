@@ -1,5 +1,6 @@
 ---
 title: "46 のマーケットプレイスへの CSV/XLSX の一括インポート - 41 のプラットフォームを自動検出"
+seoTitle: "46マーケットプレイスへCSV/XLSX一括登録"
 description: "Shopify、Amazon、または Etsy エクスポートを photoZseo にドロップします。 41 のプラットフォームの署名を検出し、写真を並行してプルし、46 のマーケットプレイスに再エクスポートします。"
 pubDate: 2026-05-16
 readingMinutes: 7

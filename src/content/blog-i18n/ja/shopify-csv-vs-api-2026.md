@@ -1,5 +1,6 @@
 ---
 title: "Shopify CSV アップロードと直接 API: 2026 年にインディーズ販売者向けに実際に拡張される"
+seoTitle: "Shopify CSVとAdmin API: 拡張性は?(2026)"
 description: "CSV と管理 API を介した Shopify 製品インポートの 2026 年の実際的な内訳 - レート制限、エラー回復、監査証跡、各パスがいつ成功するか。"
 pubDate: 2026-05-12
 readingMinutes: 9

@@ -1,5 +1,6 @@
 ---
 title: "Hersteller-Produktfotografie für Export und Marktplätze 2026"
+seoTitle: "Produktfotografie für Hersteller im Export"
 description: "Wie ein Hersteller seine eigenen Produkte fotografieren und direkt verkaufen oder exportieren kann: konsistente Fotos, Farbvarianten, HS-Codes, mehrsprachige Kopien und Marktplätze."
 pubDate: 2026-11-27
 readingMinutes: 7

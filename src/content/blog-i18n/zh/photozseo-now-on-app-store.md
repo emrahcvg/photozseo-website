@@ -1,5 +1,6 @@
 ---
 title: "photoZseo 现已在 App Store 上：一张产品照片，46 个市场"
+seoTitle: "photoZseo 登陆 App Store：46 个电商平台"
 description: "photoZseo：iPhone 和 iPad 的 SEO 产品照片在 App Store 上实时显示。免费计划免费下载；付费计划从 $9.99/月起。这是它的作用和成本。"
 pubDate: 2026-11-26
 readingMinutes: 4

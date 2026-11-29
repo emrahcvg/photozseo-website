@@ -1,5 +1,6 @@
 ---
 title: "So listen Sie Produkte gleichzeitig auf mehreren Marktplätzen auf (Workflow 2026)"
+seoTitle: "Produkte auf mehreren Marktplätzen gleichzeitig"
 description: "Ein schrittweiser Multichannel-Workflow: ein Master-Produktdatensatz, ein Quellfotosatz, dann Größenanpassung pro Marktplatz, Titel und Prüfungen für Amazon, eBay und Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

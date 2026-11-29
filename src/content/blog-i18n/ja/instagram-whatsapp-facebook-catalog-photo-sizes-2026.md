@@ -1,5 +1,6 @@
 ---
 title: "Instagram、WhatsApp、Facebook カタログの写真サイズ (2026 ガイド)"
+seoTitle: "Instagram・WhatsApp・Facebookの写真サイズ2026"
 description: "Instagram ショップ、Facebook Shops および WhatsApp のカタログ写真のサイズ: 正方形の比率、最小 500 ピクセル、8 MB の制限、トリミング ルール、およびどの比率が安全か。"
 pubDate: 2026-11-27
 readingMinutes: 5

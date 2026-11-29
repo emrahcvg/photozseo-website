@@ -1,5 +1,6 @@
 ---
 title: "Fotografía de productos de fabricantes para exportación y mercados 2026"
+seoTitle: "Fotografía de producto para fabricantes (export)"
 description: "Cómo un fabricante puede fotografiar sus propios productos y venderlos directamente o exportarlos: fotografías consistentes, variantes de color, códigos HS, copia multilingüe y mercados."
 pubDate: 2026-11-27
 readingMinutes: 7

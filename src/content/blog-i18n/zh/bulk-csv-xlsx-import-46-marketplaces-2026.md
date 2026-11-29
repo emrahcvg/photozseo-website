@@ -1,5 +1,6 @@
 ---
 title: "批量 CSV/XLSX 导入 46 个市场 — 自动检测 41 个平台"
+seoTitle: "向 46 个电商平台批量导入 CSV/XLSX"
 description: "将 Shopify、Amazon 或 Etsy 导出拖放到 photoZseo 中。我们检测 41 个平台签名，并行提取照片并重新导出到 46 个市场。"
 pubDate: 2026-05-16
 readingMinutes: 7

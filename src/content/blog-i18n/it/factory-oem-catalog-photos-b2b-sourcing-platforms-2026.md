@@ -1,5 +1,6 @@
 ---
 title: "Foto del catalogo OEM di fabbrica per piattaforme di sourcing B2B nel 2026: cosa devono vedere gli acquirenti"
+seoTitle: "Foto catalogo OEM per sourcing B2B"
 description: "Come una fabbrica OEM/ODM dovrebbe fotografare un catalogo rivolto all'acquirente: immagini della pagina del prodotto, foto di campioni e dettagli, risposte alla richiesta di offerta e un PDF di preventivo, con una lista di controllo."
 pubDate: 2026-11-27
 readingMinutes: 8

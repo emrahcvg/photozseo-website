@@ -1,5 +1,6 @@
 ---
 title: "Prodotti dei produttori locali del Comune: foto e guida agli annunci online 2026"
+seoTitle: "Produttori locali: foto e schede prodotto"
 description: "Come un comune può fotografare ed elencare i prodotti dei produttori locali e delle cooperative femminili in un unico catalogo coerente, con uno standard visivo condiviso."
 pubDate: 2026-11-27
 readingMinutes: 8

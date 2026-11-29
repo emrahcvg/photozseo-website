@@ -1,5 +1,6 @@
 ---
 title: "Como nomear fotos de produtos para SEO (com exemplos)"
+seoTitle: "Como nomear fotos de produtos para SEO"
 description: "Google recomenda nomes de arquivo de imagem curtos e descritivos em vez de IMG_0421.jpg. Aqui está um padrão de nomenclatura simples para fotos de produtos, com exemplos para marketplaces e lojas online."
 pubDate: 2026-11-26
 readingMinutes: 4

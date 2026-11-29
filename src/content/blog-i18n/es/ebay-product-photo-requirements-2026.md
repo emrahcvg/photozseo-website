@@ -1,5 +1,6 @@
 ---
 title: "Requisitos de la fotografía eBay 2026: tamaño, reglas y qué bloquea un listado"
+seoTitle: "Requisitos de fotos eBay 2026: tamaño y reglas"
 description: "eBay requiere al menos una foto de 500 píxeles en el lado más largo y recomienda alrededor de 1600 × 1600 px. Aquí están las reglas oficiales de las imágenes y una lista de verificación antes de hacer la lista."
 pubDate: 2026-11-26
 readingMinutes: 4

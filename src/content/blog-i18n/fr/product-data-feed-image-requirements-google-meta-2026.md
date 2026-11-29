@@ -1,5 +1,6 @@
 ---
 title: "Exigences relatives aux images de flux de données produit : Google Merchant Center et Meta Catalog (2026)"
+seoTitle: "Flux produits : règles d'image Google et Meta"
 description: "Spécifications d'image pour les flux Google Merchant Center et Meta Catalog : pixels minimum, taille recommandée, formats, limites de fichiers et raison pour laquelle les images sont signalées."
 pubDate: 2026-11-27
 readingMinutes: 6

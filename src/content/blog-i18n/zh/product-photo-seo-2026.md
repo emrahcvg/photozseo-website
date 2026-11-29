@@ -1,5 +1,6 @@
 ---
 title: "产品照片SEO 2026：Google和ChatGPT实际读取的13个字段"
+seoTitle: "商品图片 SEO：13 个关键字段"
 description: "搜索引擎和法学硕士从 2026 年产品列表中提取内容的逐字段细分，以及对两者产生推动作用的 13 个输入。"
 pubDate: 2026-05-12
 readingMinutes: 9

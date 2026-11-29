@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: Wie Produktfotografie tatsächlich Rankings verändert"
+seoTitle: "Etsy-SEO: So beeinflussen Produktfotos Rankings"
 description: "Warum das richtige Foto auf Etsy gefunden wird – Dateinamenstruktur, Alternativtext und die Spezifikationen, die dem Bildcrawler von Etsy zugeordnet sind."
 pubDate: 2026-05-09
 readingMinutes: 4

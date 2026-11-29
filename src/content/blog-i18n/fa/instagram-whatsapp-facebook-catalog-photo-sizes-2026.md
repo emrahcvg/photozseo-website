@@ -1,5 +1,6 @@
 ---
 title: "اندازه عکس Instagram، WhatsApp و کاتالوگ فیس بوک (راهنمای 2026)"
+seoTitle: "اندازه عکس Instagram، WhatsApp و Facebook 2026"
 description: "فروشگاه Instagram، Facebook Shops و WhatsApp کاتالوگ اندازه عکس: نسبت مربع، حداقل 500 پیکسل، محدودیت 8 مگابایت، قوانین برش و نسبت ایمن است."
 pubDate: 2026-11-27
 readingMinutes: 5

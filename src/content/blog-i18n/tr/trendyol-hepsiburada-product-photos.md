@@ -1,5 +1,6 @@
 ---
 title: "Trendyol ve Hepsiburada'da Satış: Türkiye pazaryerleri için ürün fotoğrafı ipuçları"
+seoTitle: "Trendyol ve Hepsiburada Ürün Fotoğrafı İpuçları"
 description: "Türkiye'nin en büyük pazaryerleri Trendyol ve Hepsiburada için pratik ürün fotoğrafı rehberi: boyutlar, beyaz arka planlar, portre moda fotoğrafları, Türkçe dosya adları ve listeleme dosyaları."
 pubDate: 2026-11-26
 readingMinutes: 5

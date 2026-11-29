@@ -1,5 +1,6 @@
 ---
 title: "Erros na lista de produtos que fazem com que as listagens sejam suprimidas ou rejeitadas (2026)"
+seoTitle: "Erros que suprimem seus anúncios (2026)"
 description: "Por que as listagens Amazon são suprimidas, as fotos eBay são bloqueadas e as listagens Etsy são removidas: causas de imagem, título e atributos, verificadas em páginas oficiais."
 pubDate: 2026-11-27
 readingMinutes: 7

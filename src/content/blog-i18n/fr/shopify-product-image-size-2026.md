@@ -1,5 +1,6 @@
 ---
 title: "Taille de l'image du produit Shopify 2026 : pourquoi 2048 × 2048 px est le choix sûr"
+seoTitle: "Taille d'image Shopify 2026 : 2048×2048"
 description: "Shopify recommande 2 048 × 2 048 px pour les photos de produits carrées. Voici pourquoi les images carrées sont importantes pour votre thème, quelle doit être la taille des fichiers et comment conserver la rapidité des pages."
 pubDate: 2026-11-26
 readingMinutes: 4

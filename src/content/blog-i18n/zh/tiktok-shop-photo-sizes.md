@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop 照片尺寸：完整的 2026 年指南"
+seoTitle: "TikTok Shop 图片尺寸：2026 年完整指南"
 description: "TikTok Shop 所需的每个图像尺寸、长宽比和格式 - 涵盖产品照片、主横幅和实时销售图块。"
 pubDate: 2026-05-10
 readingMinutes: 4

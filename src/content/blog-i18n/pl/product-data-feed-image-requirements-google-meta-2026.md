@@ -1,5 +1,6 @@
 ---
 title: "Wymagania dotyczące obrazu w pliku danych produktów: Google Merchant Center i Meta Catalog (2026)"
+seoTitle: "Zdjęcia w feedach: zasady Google i Meta (2026)"
 description: "Specyfikacje obrazów dla kanałów Google Merchant Center i Meta Catalog: minimalna liczba pikseli, zalecany rozmiar, formaty, limity plików i przyczyny oflagowania obrazów."
 pubDate: 2026-11-27
 readingMinutes: 6

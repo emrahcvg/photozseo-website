@@ -1,5 +1,6 @@
 ---
 title: "Bildanforderungen für Produktdaten-Feeds: Google Merchant Center und Metakatalog (2026)"
+seoTitle: "Feed-Bildregeln: Google & Meta (2026)"
 description: "Bildspezifikationen für Google Merchant Center- und Metakatalog-Feeds: Mindestpixel, empfohlene Größe, Formate, Dateibeschränkungen und warum Bilder gekennzeichnet werden."
 pubDate: 2026-11-27
 readingMinutes: 6

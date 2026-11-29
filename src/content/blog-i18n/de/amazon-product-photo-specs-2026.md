@@ -1,5 +1,6 @@
 ---
 title: "Amazon-Produktfotoanforderungen im Jahr 2026"
+seoTitle: "Amazon-Produktfoto-Anforderungen 2026"
 description: "Genaue Größen, Dateitypen und Hintergrundregeln, die Amazon bei Produktbildern durchsetzt – und wie diese beim ersten Upload weitergegeben werden."
 pubDate: 2026-05-08
 readingMinutes: 5

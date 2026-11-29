@@ -1,5 +1,6 @@
 ---
 title: "Errores en las listas de productos que provocan que las listas se supriman o rechacen (2026)"
+seoTitle: "Errores de listado que suprimen productos"
 description: "Por qué se suprimen los listados de Amazon, se bloquean las fotos de eBay y se eliminan los listados de Etsy: causas de imagen, título y atributos, comparados con las páginas oficiales."
 pubDate: 2026-11-27
 readingMinutes: 7

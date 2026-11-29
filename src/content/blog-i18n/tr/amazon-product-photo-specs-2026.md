@@ -1,5 +1,6 @@
 ---
 title: "2026'da Amazon ürün fotoğrafı gereksinimleri"
+seoTitle: "Amazon ürün fotoğrafı gereksinimleri 2026"
 description: "Amazon'un ürün görselleri üzerinde uyguladığı tam boyutlar, dosya türleri ve arka plan kuralları ve bunların ilk yüklemede nasıl iletileceği."
 pubDate: 2026-05-08
 readingMinutes: 5

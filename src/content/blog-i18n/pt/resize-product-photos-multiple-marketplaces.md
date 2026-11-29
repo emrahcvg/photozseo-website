@@ -1,5 +1,6 @@
 ---
 title: "Como redimensionar fotos de produtos para vários mercados ao mesmo tempo"
+seoTitle: "Redimensionar fotos para vários marketplaces"
 description: "Amazon, eBay, Etsy, Shopify e Trendyol desejam tamanhos de imagem diferentes. Um fluxo de trabalho passo a passo para fotografar uma vez e exportar todas as versões do mercado – tamanhos, planos de fundo, compactação e nomes de arquivos."
 pubDate: 2026-11-26
 readingMinutes: 5

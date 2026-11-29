@@ -1,5 +1,6 @@
 ---
 title: "Produktfotos mit weißem Hintergrund: Die RGB 255-Regel erklärt"
+seoTitle: "Produktfotos mit weißem Hintergrund: RGB 255"
 description: "Amazon und Walmart erfordern ein reinweißes Hauptbild (RGB 255, 255, 255). Warum nahezu Weiß fehlschlägt, wie Sie Ihren Hintergrund überprüfen und wie Sie aus einem iPhone-Foto echtes Weiß erhalten."
 pubDate: 2026-11-26
 readingMinutes: 4

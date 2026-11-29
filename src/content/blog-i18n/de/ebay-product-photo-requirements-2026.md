@@ -1,5 +1,6 @@
 ---
 title: "eBay-Fotoanforderungen 2026: Größe, Regeln und was zur Sperrung eines Eintrags führt"
+seoTitle: "eBay-Fotoanforderungen 2026: Größe & Regeln"
 description: "eBay erfordert mindestens ein Foto mit 500 Pixeln auf der längsten Seite und empfiehlt etwa 1600 × 1600 Pixel. Hier finden Sie die offiziellen Bildregeln und eine Checkliste vor der Auflistung."
 pubDate: 2026-11-26
 readingMinutes: 4

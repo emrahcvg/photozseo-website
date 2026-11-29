@@ -1,5 +1,6 @@
 ---
 title: "Wymagania dotyczące zdjęć eBay 2026: rozmiar, zasady i elementy blokowania wpisu"
+seoTitle: "Wymagania eBay dla zdjęć 2026: rozmiar i zasady"
 description: "eBay wymaga co najmniej jednego zdjęcia o długości 500 pikseli na dłuższym boku i zaleca około 1600 × 1600 pikseli. Oto oficjalne zasady dotyczące zdjęć i lista kontrolna przed wystawieniem na aukcję."
 pubDate: 2026-11-26
 readingMinutes: 4

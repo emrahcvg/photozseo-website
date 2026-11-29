@@ -1,5 +1,6 @@
 ---
 title: "Construtor de cotações B2B para comércio eletrônico: IVA, IBAN, códigos HS e assinatura eletrônica em 2026"
+seoTitle: "Orçamentos B2B: IVA, IBAN e códigos HS (2026)"
 description: "Uma referência de 2026 para vendedores independentes de comércio eletrônico que criam cotações B2B – modos de IVA, IBAN, códigos HS, Incoterms 2020, legalidade de assinatura eletrônica e um fluxo de trabalho prático."
 pubDate: 2026-05-12
 readingMinutes: 10

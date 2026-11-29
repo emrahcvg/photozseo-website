@@ -1,5 +1,6 @@
 ---
 title: "Come elencare i prodotti su più marketplace contemporaneamente (flusso di lavoro 2026)"
+seoTitle: "Pubblicare su più marketplace in una volta"
 description: "Un flusso di lavoro multicanale passo dopo passo: un record del prodotto principale, un set di foto di origine, quindi ridimensionamento, titoli e controlli per marketplace per Amazon, eBay e Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "بلک پروڈکٹ لسٹنگ سافٹ ویئر: CSV/XLSX اپ لوڈز Amazon، eBay، Etsy، Shopify اور Trendyol (2026) پر کیسے کام کرتے ہیں"
+seoTitle: "بلک پروڈکٹ لسٹنگ سافٹ ویئر گائیڈ (2026)"
 description: "پروڈکٹس کو بلک اپ لوڈ کرنے کا طریقہ: Amazon، eBay، Etsy، Shopify اور Trendyol کے لیے ہر پلیٹ فارم کی ٹیمپلیٹ، مطلوبہ فیلڈز اور تصویری URL کے قواعد، نیز ایک چیک لسٹ۔"
 pubDate: 2026-11-27
 readingMinutes: 7

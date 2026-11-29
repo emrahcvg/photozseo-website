@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: cómo la fotografía de productos realmente mueve las clasificaciones"
+seoTitle: "SEO en Etsy: cómo las fotos mueven el ranking"
 description: "Por qué se encuentra la foto correcta en Etsy: estructura del nombre de archivo, texto alternativo y las especificaciones que se asignan al rastreador de imágenes de Etsy."
 pubDate: 2026-05-09
 readingMinutes: 4

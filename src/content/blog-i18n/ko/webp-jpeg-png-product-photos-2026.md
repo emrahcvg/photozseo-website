@@ -1,5 +1,6 @@
 ---
 title: "제품 사진의 WebP vs JPEG vs PNG: 2026년 벤치마크"
+seoTitle: "상품 사진 WebP vs JPEG vs PNG(2026)"
 description: "제품 사진을 위한 WebP, JPEG 및 PNG의 2026년 벤치마크 — 파일 크기, 시각적 품질, 마켓플레이스 지원 및 플랫폼별 올바른 형식."
 pubDate: 2026-05-12
 readingMinutes: 8

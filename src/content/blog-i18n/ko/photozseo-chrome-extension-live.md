@@ -1,5 +1,6 @@
 ---
 title: "Chrome용 photoZseo가 출시되었습니다. 브라우저에서 마켓플레이스 제품 사진을 준비하세요."
+seoTitle: "photoZseo Chrome 출시: 마켓플레이스 사진"
 description: "photoZseo Chrome 확장은 이제 Chrome 웹 스토어에 있습니다. 탐색하는 동안 제품 사진을 수집하고, 마켓플레이스에 맞게 크기를 조정하고, SEO를 위해 이름을 바꾸고, ZIP, CSV 또는 Excel로 내보냅니다. 무료로 시작할 수 있습니다."
 pubDate: 2026-11-27
 readingMinutes: 4

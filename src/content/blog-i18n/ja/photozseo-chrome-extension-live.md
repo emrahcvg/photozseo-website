@@ -1,5 +1,6 @@
 ---
 title: "Chrome 用の photoZseo が公開されました: ブラウザからマーケットプレイスの製品写真を準備します"
+seoTitle: "photoZseo for Chrome公開: マーケットプレイス写真"
 description: "photoZseo Chrome 拡張機能は現在、Chrome Web ストアにあります。閲覧中に製品写真を収集し、マーケットプレイス用にサイズ変更し、SEO 用に名前を変更して、ZIP、CSV、または Excel にエクスポートします。無料で始められます。"
 pubDate: 2026-11-27
 readingMinutes: 4

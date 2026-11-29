@@ -1,5 +1,6 @@
 ---
 title: "Produktfotografie mit einem iPhone für E-Commerce: ein praktisches Setup für 2026"
+seoTitle: "Produktfotografie mit dem iPhone: Setup 2026"
 description: "So machen Sie Produktfotos mit Ihrem Telefon: Licht, Hintergrund, sieben Blickwinkel, Kameraeinstellungen, Bearbeitungsablauf und eine Checkliste zur Vorbereitung der Angebote."
 pubDate: 2026-11-27
 readingMinutes: 7

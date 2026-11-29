@@ -1,5 +1,6 @@
 ---
 title: "Téléchargement CSV Shopify vs API directe : qui s'adapte réellement aux vendeurs indépendants en 2026"
+seoTitle: "Shopify : CSV ou API Admin, lequel ? (2026)"
 description: "Une répartition pratique en 2026 des importations de produits Shopify via CSV par rapport à l'API Admin : limites de débit, récupération des erreurs, piste d'audit et moment où chaque chemin gagne."
 pubDate: 2026-05-12
 readingMinutes: 9

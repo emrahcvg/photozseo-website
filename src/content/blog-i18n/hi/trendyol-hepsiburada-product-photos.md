@@ -1,5 +1,6 @@
 ---
 title: "Trendyol और Hepsiburada पर बिक्री: तुर्की बाजारों के लिए उत्पाद फोटो युक्तियाँ"
+seoTitle: "Trendyol और Hepsiburada प्रोडक्ट फ़ोटो टिप्स"
 description: "तुर्की के सबसे बड़े बाजारों Trendyol और Hepsiburada के लिए व्यावहारिक उत्पाद फोटो मार्गदर्शन: आकार, सफेद पृष्ठभूमि, पोर्ट्रेट फैशन फोटो, तुर्की फ़ाइल नाम और लिस्टिंग फ़ाइलें।"
 pubDate: 2026-11-26
 readingMinutes: 5

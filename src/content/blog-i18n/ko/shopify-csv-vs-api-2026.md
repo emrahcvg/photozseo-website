@@ -1,5 +1,6 @@
 ---
 title: "Shopify CSV 업로드와 직접 API: 2026년 인디 판매자를 위해 실제로 확장됩니다."
+seoTitle: "Shopify CSV vs Admin API: 확장성은?(2026)"
 description: "CSV와 Admin API를 통한 Shopify 제품 가져오기에 대한 실제 2026년 분석 — 속도 제한, 오류 복구, 감사 추적 및 각 경로가 승리하는 경우."
 pubDate: 2026-05-12
 readingMinutes: 9

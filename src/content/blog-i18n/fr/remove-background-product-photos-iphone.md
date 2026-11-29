@@ -1,5 +1,6 @@
 ---
 title: "Comment supprimer l'arrière-plan des photos de produits sur iPhone (3 façons)"
+seoTitle: "Supprimer l'arrière-plan d'une photo sur iPhone"
 description: "Trois façons de supprimer l'arrière-plan des photos de produits sur iPhone : la découpe de photos intégrée, un arrière-plan de marché blanc pur et la suppression par lots d'un catalogue entier, le tout sur l'appareil."
 pubDate: 2026-11-26
 readingMinutes: 5

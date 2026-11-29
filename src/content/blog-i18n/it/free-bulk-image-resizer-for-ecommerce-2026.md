@@ -1,5 +1,6 @@
 ---
 title: "Ridimensionatore di immagini in blocco gratuito per l'e-commerce: cosa cercare e come farlo (2026)"
+seoTitle: "Ridimensionatore immagini gratuito (2026)"
 description: "Come ridimensionare gratuitamente in batch le foto dei prodotti per Amazon, Etsy e Shopify: strumenti del sistema operativo integrati, strumenti del browser e trappole della qualità che rovinano le inserzioni."
 pubDate: 2026-11-27
 readingMinutes: 7

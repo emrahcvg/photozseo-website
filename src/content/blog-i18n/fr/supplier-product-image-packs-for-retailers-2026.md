@@ -1,5 +1,6 @@
 ---
 title: "Pack d'images de produits fournisseurs pour les détaillants : comment en créer un en 2026"
+seoTitle: "Packs d'images fournisseur pour revendeurs"
 description: "Comment les fournisseurs créent un pack d'images de produits pour les revendeurs : structure des dossiers, nom des fichiers, niveaux de taille, note sur les droits d'utilisation et CSV de mappage des SKU."
 pubDate: 2026-11-27
 readingMinutes: 7

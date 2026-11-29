@@ -1,5 +1,6 @@
 ---
 title: "Bezpłatny zbiorczy moduł zmiany rozmiaru obrazu dla e-commerce: na co zwrócić uwagę i jak to zrobić (2026)"
+seoTitle: "Darmowy masowy zmieniacz rozmiaru zdjęć (2026)"
 description: "Jak bezpłatnie grupowo zmieniać rozmiar zdjęć produktów dla Amazon, Etsy i Shopify: wbudowane narzędzia systemu operacyjnego, narzędzia przeglądarki i pułapki jakości, które psują oferty."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "Photographie de produits avec un iPhone pour le e-commerce : une configuration pratique pour 2026"
+seoTitle: "Photo produit à l'iPhone : installation 2026"
 description: "Comment prendre des photos de produits avec votre téléphone : lumière, arrière-plan, sept angles, paramètres de l'appareil photo, flux d'édition et liste de contrôle qui prépare les listes."
 pubDate: 2026-11-27
 readingMinutes: 7

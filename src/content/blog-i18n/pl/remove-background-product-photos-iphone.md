@@ -1,5 +1,6 @@
 ---
 title: "Jak usunąć tło ze zdjęć produktów na iPhone (3 sposoby)"
+seoTitle: "Usuwanie tła zdjęć produktów na iPhonie"
 description: "Trzy sposoby usuwania tła ze zdjęć produktów na iPhone: wbudowana wycinanka do zdjęć, czysto białe tło z rynku i usuwanie partii dla całego katalogu — wszystko na urządzeniu."
 pubDate: 2026-11-26
 readingMinutes: 5

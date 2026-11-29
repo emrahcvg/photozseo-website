@@ -1,5 +1,6 @@
 ---
 title: "2026年Amazon产品照片要求"
+seoTitle: "2026 年 Amazon 产品图片要求"
 description: "Amazon 对产品图像强制执行的确切大小、文件类型和背景规则 - 以及如何在首次上传时传递它们。"
 pubDate: 2026-05-08
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "Cómo publicar productos en varios mercados a la vez (flujo de trabajo 2026)"
+seoTitle: "Publica en varios marketplaces a la vez"
 description: "Un flujo de trabajo multicanal paso a paso: un registro maestro de producto, un conjunto de fotografías de origen, luego cambio de tamaño por mercado, títulos y comprobaciones para Amazon, eBay y Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

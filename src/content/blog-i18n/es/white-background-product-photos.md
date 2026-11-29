@@ -1,5 +1,6 @@
 ---
 title: "Fotografías de productos con fondo blanco: explicación de la regla RGB 255"
+seoTitle: "Fotos de producto con fondo blanco: RGB 255"
 description: "Amazon y Walmart requieren una imagen principal en blanco puro (RGB 255, 255, 255). Por qué falla el casi blanco, cómo verificar el fondo y cómo obtener un blanco verdadero a partir de una foto iPhone."
 pubDate: 2026-11-26
 readingMinutes: 4

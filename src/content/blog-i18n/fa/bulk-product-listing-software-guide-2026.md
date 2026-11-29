@@ -1,5 +1,6 @@
 ---
 title: "نرم افزار فهرست انبوه محصولات: نحوه کار آپلودهای CSV/XLSX در Amazon، eBay، Etsy، Shopify و Trendyol (2026)"
+seoTitle: "راهنمای نرم‌افزار ثبت انبوه محصول (2026)"
 description: "نحوه آپلود انبوه محصولات: الگوی هر پلتفرم، فیلدهای لازم و قوانین URL تصویر برای Amazon، eBay، Etsy، Shopify و Trendyol، به علاوه یک چک لیست."
 pubDate: 2026-11-27
 readingMinutes: 7

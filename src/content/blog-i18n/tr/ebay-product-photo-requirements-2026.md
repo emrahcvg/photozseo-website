@@ -1,5 +1,6 @@
 ---
 title: "eBay fotoğraf gereksinimleri 2026: boyut, kurallar ve bir girişin engellenmesine neden olan şeyler"
+seoTitle: "eBay Fotoğraf Gereksinimleri 2026: Boyut/Kural"
 description: "eBay, en uzun kenarı 500 piksel olan en az bir fotoğraf gerektirir ve yaklaşık 1600 × 1600 piksel önerilir. İşte listelemeden önce resmi resim kuralları ve bir kontrol listesi."
 pubDate: 2026-11-26
 readingMinutes: 4

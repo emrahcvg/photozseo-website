@@ -1,5 +1,6 @@
 ---
 title: "Ürün veri feed'i görseli gereksinimleri: Google Merchant Center ve Meta Katalog (2026)"
+seoTitle: "Ürün Feed Görsel Kuralları: Google, Meta (2026)"
 description: "Google Merchant Center ve Meta Katalog feed'leri için resim özellikleri: minimum piksel, önerilen boyut, biçimler, dosya sınırları ve resimlerin neden işaretlendiği."
 pubDate: 2026-11-27
 readingMinutes: 6

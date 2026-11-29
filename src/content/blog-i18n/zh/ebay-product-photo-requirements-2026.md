@@ -1,5 +1,6 @@
 ---
 title: "2026 年 eBay 照片要求：尺寸、规则以及哪些内容会被屏蔽"
+seoTitle: "2026 年 eBay 图片要求：尺寸与规则"
 description: "eBay 要求至少一张最长边为 500 像素的照片，建议约 1600 × 1600 像素。以下是官方图片规则和清单之前的清单。"
 pubDate: 2026-11-26
 readingMinutes: 4

@@ -1,5 +1,6 @@
 ---
 title: "Générateur de devis B2B pour le e-commerce : TVA, IBAN, codes HS et signature électronique en 2026"
+seoTitle: "Devis B2B : TVA, IBAN et codes HS (2026)"
 description: "Une référence 2026 pour les vendeurs de commerce électronique indépendants qui établissent des devis B2B : modes TVA, IBAN, codes HS, Incoterms 2020, légalité de la signature électronique et flux de travail pratique."
 pubDate: 2026-05-12
 readingMinutes: 10

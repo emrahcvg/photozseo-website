@@ -1,5 +1,6 @@
 ---
 title: "B2B-Angebotsersteller für E-Commerce: Mehrwertsteuer, IBAN, HS-Codes und elektronische Signatur im Jahr 2026"
+seoTitle: "B2B-Angebote: USt, IBAN & HS-Codes (2026)"
 description: "Eine Referenz aus dem Jahr 2026 für unabhängige E-Commerce-Verkäufer, die B2B-Angebote erstellen – Mehrwertsteuermodi, IBAN, HS-Codes, Incoterms 2020, Legalität der elektronischen Signatur und ein praktischer Arbeitsablauf."
 pubDate: 2026-05-12
 readingMinutes: 10

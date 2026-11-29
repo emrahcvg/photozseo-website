@@ -1,5 +1,6 @@
 ---
 title: "Tamaños de fotos del catálogo Instagram, WhatsApp y Facebook (guía 2026)"
+seoTitle: "Tamaños de foto Instagram, WhatsApp y Facebook"
 description: "Tamaños de fotografías de catálogo de Instagram Shops, Facebook Shops y WhatsApp: proporción cuadrada, mínimo de 500 px, límite de 8 MB, reglas de recorte y qué proporción es segura."
 pubDate: 2026-11-27
 readingMinutes: 5

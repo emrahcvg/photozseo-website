@@ -1,5 +1,6 @@
 ---
 title: "متطلبات صورة خلاصة بيانات المنتج: Google Merchant Center وكتالوج Meta (2026)"
+seoTitle: "قواعد صور الخلاصة: Google وMeta (2026)"
 description: "مواصفات الصور لخلاصات Google Merchant Center وكتالوج Meta: الحد الأدنى من وحدات البكسل والحجم الموصى به والتنسيقات وحدود الملفات وسبب وضع علامة على الصور."
 pubDate: 2026-11-27
 readingMinutes: 6

@@ -1,5 +1,6 @@
 ---
 title: "Foto prodotto su sfondo bianco: spiegata la regola RGB 255"
+seoTitle: "Foto su sfondo bianco: la regola RGB 255"
 description: "Amazon e Walmart richiedono un'immagine principale in bianco puro (RGB 255, 255, 255). Perché il quasi bianco fallisce, come controllare lo sfondo e come ottenere il vero bianco da una foto iPhone."
 pubDate: 2026-11-26
 readingMinutes: 4

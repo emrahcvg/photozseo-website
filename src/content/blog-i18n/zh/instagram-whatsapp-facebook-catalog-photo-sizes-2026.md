@@ -1,5 +1,6 @@
 ---
 title: "Instagram、WhatsApp 和 Facebook 目录照片尺寸（2026 年指南）"
+seoTitle: "2026 年 Instagram、WhatsApp、Facebook 图片尺寸"
 description: "Instagram 商店、Facebook Shops 和 WhatsApp 目录照片尺寸：方形比例、最小 500 像素、8 MB 限制、裁剪规则以及哪个比例是安全的。"
 pubDate: 2026-11-27
 readingMinutes: 5

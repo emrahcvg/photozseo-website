@@ -1,5 +1,6 @@
 ---
 title: "Sınır ötesi satış 2026: Bağımsız satıcılar ICP olmadan 1,4 milyar Çinli alıcıya nasıl ulaşıyor?"
+seoTitle: "ICP Olmadan Çin'e Satış (2026)"
 description: "Çinli bir kuruluşa veya ICP lisansına sahip olmayan bağımsız satıcılar için Temu, SHEIN, DHgate, Çin Malı ve Küresel Kaynaklara yönelik pratik bir 2026 kılavuzu."
 pubDate: 2026-05-12
 readingMinutes: 10

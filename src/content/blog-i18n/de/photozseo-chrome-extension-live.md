@@ -1,5 +1,6 @@
 ---
 title: "photoZseo für Chrome ist live: Bereiten Sie Marktplatz-Produktfotos in Ihrem Browser vor"
+seoTitle: "photoZseo für Chrome ist live: Marktplatzfotos"
 description: "Die Erweiterung photoZseo Chrome ist jetzt im Chrome Web Store erhältlich. Sammeln Sie Produktfotos beim Stöbern, ändern Sie die Größe für Marktplätze, benennen Sie sie für SEO um und exportieren Sie sie als ZIP, CSV oder Excel. Freier Start."
 pubDate: 2026-11-27
 readingMinutes: 4

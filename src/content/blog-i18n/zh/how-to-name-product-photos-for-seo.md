@@ -1,5 +1,6 @@
 ---
 title: "如何为 SEO 命名产品照片（附示例）"
+seoTitle: "如何为 SEO 命名商品图片"
 description: "Google 建议使用简短的描述性图像文件名，而不是 IMG_0421.jpg。这是产品照片的简单命名模式，以及市场和在线商店的示例。"
 pubDate: 2026-11-26
 readingMinutes: 4

@@ -1,5 +1,6 @@
 ---
 title: "Software per l'elenco di prodotti in blocco: come funzionano i caricamenti CSV/XLSX su Amazon, eBay, Etsy, Shopify e Trendyol (2026)"
+seoTitle: "Guida ai software per schede in blocco (2026)"
 description: "Come caricare in blocco i prodotti: modello di ciascuna piattaforma, campi obbligatori e regole URL immagine per Amazon, eBay, Etsy, Shopify e Trendyol, oltre a una lista di controllo."
 pubDate: 2026-11-27
 readingMinutes: 7

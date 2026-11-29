@@ -1,5 +1,6 @@
 ---
 title: "用于电子商务的免费批量图像缩放器：寻找什么以及如何做（2026）"
+seoTitle: "电商免费批量图片尺寸调整工具（2026）"
 description: "如何免费批量调整 Amazon、Etsy 和 Shopify 的产品照片大小：内置操作系统工具、浏览器工具以及破坏列表的质量陷阱。"
 pubDate: 2026-11-27
 readingMinutes: 7

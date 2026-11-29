@@ -1,5 +1,6 @@
 ---
 title: "2026년 B2B 소싱 플랫폼 공장 OEM 카탈로그 사진: 바이어가 봐야 할 것"
+seoTitle: "B2B 소싱을 위한 공장 OEM 카탈로그 사진"
 description: "OEM/ODM 공장이 구매자용 카탈로그를 촬영하는 방법: 제품 페이지 이미지, 샘플 및 상세 사진, RFQ 답변, 견적 PDF(체크리스트 포함)."
 pubDate: 2026-11-27
 readingMinutes: 8

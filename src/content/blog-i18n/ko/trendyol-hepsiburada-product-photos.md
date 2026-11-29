@@ -1,5 +1,6 @@
 ---
 title: "Trendyol 및 Hepsiburada에서 판매: 터키 마켓플레이스를 위한 제품 사진 팁"
+seoTitle: "Trendyol·Hepsiburada 상품 사진 팁"
 description: "터키 최대 마켓플레이스인 Trendyol 및 Hepsiburada에 대한 실용적인 제품 사진 안내: 크기, 흰색 배경, 인물 패션 사진, 터키어 파일 이름 및 목록 파일."
 pubDate: 2026-11-26
 readingMinutes: 5

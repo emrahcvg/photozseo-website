@@ -1,5 +1,6 @@
 ---
 title: "Jak nazwać zdjęcia produktów pod kątem SEO (z przykładami)"
+seoTitle: "Jak nazywać zdjęcia produktów pod SEO"
 description: "Google zaleca krótkie, opisowe nazwy plików obrazów zamiast IMG_0421.jpg. Oto prosty wzór nazewnictwa zdjęć produktów wraz z przykładami dla platform handlowych i sklepów internetowych."
 pubDate: 2026-11-26
 readingMinutes: 4

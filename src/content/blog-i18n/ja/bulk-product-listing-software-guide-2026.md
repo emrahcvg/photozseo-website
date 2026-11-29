@@ -1,5 +1,6 @@
 ---
 title: "一括商品リスト ソフトウェア: Amazon、eBay、Etsy、Shopify、Trendyol での CSV/XLSX アップロードの仕組み (2026)"
+seoTitle: "一括商品登録ソフト完全ガイド(2026)"
 description: "商品を一括アップロードする方法: 各プラットフォームのテンプレート、Amazon、eBay、Etsy、Shopify、Trendyol の必須フィールドと画像 URL ルール、およびチェックリスト。"
 pubDate: 2026-11-27
 readingMinutes: 7

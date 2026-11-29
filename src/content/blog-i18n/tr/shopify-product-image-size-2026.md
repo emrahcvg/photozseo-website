@@ -1,5 +1,6 @@
 ---
 title: "Shopify ürün görseli boyutu 2026: neden 2048 × 2048 piksel güvenli seçimdir"
+seoTitle: "Shopify Ürün Görseli Boyutu 2026: 2048×2048"
 description: "Shopify, kare ürün fotoğrafları için 2048 × 2048 piksel çözünürlüğünü önerir. İşte kare resimlerin temanız için neden önemli olduğu, dosyaların ne kadar büyük olması gerektiği ve sayfaların nasıl hızlı tutulacağı."
 pubDate: 2026-11-26
 readingMinutes: 4

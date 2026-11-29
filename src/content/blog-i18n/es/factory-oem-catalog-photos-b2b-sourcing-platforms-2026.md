@@ -1,5 +1,6 @@
 ---
 title: "Fotografías del catálogo OEM de fábrica para plataformas de abastecimiento B2B en 2026: lo que los compradores deben ver"
+seoTitle: "Fotos de catálogo OEM para plataformas B2B"
 description: "Cómo una fábrica OEM/ODM debe fotografiar un catálogo orientado al comprador: imágenes de la página del producto, fotografías de muestra y detalles, respuestas a RFQ y un PDF de cotización, con una lista de verificación."
 pubDate: 2026-11-27
 readingMinutes: 8

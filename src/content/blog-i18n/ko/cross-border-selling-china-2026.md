@@ -1,5 +1,6 @@
 ---
 title: "2026년 국경 간 판매: 인디 판매자가 ICP 없이 14억 명의 중국 구매자에게 도달하는 방법"
+seoTitle: "ICP 없이 중국에 판매하기(2026)"
 description: "중국 법인이나 ICP 라이선스가 없는 인디 판매자를 위한 Temu, SHEIN, DHgate, Made-in-China 및 Global Sources에 대한 실용적인 2026년 가이드입니다."
 pubDate: 2026-05-12
 readingMinutes: 10

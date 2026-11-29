@@ -1,5 +1,6 @@
 ---
 title: "Generador de cotizaciones B2B para comercio electrónico: IVA, IBAN, códigos HS y firma electrónica en 2026"
+seoTitle: "Presupuestos B2B: IVA, IBAN y códigos HS (2026)"
 description: "Una referencia de 2026 para vendedores independientes de comercio electrónico que crean cotizaciones B2B: modos de IVA, IBAN, códigos HS, Incoterms 2020, legalidad de la firma electrónica y un flujo de trabajo práctico."
 pubDate: 2026-05-12
 readingMinutes: 10

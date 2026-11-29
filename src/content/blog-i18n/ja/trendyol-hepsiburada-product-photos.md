@@ -1,5 +1,6 @@
 ---
 title: "Trendyol および Hepsiburada での販売: トルコのマーケットプレイス向けの製品写真のヒント"
+seoTitle: "TrendyolとHepsiburadaの商品写真のコツ"
 description: "トルコ最大の市場である Trendyol および Hepsiburada 向けの実用的な製品写真ガイド: サイズ、白い背景、ポートレートのファッション写真、トルコ語のファイル名、ファイルのリスト。"
 pubDate: 2026-11-26
 readingMinutes: 5

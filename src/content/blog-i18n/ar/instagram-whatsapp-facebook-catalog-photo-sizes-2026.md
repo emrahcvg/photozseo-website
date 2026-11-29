@@ -1,5 +1,6 @@
 ---
 title: "أحجام صور كتالوج Instagram وWhatsApp وFacebook (دليل 2026)"
+seoTitle: "أحجام صور Instagram وWhatsApp وFacebook 2026"
 description: "أحجام صور كتالوج Instagram وFacebook Shops وWhatsApp: النسبة المربعة، الحد الأدنى 500 بكسل، الحد الأقصى 8 ميجابايت، قواعد الاقتصاص والنسبة الآمنة."
 pubDate: 2026-11-27
 readingMinutes: 5

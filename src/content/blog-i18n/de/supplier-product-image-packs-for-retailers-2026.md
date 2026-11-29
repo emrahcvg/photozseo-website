@@ -1,5 +1,6 @@
 ---
 title: "Paket mit Lieferanten-Produktbildern für Einzelhändler: So erstellen Sie eines im Jahr 2026"
+seoTitle: "Lieferanten-Bildpakete für Händler"
 description: "Wie Lieferanten ein Produktbildpaket für Wiederverkäufer erstellen: Ordnerstruktur, Dateibenennung, Größenstufen, ein Hinweis zu Nutzungsrechten und eine CSV-Datei zur SKU-Zuordnung."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "photoZseo artık App Store'de: bir ürün fotoğrafı, 46 pazar yeri"
+seoTitle: "photoZseo App Store'da: 46 Pazaryeri"
 description: "photoZseo: SEO Ürün Fotoğrafı iPhone ve iPad için App Store'de yayında. Ücretsiz bir planla indirmesi ücretsiz; $9.99/ay'dan başlayan ücretli planlar. İşte ne işe yaradığı ve maliyetinin ne kadar olduğu."
 pubDate: 2026-11-26
 readingMinutes: 4

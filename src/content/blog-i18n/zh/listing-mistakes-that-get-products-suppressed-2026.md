@@ -1,5 +1,6 @@
 ---
 title: "导致列表被抑制或拒绝的产品列表错误（2026）"
+seoTitle: "导致商品被屏蔽的刊登错误"
 description: "为什么 Amazon 列表被压制，eBay 照片被屏蔽，Etsy 列表被删除：图像、标题和属性原因，对照官方页面进行检查。"
 pubDate: 2026-11-27
 readingMinutes: 7

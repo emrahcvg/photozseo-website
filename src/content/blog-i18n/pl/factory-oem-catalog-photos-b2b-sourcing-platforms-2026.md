@@ -1,5 +1,6 @@
 ---
 title: "Zdjęcia z fabrycznego katalogu OEM dla platform zaopatrzenia B2B w 2026 r.: co powinni zobaczyć kupujący"
+seoTitle: "Zdjęcia katalogowe OEM dla platform B2B"
 description: "Jak fabryka OEM/ODM powinna fotografować katalog skierowany do kupującego: obrazy stron produktów, zdjęcia przykładowe i szczegółowe, odpowiedzi na zapytania ofertowe i wycena w formacie PDF wraz z listą kontrolną."
 pubDate: 2026-11-27
 readingMinutes: 8

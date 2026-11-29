@@ -1,5 +1,6 @@
 ---
 title: "photoZseo Chrome eklentisi yayında: pazaryeri ürün fotoğraflarını tarayıcınızdan hazırlayın"
+seoTitle: "photoZseo Chrome'da Yayında: Pazaryeri Fotoğrafları"
 description: "photoZseo Chrome eklentisi Chrome Web Store'da. Gezerken ürün fotoğraflarını toplayın, pazaryerlerine göre boyutlandırın, SEO'ya uygun adlandırın ve ZIP, CSV veya Excel olarak dışa aktarın. Ücretsiz başlayın."
 pubDate: 2026-11-27
 readingMinutes: 4

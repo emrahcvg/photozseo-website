@@ -1,5 +1,6 @@
 ---
 title: "Toplu ürün listeleme yazılımı: Amazon, eBay, Etsy, Shopify ve Trendyol'da CSV/XLSX yüklemeleri nasıl çalışır (2026)"
+seoTitle: "Toplu Ürün Listeleme Yazılımı Rehberi (2026)"
 description: "Ürünleri toplu olarak yükleme: her platformun şablonu, Amazon, eBay, Etsy, Shopify ve Trendyol için gerekli alanlar ve görsel URL kuralları ve ayrıca bir kontrol listesi."
 pubDate: 2026-11-27
 readingMinutes: 7

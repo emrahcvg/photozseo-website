@@ -1,5 +1,6 @@
 ---
 title: "Zdjęcia produktów na białym tle: wyjaśnienie zasady RGB 255"
+seoTitle: "Zdjęcia produktów na białym tle: reguła RGB 255"
 description: "Amazon i Walmart wymagają czystego białego obrazu głównego (RGB 255, 255, 255). Dlaczego efekt prawie biały zawodzi, jak sprawdzić tło i jak uzyskać prawdziwą biel ze zdjęcia iPhone."
 pubDate: 2026-11-26
 readingMinutes: 4

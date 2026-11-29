@@ -1,5 +1,6 @@
 ---
 title: "Software zur Massenproduktauflistung: So funktionieren CSV/XLSX-Uploads auf Amazon, eBay, Etsy, Shopify und Trendyol (2026)"
+seoTitle: "Massen-Listing-Software: Ratgeber (2026)"
 description: "So laden Sie Produkte in großen Mengen hoch: Vorlage jeder Plattform, erforderliche Felder und Bild-URL-Regeln für Amazon, eBay, Etsy, Shopify und Trendyol sowie eine Checkliste."
 pubDate: 2026-11-27
 readingMinutes: 7

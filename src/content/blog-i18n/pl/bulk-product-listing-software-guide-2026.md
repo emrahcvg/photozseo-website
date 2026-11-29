@@ -1,5 +1,6 @@
 ---
 title: "Oprogramowanie do zbiorczych list produktów: jak działa przesyłanie plików CSV/XLSX na Amazon, eBay, Etsy, Shopify i Trendyol (2026)"
+seoTitle: "Oprogramowanie do masowych ofert – poradnik 2026"
 description: "Jak zbiorczo przesyłać produkty: szablon każdej platformy, wymagane pola i reguły adresu URL obrazu dla Amazon, eBay, Etsy, Shopify i Trendyol, a także lista kontrolna."
 pubDate: 2026-11-27
 readingMinutes: 7

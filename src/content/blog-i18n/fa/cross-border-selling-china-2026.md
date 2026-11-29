@@ -1,5 +1,6 @@
 ---
 title: "فروش برون مرزی 2026: چگونه فروشندگان مستقل به 1.4 میلیارد خریدار چینی بدون ICP می رسند"
+seoTitle: "فروش به چین بدون ICP (2026)"
 description: "راهنمای عملی 2026 برای Temu، SHEIN، DHgate، Made-in-China و Global Sources برای فروشندگان مستقلی که نهاد چینی یا مجوز ICP ندارند."
 pubDate: 2026-05-12
 readingMinutes: 10

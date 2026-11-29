@@ -1,5 +1,6 @@
 ---
 title: "製品写真の WebP、JPEG、PNG: 2026 年のベンチマーク"
+seoTitle: "商品写真のWebP・JPEG・PNG比較(2026)"
 description: "製品写真用の WebP、JPEG、PNG の 2026 年のベンチマーク - ファイル サイズ、ビジュアル品質、マーケットプレイスのサポート、プラットフォームごとの適切な形式。"
 pubDate: 2026-05-12
 readingMinutes: 8

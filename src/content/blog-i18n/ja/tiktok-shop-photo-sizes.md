@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop 写真サイズ: 2026 年完全ガイド"
+seoTitle: "TikTok Shopの写真サイズ: 2026年完全ガイド"
 description: "製品写真、メインバナー、ライブ販売タイルをカバーする、TikTok Shop が必要とするすべての画像サイズ、アスペクト比、フォーマット。"
 pubDate: 2026-05-10
 readingMinutes: 4

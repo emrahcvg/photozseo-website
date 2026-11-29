@@ -1,5 +1,6 @@
 ---
 title: "跨境销售2026：独立卖家如何在没有ICP的情况下接触1.4B中国买家"
+seoTitle: "无需 ICP 备案向中国销售（2026）"
 description: "面向没有中国实体或 ICP 许可证的独立卖家的 Temu、SHEIN、DHgate、Made-in-China 和 Global Sources 实用 2026 年指南。"
 pubDate: 2026-05-12
 readingMinutes: 10

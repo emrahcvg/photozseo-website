@@ -1,5 +1,6 @@
 ---
 title: "46 pazaryerine toplu CSV/XLSX aktarımı — 41 platformu otomatik olarak algılar"
+seoTitle: "46 Pazaryerine Toplu CSV/XLSX Aktarımı"
 description: "Shopify, Amazon veya Etsy dışa aktarımını photoZseo'ye bırakın. 41 platform imzasını tespit edip paralel fotoğraf çekip 46 pazaryerine yeniden ihraç ediyoruz."
 pubDate: 2026-05-16
 readingMinutes: 7

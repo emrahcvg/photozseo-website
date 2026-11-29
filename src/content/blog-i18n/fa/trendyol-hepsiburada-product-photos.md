@@ -1,5 +1,6 @@
 ---
 title: "فروش در Trendyol و Hepsiburada: نکات عکس محصول برای بازارهای ترکیه"
+seoTitle: "نکات عکس محصول Trendyol و Hepsiburada"
 description: "راهنمای عملی عکس محصول برای Trendyol و Hepsiburada، بزرگترین بازارهای ترکیه: اندازه‌ها، پس‌زمینه‌های سفید، عکس‌های مد پرتره، نام فایل‌های ترکی و فایل‌های فهرست."
 pubDate: 2026-11-26
 readingMinutes: 5

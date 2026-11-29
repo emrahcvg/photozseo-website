@@ -1,5 +1,6 @@
 ---
 title: "Comment lister des produits sur plusieurs places de marché à la fois (workflow 2026)"
+seoTitle: "Publier sur plusieurs marketplaces à la fois"
 description: "Un flux de travail multicanal étape par étape : un enregistrement de produit principal, un ensemble de photos source, puis un redimensionnement par place de marché, des titres et des vérifications pour Amazon, eBay et Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

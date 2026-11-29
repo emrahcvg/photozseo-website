@@ -1,5 +1,6 @@
 ---
 title: "Kostenloser Massen-Bild-Resizer für E-Commerce: Worauf Sie achten sollten und wie es geht (2026)"
+seoTitle: "Kostenloser Bild-Resizer für E-Commerce (2026)"
 description: "So können Sie die Größe von Produktfotos für Amazon, Etsy und Shopify kostenlos stapelweise ändern: integrierte Betriebssystem-Tools, Browser-Tools und die Qualitätsfallen, die Angebote ruinieren."
 pubDate: 2026-11-27
 readingMinutes: 7

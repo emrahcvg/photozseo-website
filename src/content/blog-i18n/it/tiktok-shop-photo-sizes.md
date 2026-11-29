@@ -1,5 +1,6 @@
 ---
 title: "Formati foto TikTok Shop: la guida completa 2026"
+seoTitle: "Dimensioni foto TikTok Shop: guida 2026"
 description: "Tutte le dimensioni, proporzioni e formati di immagine richiesti da TikTok Shop, comprese le foto dei prodotti, il banner principale e i riquadri di vendita dal vivo."
 pubDate: 2026-05-10
 readingMinutes: 4

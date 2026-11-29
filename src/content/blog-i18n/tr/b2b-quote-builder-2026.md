@@ -1,5 +1,6 @@
 ---
 title: "E-ticaret için B2B teklif oluşturucu: 2026'da KDV, IBAN, HS kodları ve e-imza"
+seoTitle: "B2B Teklif Oluşturucu: KDV, IBAN, GTİP (2026)"
 description: "B2B teklifleri oluşturan bağımsız e-ticaret satıcıları için 2026 referansı - KDV modları, IBAN, HS kodları, Incoterms 2020, e-imza yasallığı ve pratik bir iş akışı."
 pubDate: 2026-05-12
 readingMinutes: 10

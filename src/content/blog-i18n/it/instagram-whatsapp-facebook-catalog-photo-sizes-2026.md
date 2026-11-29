@@ -1,5 +1,6 @@
 ---
 title: "Dimensioni foto catalogo Instagram, WhatsApp e Facebook (guida 2026)"
+seoTitle: "Misure foto Instagram, WhatsApp, Facebook 2026"
 description: "Dimensioni delle foto del catalogo Instagram Shops, Facebook Shops e WhatsApp: rapporto quadrato, minimo 500 px, limite di 8 MB, regole di ritaglio e quale rapporto è sicuro."
 pubDate: 2026-11-27
 readingMinutes: 5

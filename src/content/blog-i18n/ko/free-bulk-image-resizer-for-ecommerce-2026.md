@@ -1,5 +1,6 @@
 ---
 title: "전자상거래를 위한 무료 대량 이미지 크기 조정 도구: 검색 대상 및 수행 방법(2026)"
+seoTitle: "무료 이커머스 이미지 일괄 리사이저(2026)"
 description: "Amazon, Etsy 및 Shopify에 대해 무료로 제품 사진 크기를 일괄 조정하는 방법: 내장된 OS 도구, 브라우저 도구 및 목록을 망치는 품질 함정."
 pubDate: 2026-11-27
 readingMinutes: 7

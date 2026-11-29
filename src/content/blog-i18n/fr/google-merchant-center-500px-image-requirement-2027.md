@@ -1,5 +1,6 @@
 ---
 title: "Taille d'image Google Shopping : le nouveau minimum de 500 × 500 px à partir de janvier 2027"
+seoTitle: "Google Shopping : minimum 500×500 px en 2027"
 description: "Google Merchant Center exigera des images de produits d'au moins 500 × 500 pixels pour tous les produits à partir du 31 janvier 2027. Quels changements, qui est concerné et comment préparer votre catalogue."
 pubDate: 2026-11-26
 readingMinutes: 4

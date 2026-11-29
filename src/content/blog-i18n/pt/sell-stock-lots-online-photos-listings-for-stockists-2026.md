@@ -1,5 +1,6 @@
 ---
 title: "Venda lotes de ações on-line 2026: fluxo de trabalho de fotos e listagens para estoquistas"
+seoTitle: "Venda lotes de estoque online: fotos e anúncios"
 description: "Como os armazenistas fotografam rapidamente centenas de itens excedentes, em liquidação e com caixas danificadas, vendem-nos em lotes ou avulsos e mantêm listagens honestas e pesquisáveis."
 pubDate: 2026-11-27
 readingMinutes: 7

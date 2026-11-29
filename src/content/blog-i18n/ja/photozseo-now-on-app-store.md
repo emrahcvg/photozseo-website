@@ -1,5 +1,6 @@
 ---
 title: "photoZseo は App Store に掲載されました: 1 つの製品写真、46 のマーケットプレイス"
+seoTitle: "photoZseoがApp Storeに登場: 46マーケット対応"
 description: "photoZseo: SEO 製品写真は、iPhone および iPad の App Store で公開されています。無料プランでは無料でダウンロードできます。有料プランは$9.99/月から。内容と費用は次のとおりです。"
 pubDate: 2026-11-26
 readingMinutes: 4

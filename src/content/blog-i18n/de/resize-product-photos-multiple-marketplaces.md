@@ -1,5 +1,6 @@
 ---
 title: "So ändern Sie die Größe von Produktfotos für mehrere Marktplätze gleichzeitig"
+seoTitle: "Produktfotos für mehrere Marktplätze skalieren"
 description: "Amazon, eBay, Etsy, Shopify und Trendyol möchten jeweils unterschiedliche Bildgrößen. Ein Schritt-für-Schritt-Workflow zum einmaligen Fotografieren und Exportieren jeder Marketplace-Version – Größen, Hintergründe, Komprimierung und Dateinamen."
 pubDate: 2026-11-26
 readingMinutes: 5

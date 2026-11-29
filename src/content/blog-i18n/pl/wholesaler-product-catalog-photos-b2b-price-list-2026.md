@@ -1,5 +1,6 @@
 ---
 title: "Hurtownia zdjęć katalogowych produktów i cennika B2B 2026"
+seoTitle: "Zdjęcia katalogu hurtowni i cennik B2B 2026"
 description: "Jak hurtownicy z tysiącami SKU budują spójny standard zdjęć, poprawiają zdjęcia dostawców, wydają cenniki i oferty B2B oraz przenoszą się na rynki."
 pubDate: 2026-11-27
 readingMinutes: 8

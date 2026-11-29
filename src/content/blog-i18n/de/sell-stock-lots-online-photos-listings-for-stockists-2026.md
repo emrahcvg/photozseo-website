@@ -1,5 +1,6 @@
 ---
 title: "Lagerposten online verkaufen 2026: Foto- und Listungs-Workflow für Fachhändler"
+seoTitle: "Restposten online verkaufen: Foto-Workflow"
 description: "So fotografieren Fachhändler schnell Hunderte überschüssiger, ausverkaufter und beschädigter Artikel, verkaufen sie als Lose oder einzeln und führen ehrliche, durchsuchbare Angebote."
 pubDate: 2026-11-27
 readingMinutes: 7

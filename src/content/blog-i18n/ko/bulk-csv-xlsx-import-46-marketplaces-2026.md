@@ -1,5 +1,6 @@
 ---
 title: "46개 마켓플레이스로 대량 CSV/XLSX 가져오기 — 41개 플랫폼 자동 감지"
+seoTitle: "46개 마켓플레이스 CSV/XLSX 일괄 등록"
 description: "Shopify, Amazon 또는 Etsy 내보내기를 photoZseo로 삭제합니다. 우리는 41개의 플랫폼 서명을 감지하고 사진을 병렬로 가져와 46개의 마켓플레이스로 다시 내보냅니다."
 pubDate: 2026-05-16
 readingMinutes: 7

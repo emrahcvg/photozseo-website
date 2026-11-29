@@ -1,5 +1,6 @@
 ---
 title: "مورد نیاز تصویر خوراک داده محصول: Google Merchant Center و متا کاتالوگ (2026)"
+seoTitle: "قوانین عکس فید محصول: Google و Meta (2026)"
 description: "مشخصات تصویر برای فیدهای Google Merchant Center و متا کاتالوگ: حداقل پیکسل ها، اندازه توصیه شده، فرمت ها، محدودیت های فایل، و دلیل پرچم گذاری تصاویر."
 pubDate: 2026-11-27
 readingMinutes: 6

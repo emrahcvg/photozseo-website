@@ -1,5 +1,6 @@
 ---
 title: "Software de lista de produtos em massa: como os uploads de CSV/XLSX funcionam em Amazon, eBay, Etsy, Shopify e Trendyol (2026)"
+seoTitle: "Guia de software de anúncios em massa (2026)"
 description: "Como fazer upload em massa de produtos: modelo de cada plataforma, campos obrigatórios e regras de URL de imagem para Amazon, eBay, Etsy, Shopify e Trendyol, além de uma lista de verificação."
 pubDate: 2026-11-27
 readingMinutes: 7

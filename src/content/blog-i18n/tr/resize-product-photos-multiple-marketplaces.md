@@ -1,5 +1,6 @@
 ---
 title: "Birden fazla pazar yeri için ürün fotoğrafları aynı anda nasıl yeniden boyutlandırılır?"
+seoTitle: "Ürün Fotoğrafı Boyutlandırma: Çoklu Pazaryeri"
 description: "Amazon, eBay, Etsy, Shopify ve Trendyol farklı görsel boyutları istiyor. Boyutlar, arka planlar, sıkıştırma ve dosya adları dahil olmak üzere tüm pazar sürümlerini bir kez fotoğraflamak ve dışa aktarmak için adım adım bir iş akışı."
 pubDate: 2026-11-26
 readingMinutes: 5

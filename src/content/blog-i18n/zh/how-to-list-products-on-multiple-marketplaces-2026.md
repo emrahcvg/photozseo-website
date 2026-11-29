@@ -1,5 +1,6 @@
 ---
 title: "如何同时在多个市场上列出产品（2026 工作流程）"
+seoTitle: "一次将商品刊登到多个电商平台"
 description: "逐步的多渠道工作流程：一份主产品记录、一组源照片集，然后针对 Amazon、eBay 和 Etsy 按市场调整大小、标题和检查。"
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "흰색 배경 제품 사진: RGB 255 규칙 설명"
+seoTitle: "흰 배경 상품 사진: RGB 255 규칙"
 description: "Amazon 및 Walmart에는 순백색 메인 이미지(RGB 255, 255, 255)가 필요합니다. 거의 흰색에 가까운 것이 실패하는 이유, 배경을 확인하는 방법, iPhone 사진에서 진정한 흰색을 얻는 방법."
 pubDate: 2026-11-26
 readingMinutes: 4

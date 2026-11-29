@@ -1,5 +1,6 @@
 ---
 title: "Przesyłanie CSV Shopify a bezpośrednie API: które faktycznie będzie skalowane dla niezależnych sprzedawców w 2026 roku"
+seoTitle: "Shopify: CSV czy Admin API? Co skaluje (2026)"
 description: "Praktyczny podział importu produktów Shopify w 2026 r. za pośrednictwem pliku CSV w porównaniu z interfejsem Admin API — limity szybkości, usuwanie błędów, ścieżka audytu i zwycięska każda ścieżka."
 pubDate: 2026-05-12
 readingMinutes: 9

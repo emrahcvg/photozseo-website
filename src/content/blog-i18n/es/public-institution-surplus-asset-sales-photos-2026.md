@@ -1,5 +1,6 @@
 ---
 title: "Fotografías de venta de activos excedentes para instituciones: cómo fotografiar y listar el inventario en 2026"
+seoTitle: "Fotos para venta de activos excedentes"
 description: "Cómo los organismos públicos, escuelas, hospitales, organizaciones sin fines de lucro y empresas pueden fotografiar artículos excedentes y desechados de manera consistente, nombrar archivos por número de activo y mantener un archivo listo para ser auditado."
 pubDate: 2026-11-27
 readingMinutes: 7

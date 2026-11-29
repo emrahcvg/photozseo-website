@@ -1,5 +1,6 @@
 ---
 title: "Errori nelle schede dei prodotti che comportano la soppressione o il rifiuto delle inserzioni (2026)"
+seoTitle: "Errori che fanno sopprimere i tuoi prodotti"
 description: "Perché le inserzioni Amazon vengono soppresse, le foto eBay vengono bloccate e le inserzioni Etsy vengono rimosse: cause di immagini, titoli e attributi, confrontate con le pagine ufficiali."
 pubDate: 2026-11-27
 readingMinutes: 7

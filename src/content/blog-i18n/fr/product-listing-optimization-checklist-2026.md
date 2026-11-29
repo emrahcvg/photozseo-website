@@ -1,5 +1,6 @@
 ---
 title: "Liste de contrôle d'optimisation des listes de produits pour 2026 : titres, images, attributs et descriptions"
+seoTitle: "Checklist d'optimisation des fiches (2026)"
 description: "Comment optimiser les listes de produits en 2026 : une liste de contrôle pratique pour les titres, les images, les attributs, les descriptions, le texte alternatif et les noms de fichiers, avec les limites vérifiées de la plateforme."
 pubDate: 2026-11-27
 readingMinutes: 7

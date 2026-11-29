@@ -1,5 +1,6 @@
 ---
 title: "Logiciel de référencement de produits en masse : comment fonctionnent les téléchargements CSV/XLSX sur Amazon, eBay, Etsy, Shopify et Trendyol (2026)"
+seoTitle: "Guide des logiciels de fiches en masse (2026)"
 description: "Comment télécharger des produits en masse : le modèle de chaque plateforme, les champs obligatoires et les règles d'URL des images pour Amazon, eBay, Etsy, Shopify et Trendyol, ainsi qu'une liste de contrôle."
 pubDate: 2026-11-27
 readingMinutes: 7

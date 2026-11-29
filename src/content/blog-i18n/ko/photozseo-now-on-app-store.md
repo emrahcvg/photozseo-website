@@ -1,5 +1,6 @@
 ---
 title: "photoZseo는 이제 App Store에 있습니다: 제품 사진 1개, 마켓플레이스 46개"
+seoTitle: "photoZseo App Store 출시: 46개 마켓플레이스"
 description: "photoZseo: SEO 제품 사진은 iPhone 및 iPad용 App Store에 게시되어 있습니다. 무료 플랜으로 무료로 다운로드할 수 있습니다. $9.99/월의 유료 요금제. 그 기능과 비용은 다음과 같습니다."
 pubDate: 2026-11-26
 readingMinutes: 4

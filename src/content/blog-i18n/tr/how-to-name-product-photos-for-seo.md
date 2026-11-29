@@ -1,5 +1,6 @@
 ---
 title: "SEO için ürün fotoğrafları nasıl adlandırılır (örneklerle)"
+seoTitle: "Ürün Fotoğraflarını SEO İçin Adlandırma"
 description: "Google, IMG_0421.jpg yerine kısa, açıklayıcı resim dosyası adlarını önerir. Burada pazar yerleri ve çevrimiçi mağazalara yönelik örneklerle birlikte ürün fotoğrafları için basit bir adlandırma modeli verilmiştir."
 pubDate: 2026-11-26
 readingMinutes: 4

@@ -1,5 +1,6 @@
 ---
 title: "Shopify CSV yüklemesi ve doğrudan API karşılaştırması: aslında 2026'da bağımsız satıcılar için ölçekleniyor"
+seoTitle: "Shopify CSV mi Admin API mi? Hangisi Ölçeklenir"
 description: "CSV aracılığıyla Shopify ürünlerinin içe aktarımının Admin API ile karşılaştırmalı olarak 2026'da pratik bir dökümü: oran sınırları, hata kurtarma, denetim takibi ve her yolun ne zaman kazandığı."
 pubDate: 2026-05-12
 readingMinutes: 9

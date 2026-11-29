@@ -1,5 +1,6 @@
 ---
 title: "Photos de vente d'actifs excédentaires pour les institutions : comment photographier et lister l'inventaire en 2026"
+seoTitle: "Photos de vente d'actifs excédentaires"
 description: "Comment les organismes publics, les écoles, les hôpitaux, les organisations à but non lucratif et les entreprises peuvent photographier de manière cohérente les éléments excédentaires et rebutés, nommer les fichiers par numéro d'actif et conserver des archives prêtes à être auditées."
 pubDate: 2026-11-27
 readingMinutes: 7

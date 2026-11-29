@@ -1,5 +1,6 @@
 ---
 title: "Redimensionneur d'images en masse gratuit pour le commerce électronique : que rechercher et comment le faire (2026)"
+seoTitle: "Redimensionneur d'images gratuit en masse (2026)"
 description: "Comment redimensionner par lots des photos de produits gratuitement pour Amazon, Etsy et Shopify : outils de système d'exploitation intégrés, outils de navigateur et pièges de qualité qui ruinent les listes."
 pubDate: 2026-11-27
 readingMinutes: 7

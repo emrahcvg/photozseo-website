@@ -1,5 +1,6 @@
 ---
 title: "Instagram-, WhatsApp- und Facebook-Katalogfotogrößen (Leitfaden 2026)"
+seoTitle: "Foto-Größen: Instagram, WhatsApp, Facebook 2026"
 description: "Instagram Shops, Facebook Shops und WhatsApp Katalogfotogrößen: Quadratverhältnis, mindestens 500 Pixel, 8 MB-Grenze, Zuschneideregeln und welches Verhältnis sicher ist."
 pubDate: 2026-11-27
 readingMinutes: 5

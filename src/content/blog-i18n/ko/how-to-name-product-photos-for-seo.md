@@ -1,5 +1,6 @@
 ---
 title: "SEO를 위한 제품 사진 이름 지정 방법(예시 포함)"
+seoTitle: "SEO를 위한 상품 사진 파일명 짓는 법"
 description: "Google는 IMG_0421.jpg 대신 짧고 설명이 포함된 이미지 파일 이름을 권장합니다. 다음은 마켓플레이스 및 온라인 상점의 예와 함께 제품 사진의 간단한 이름 지정 패턴입니다."
 pubDate: 2026-11-26
 readingMinutes: 4

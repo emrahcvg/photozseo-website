@@ -1,5 +1,6 @@
 ---
 title: "Fotos del catálogo de productos mayoristas y lista de precios B2B 2026"
+seoTitle: "Mayoristas: fotos de catálogo y tarifas B2B 2026"
 description: "Cómo los mayoristas con miles de SKU crean un estándar fotográfico consistente, corrigen imágenes de proveedores, emiten listas de precios y cotizaciones B2B y migran a los mercados."
 pubDate: 2026-11-27
 readingMinutes: 8

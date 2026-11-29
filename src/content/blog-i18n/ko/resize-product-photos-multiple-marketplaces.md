@@ -1,5 +1,6 @@
 ---
 title: "여러 마켓플레이스의 제품 사진 크기를 한 번에 조정하는 방법"
+seoTitle: "여러 마켓플레이스용 상품 사진 리사이즈"
 description: "Amazon, eBay, Etsy, Shopify 및 Trendyol는 각각 서로 다른 이미지 크기를 원합니다. 한 번 사진을 찍고 크기, 배경, 압축, 파일 이름 등 모든 마켓플레이스 버전을 내보내는 단계별 워크플로우입니다."
 pubDate: 2026-11-26
 readingMinutes: 5

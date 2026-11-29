@@ -1,5 +1,6 @@
 ---
 title: "Fabrika ürün kataloğu nasıl hazırlanır: OEM ve ihracat için B2B fotoğraf rehberi 2026"
+seoTitle: "B2B İçin Fabrika OEM Katalog Fotoğrafları"
 description: "Fabrikalar için alıcıya dönük katalog: B2B platform görselleri, numune ve detay fotoğrafı, RFQ yanıtı ve teklif PDF'i. Kontrol listesiyle."
 pubDate: 2026-11-27
 readingMinutes: 8

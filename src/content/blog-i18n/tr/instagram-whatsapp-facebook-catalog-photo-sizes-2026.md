@@ -1,5 +1,6 @@
 ---
 title: "Instagram, WhatsApp ve Facebook katalog fotoğraf boyutları (2026 kılavuzu)"
+seoTitle: "Instagram, WhatsApp, Facebook Fotoğraf Boyutları"
 description: "Instagram Mağazaları, Facebook Mağazaları ve WhatsApp katalog fotoğraf boyutları: kare oranı, minimum 500 piksel, 8 MB limit, kırpma kuralları ve hangi oranın güvenli olduğu."
 pubDate: 2026-11-27
 readingMinutes: 5

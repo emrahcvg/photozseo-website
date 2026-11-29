@@ -1,5 +1,6 @@
 ---
 title: "WebP vs. JPEG vs. PNG für Produktfotos: ein Benchmark für 2026"
+seoTitle: "WebP, JPEG oder PNG für Produktfotos (2026)"
 description: "Ein Benchmark für WebP, JPEG und PNG für Produktfotografie im Jahr 2026 – Dateigröße, visuelle Qualität, Marktplatzunterstützung und das richtige Format pro Plattform."
 pubDate: 2026-05-12
 readingMinutes: 8

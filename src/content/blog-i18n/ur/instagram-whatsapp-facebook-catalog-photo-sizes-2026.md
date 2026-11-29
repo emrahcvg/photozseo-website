@@ -1,5 +1,6 @@
 ---
 title: "Instagram، WhatsApp اور فیس بک کیٹلاگ فوٹو سائز (2026 گائیڈ)"
+seoTitle: "Instagram، WhatsApp، Facebook فوٹو سائز 2026"
 description: "Instagram دکانیں، Facebook Shops اور WhatsApp کیٹلاگ تصویر کے سائز: مربع تناسب، 500 px کم از کم، 8 MB کی حد، کٹائی کے قواعد اور کون سا تناسب محفوظ ہے۔"
 pubDate: 2026-11-27
 readingMinutes: 5

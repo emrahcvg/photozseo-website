@@ -1,5 +1,6 @@
 ---
 title: "Zdjęcia sprzedaży nadwyżek aktywów dla instytucji: jak fotografować i wykazywać zapasy w 2026 r"
+seoTitle: "Zdjęcia do sprzedaży nadwyżek instytucji"
 description: "W jaki sposób instytucje publiczne, szkoły, szpitale, organizacje non-profit i firmy mogą konsekwentnie fotografować nadwyżki i złomowane przedmioty, nazywać pliki według numeru zasobu i prowadzić archiwum gotowe do audytu."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "Photo produit SEO 2026 : les 13 champs Google et ChatGPT réellement lus"
+seoTitle: "SEO photo produit : les 13 champs clés"
 description: "Une répartition champ par champ de ce que les moteurs de recherche et les LLM extraient d'une liste de produits en 2026 – et les 13 entrées qui font bouger les choses pour les deux."
 pubDate: 2026-05-12
 readingMinutes: 9

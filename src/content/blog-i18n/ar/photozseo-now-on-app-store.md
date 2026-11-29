@@ -1,5 +1,6 @@
 ---
 title: "photoZseo موجود الآن على App Store: صورة منتج واحد، 46 سوقًا"
+seoTitle: "photoZseo على App Store: 46 سوقًا"
 description: "photoZseo: صورة منتج SEO موجودة مباشرة على App Store لـ iPhone وiPad. مجاني للتنزيل بخطة مجانية؛ الخطط المدفوعة من $9.99/الشهر. وهنا ما يفعله وكم يكلف."
 pubDate: 2026-11-26
 readingMinutes: 4

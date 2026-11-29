@@ -1,5 +1,6 @@
 ---
 title: "Pakiet obrazów produktów dostawców dla sprzedawców detalicznych: jak je zbudować w 2026 r"
+seoTitle: "Paczki zdjęć produktów od dostawców dla sklepów"
 description: "Jak dostawcy tworzą pakiet obrazów produktów dla sprzedawców: struktura folderów, nazewnictwo plików, poziomy rozmiarów, informacja o prawach do użytkowania i plik CSV z mapowaniem SKU."
 pubDate: 2026-11-27
 readingMinutes: 7

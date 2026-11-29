@@ -1,5 +1,6 @@
 ---
 title: "Foto del producto SEO 2026: los 13 campos que Google y ChatGPT realmente leen"
+seoTitle: "SEO de fotos de producto: los 13 campos clave"
 description: "Un desglose campo por campo de lo que los motores de búsqueda y los LLM extraen de una lista de productos en 2026, y las 13 entradas que mueven la aguja para ambos."
 pubDate: 2026-05-12
 readingMinutes: 9

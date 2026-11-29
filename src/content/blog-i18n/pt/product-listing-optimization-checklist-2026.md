@@ -1,5 +1,6 @@
 ---
 title: "Lista de verificação de otimização da lista de produtos para 2026: títulos, imagens, atributos e descrições"
+seoTitle: "Checklist de otimização de anúncios (2026)"
 description: "Como otimizar listagens de produtos em 2026: um checklist prático para títulos, imagens, atributos, descrições, texto alternativo e nomes de arquivos, com limites de plataforma verificados."
 pubDate: 2026-11-27
 readingMinutes: 7

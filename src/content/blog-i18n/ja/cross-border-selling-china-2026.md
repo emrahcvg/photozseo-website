@@ -1,5 +1,6 @@
 ---
 title: "2026 年の越境販売: インディーズ販売者が ICP なしで 14 億人の中国人購入者にリーチする方法"
+seoTitle: "ICPなしで中国へ販売する方法(2026)"
 description: "中国法人や ICP ライセンスを持たないインディーズ販売者向けの、Temu、SHEIN、DHgate、Made-in-China、Global Sources に関する実践的な 2026 年ガイド。"
 pubDate: 2026-05-12
 readingMinutes: 10

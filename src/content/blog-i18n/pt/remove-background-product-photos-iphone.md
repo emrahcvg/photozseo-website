@@ -1,5 +1,6 @@
 ---
 title: "Como remover o fundo das fotos do produto no iPhone (3 maneiras)"
+seoTitle: "Remover fundo de fotos de produtos no iPhone"
 description: "Três maneiras de remover o fundo das fotos do produto no iPhone: o recorte de fotos integrado, um fundo branco puro do mercado e remoção em lote para um catálogo inteiro - tudo no dispositivo."
 pubDate: 2026-11-26
 readingMinutes: 5

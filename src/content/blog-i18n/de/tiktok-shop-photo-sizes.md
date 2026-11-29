@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop-Fotogrößen: der komplette Leitfaden für 2026"
+seoTitle: "TikTok-Shop-Fotogrößen: Ratgeber 2026"
 description: "Jede Bildgröße, jedes Seitenverhältnis und jedes Format, das TikTok Shop benötigt – einschließlich Produktfotos, Hauptbanner und Live-Selling-Kacheln."
 pubDate: 2026-05-10
 readingMinutes: 4

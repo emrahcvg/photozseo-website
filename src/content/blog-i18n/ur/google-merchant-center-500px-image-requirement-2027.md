@@ -1,5 +1,6 @@
 ---
 title: "Google Shopping تصویر کا سائز: نیا 500 × 500 px کم از کم جنوری 2027 سے"
+seoTitle: "Google Shopping 500×500 px کم از کم امیج 2027"
 description: "Google Merchant Center کو 31 جنوری 2027 سے تمام پروڈکٹس کے لیے کم از کم 500 × 500 پکسلز کی پروڈکٹ امیجز کی ضرورت ہوگی۔ کیا تبدیلیاں، کون متاثر ہوا اور اپنا کیٹلاگ کیسے تیار کریں۔"
 pubDate: 2026-11-26
 readingMinutes: 4

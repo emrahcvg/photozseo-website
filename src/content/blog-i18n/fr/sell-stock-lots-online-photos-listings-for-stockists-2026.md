@@ -1,5 +1,6 @@
 ---
 title: "Vendre des lots de stock en ligne 2026 : flux de travail de photos et d'annonces pour les revendeurs"
+seoTitle: "Vendre des lots de stock : photos et fiches"
 description: "Comment les revendeurs photographient rapidement des centaines d'articles en surplus, en liquidation et dans des boîtes endommagées, les vendent par lots ou à l'unité et tiennent des listes honnêtes et consultables."
 pubDate: 2026-11-27
 readingMinutes: 7

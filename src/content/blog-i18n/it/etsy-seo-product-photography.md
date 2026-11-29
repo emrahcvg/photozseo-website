@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: come la fotografia del prodotto sposta effettivamente le classifiche"
+seoTitle: "SEO Etsy: come le foto influenzano il ranking"
 description: "Perché la foto giusta viene trovata su Etsy: struttura del nome file, testo alternativo e specifiche che vengono mappate al crawler di immagini di Etsy."
 pubDate: 2026-05-09
 readingMinutes: 4

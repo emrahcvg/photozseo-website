@@ -1,5 +1,6 @@
 ---
 title: "Rozmiary zdjęć w katalogach Instagram, WhatsApp i Facebook (przewodnik 2026)"
+seoTitle: "Rozmiary zdjęć: Instagram, WhatsApp, Facebook"
 description: "Sklepy Instagram, rozmiary zdjęć katalogowych Facebook Shops i WhatsApp: proporcja kwadratowa, minimum 500 px, limit 8 MB, zasady przycinania i jaka proporcja jest bezpieczna."
 pubDate: 2026-11-27
 readingMinutes: 5

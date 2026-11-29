@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: 製品写真が実際にどのようにランキングに影響を与えるか"
+seoTitle: "Etsy SEO: 商品写真が順位を左右する理由"
 description: "Etsy で適切な写真が見つかる理由 — ファイル名の構造、代替テキスト、Etsy の画像クローラーにマッピングされる仕様。"
 pubDate: 2026-05-09
 readingMinutes: 4

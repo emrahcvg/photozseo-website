@@ -1,5 +1,6 @@
 ---
 title: "Produtos do produtor local do município: guia de fotos e listagens online 2026"
+seoTitle: "Produtos de produtores locais: fotos e anúncios"
 description: "Como um município pode fotografar e listar produtos de produtores locais e cooperativas de mulheres num catálogo consistente, com um padrão visual partilhado."
 pubDate: 2026-11-27
 readingMinutes: 8

@@ -1,5 +1,6 @@
 ---
 title: "Beyaz arka planlı ürün fotoğrafları: RGB 255 kuralının açıklaması"
+seoTitle: "Beyaz Fon Ürün Fotoğrafı: RGB 255 Kuralı"
 description: "Amazon ve Walmart saf beyaz bir ana görüntü gerektirir (RGB 255, 255, 255). Beyaza yakın renk neden başarısız oluyor, arka planınızı nasıl kontrol edeceğiniz ve bir iPhone fotoğrafından gerçek beyazın nasıl elde edileceği."
 pubDate: 2026-11-26
 readingMinutes: 4

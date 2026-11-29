@@ -1,5 +1,6 @@
 ---
 title: "Jak zmienić rozmiar zdjęć produktów dla wielu rynków jednocześnie"
+seoTitle: "Zmiana rozmiaru zdjęć dla wielu marketplace'ów"
 description: "Amazon, eBay, Etsy, Shopify i Trendyol wymagają różnych rozmiarów obrazu. Procedura krok po kroku umożliwiająca jednorazowe sfotografowanie i wyeksportowanie każdej wersji dostępnej na rynku — rozmiary, tła, kompresja i nazwy plików."
 pubDate: 2026-11-26
 readingMinutes: 5

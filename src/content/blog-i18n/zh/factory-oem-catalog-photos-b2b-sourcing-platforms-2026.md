@@ -1,5 +1,6 @@
 ---
 title: "2026年B2B采购平台工厂OEM目录照片：买家需要看什么"
+seoTitle: "B2B 采购平台的工厂 OEM 目录图片"
 description: "OEM/ODM 工厂应如何拍摄面向买家的目录：产品页面图像、样品和详细照片、询价回复和报价 PDF，以及清单。"
 pubDate: 2026-11-27
 readingMinutes: 8

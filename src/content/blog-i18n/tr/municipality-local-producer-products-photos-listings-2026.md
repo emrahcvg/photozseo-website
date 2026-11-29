@@ -1,5 +1,6 @@
 ---
 title: "Belediyeler için yöresel ürün fotoğrafı ve çevrimiçi satış rehberi: kooperatif ürünleri 2026"
+seoTitle: "Yerel Üretici Ürünleri: Fotoğraf ve İlan Rehberi"
 description: "Belediyeler yerel üreticilerin ve kadın kooperatiflerinin ürünlerini tek tutarlı katalogda nasıl fotoğraflar ve çevrimiçi listeler: ortak görsel standart rehberi."
 pubDate: 2026-11-27
 readingMinutes: 8

@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: jak fotografia produktowa faktycznie podnosi rankingi"
+seoTitle: "SEO na Etsy: jak zdjęcia wpływają na pozycje"
 description: "Dlaczego w Etsy zostaje znalezione właściwe zdjęcie — struktura nazw plików, tekst alternatywny i specyfikacje powiązane z robotem graficznym Etsy."
 pubDate: 2026-05-09
 readingMinutes: 4

@@ -1,5 +1,6 @@
 ---
 title: "Kreator ofert B2B dla e-commerce: VAT, IBAN, kody HS i podpis elektroniczny w 2026 roku"
+seoTitle: "Kreator ofert B2B: VAT, IBAN, kody HS (2026)"
 description: "Referencja na rok 2026 dla niezależnych sprzedawców e-commerce tworzących wyceny B2B — tryby VAT, IBAN, kody HS, Incoterms 2020, legalność podpisu elektronicznego i praktyczny przepływ pracy."
 pubDate: 2026-05-12
 readingMinutes: 10

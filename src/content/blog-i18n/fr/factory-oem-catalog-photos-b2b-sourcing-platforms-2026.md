@@ -1,5 +1,6 @@
 ---
 title: "Photos du catalogue OEM d’usine pour les plateformes de sourcing B2B en 2026 : ce que les acheteurs doivent voir"
+seoTitle: "Photos catalogue OEM pour sourcing B2B"
 description: "Comment une usine OEM/ODM doit photographier un catalogue destiné aux acheteurs : images de pages de produits, photos d'échantillons et de détails, réponses aux appels d'offres et un devis PDF, avec une liste de contrôle."
 pubDate: 2026-11-27
 readingMinutes: 8

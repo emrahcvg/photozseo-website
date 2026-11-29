@@ -1,5 +1,6 @@
 ---
 title: "전자상거래를 위한 B2B 견적 작성기: 2026년 VAT, IBAN, HS 코드 및 전자 서명"
+seoTitle: "B2B 견적서 작성: VAT·IBAN·HS 코드(2026)"
 description: "B2B 견적을 작성하는 인디 전자 상거래 판매자를 위한 2026년 참고 자료 — VAT 모드, IBAN, HS 코드, Incoterms 2020, 전자 서명 합법성 및 실제 작업 흐름."
 pubDate: 2026-05-12
 readingMinutes: 10

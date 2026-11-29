@@ -1,5 +1,6 @@
 ---
 title: "Jak wystawiać produkty na wielu platformach handlowych jednocześnie (przebieg pracy na rok 2026)"
+seoTitle: "Wystaw produkty na wielu marketplace'ach naraz"
 description: "Wielokanałowy przepływ pracy krok po kroku: jeden główny rekord produktu, jeden zestaw zdjęć źródłowych, następnie zmiana rozmiaru dla poszczególnych rynków, tytuły i weryfikacja dla Amazon, eBay i Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

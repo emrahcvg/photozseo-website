@@ -1,5 +1,6 @@
 ---
 title: "Ürün fotoğrafı SEO 2026: Google ve ChatGPT'nin gerçekte okuduğu 13 alan"
+seoTitle: "Ürün Fotoğrafı SEO'su: Önemli 13 Alan"
 description: "Arama motorlarının ve LLM'lerin 2026'daki bir ürün listesinden elde ettiklerinin ve her ikisi için de ibreyi hareket ettiren 13 girdinin alan bazında dökümü."
 pubDate: 2026-05-12
 readingMinutes: 9

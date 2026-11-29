@@ -1,5 +1,6 @@
 ---
 title: "목록이 표시되지 않거나 거부되는 제품 목록 실수(2026)"
+seoTitle: "상품이 노출 제한되는 등록 실수"
 description: "Amazon 목록이 표시되지 않고, eBay 사진이 차단되고, Etsy 목록이 제거되는 이유: 이미지, 제목 및 속성 원인을 공식 페이지에서 확인합니다."
 pubDate: 2026-11-27
 readingMinutes: 7

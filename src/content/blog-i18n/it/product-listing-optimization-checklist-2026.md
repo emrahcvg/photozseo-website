@@ -1,5 +1,6 @@
 ---
 title: "Lista di controllo per l'ottimizzazione dell'elenco dei prodotti per il 2026: titoli, immagini, attributi e descrizioni"
+seoTitle: "Checklist ottimizzazione schede prodotto (2026)"
 description: "Come ottimizzare le schede dei prodotti nel 2026: una pratica checklist per titoli, immagini, attributi, descrizioni, testo alternativo e nomi di file, con limiti di piattaforma verificati."
 pubDate: 2026-11-27
 readingMinutes: 7

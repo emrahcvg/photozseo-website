@@ -1,5 +1,6 @@
 ---
 title: "İmalatçı ürün fotoğrafı çekimi: doğrudan satış ve ihracat rehberi 2026"
+seoTitle: "İhracat İçin Üretici Ürün Fotoğrafçılığı"
 description: "İmalatçılar kendi ürününü nasıl fotoğraflar, satar ve ihraç eder: tutarlı çekim, renk varyantları, GTİP kodu, çok dilli metin ve pazaryerleri."
 pubDate: 2026-11-27
 readingMinutes: 7

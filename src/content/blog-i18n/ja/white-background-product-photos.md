@@ -1,5 +1,6 @@
 ---
 title: "白背景の製品写真: RGB 255 ルールの説明"
+seoTitle: "白背景の商品写真: RGB 255のルール"
 description: "Amazon および Walmart には純白のメイン画像 (RGB 255、255、255) が必要です。白に近い色が失敗する理由、背景を確認する方法、iPhone 写真から真の白を得る方法。"
 pubDate: 2026-11-26
 readingMinutes: 4

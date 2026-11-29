@@ -1,5 +1,6 @@
 ---
 title: "Fotografia dei prodotti dei produttori per l'esportazione e i mercati 2026"
+seoTitle: "Fotografia prodotto per produttori export"
 description: "Come un produttore può fotografare i propri prodotti e venderli direttamente o esportarli: foto coerenti, varianti di colore, codici HS, copia multilingue e mercati."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "اندازه عکس TikTok Shop: راهنمای کامل 2026"
+seoTitle: "اندازه عکس TikTok Shop: راهنمای کامل 2026"
 description: "هر اندازه تصویر، نسبت تصویر، و فرمت TikTok Shop نیاز دارد - پوشش عکس محصول، بنر اصلی و کاشی های فروش زنده."
 pubDate: 2026-05-10
 readingMinutes: 4

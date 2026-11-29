@@ -1,5 +1,6 @@
 ---
 title: "Fotos zum Verkauf überschüssiger Vermögenswerte für Institutionen: So fotografieren und listen Sie Inventar im Jahr 2026 auf"
+seoTitle: "Fotos für den Verkauf von Überschussvermögen"
 description: "Wie öffentliche Einrichtungen, Schulen, Krankenhäuser, gemeinnützige Organisationen und Unternehmen überschüssige und verschrottete Artikel konsistent fotografieren, Dateien nach Anlagennummer benennen und ein revisionssicheres Archiv führen können."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "Instagram, WhatsApp 및 Facebook 카탈로그 사진 크기(2026 가이드)"
+seoTitle: "Instagram·WhatsApp·Facebook 사진 크기 2026"
 description: "Instagram 매장, Facebook Shops 및 WhatsApp 카탈로그 사진 크기: 정사각형 비율, 최소 500px, 8MB 제한, 자르기 규칙 및 안전한 비율."
 pubDate: 2026-11-27
 readingMinutes: 5

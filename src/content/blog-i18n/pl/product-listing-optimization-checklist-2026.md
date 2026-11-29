@@ -1,5 +1,6 @@
 ---
 title: "Lista kontrolna optymalizacji listy produktów na rok 2026: tytuły, obrazy, atrybuty i opisy"
+seoTitle: "Lista kontrolna optymalizacji oferty (2026)"
 description: "Jak zoptymalizować listy produktów w 2026 r.: praktyczna lista kontrolna tytułów, obrazów, atrybutów, opisów, tekstu alternatywnego i nazw plików, ze zweryfikowanymi limitami platformy."
 pubDate: 2026-11-27
 readingMinutes: 7

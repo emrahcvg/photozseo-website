@@ -1,5 +1,6 @@
 ---
 title: "Google Alışveriş resim boyutu: Ocak 2027'den itibaren yeni minimum 500 × 500 piksel"
+seoTitle: "Google Shopping 500×500 px Alt Sınırı 2027"
 description: "Google Merchant Center, 31 Ocak 2027 tarihinden itibaren tüm ürünler için en az 500×500 piksel boyutunda ürün görselleri zorunlu kılacak. Ne gibi değişiklikler olacak, kimler etkilenecek ve kataloğunuzu nasıl hazırlayacaksınız."
 pubDate: 2026-11-26
 readingMinutes: 4

@@ -1,5 +1,6 @@
 ---
 title: "TikTok Shop fotoğraf boyutları: 2026'nın tamamı kılavuzu"
+seoTitle: "TikTok Shop fotoğraf boyutları: 2026 rehberi"
 description: "Ürün fotoğraflarını, ana banner'ı ve canlı satış kutucuklarını kapsayan, TikTok Shop'un gerektirdiği her görsel boyutu, en boy oranı ve format."
 pubDate: 2026-05-10
 readingMinutes: 4

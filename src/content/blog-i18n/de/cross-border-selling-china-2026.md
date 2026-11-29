@@ -1,5 +1,6 @@
 ---
 title: "Grenzüberschreitender Verkauf 2026: Wie Indie-Verkäufer 1,4 Milliarden chinesische Käufer ohne ICP erreichen"
+seoTitle: "Verkaufen nach China ohne ICP (2026)"
 description: "Ein praktischer Leitfaden für 2026 zu Temu, SHEIN, DHgate, Made-in-China und Global Sources für unabhängige Verkäufer, die weder über ein chinesisches Unternehmen noch über eine ICP-Lizenz verfügen."
 pubDate: 2026-05-12
 readingMinutes: 10

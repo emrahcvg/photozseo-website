@@ -1,5 +1,6 @@
 ---
 title: "Importation CSV/XLSX en masse vers 46 places de marché – détection automatique de 41 plateformes"
+seoTitle: "Import CSV/XLSX en masse vers 46 marketplaces"
 description: "Déposez une exportation Shopify, Amazon ou Etsy dans photoZseo. Nous détectons 41 signatures de plateformes, extrayons des photos en parallèle et réexportons vers 46 places de marché."
 pubDate: 2026-05-16
 readingMinutes: 7

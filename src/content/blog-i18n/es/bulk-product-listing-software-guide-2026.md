@@ -1,5 +1,6 @@
 ---
 title: "Software de listado masivo de productos: cómo funcionan las cargas CSV/XLSX en Amazon, eBay, Etsy, Shopify y Trendyol (2026)"
+seoTitle: "Software de listados masivos: guía (2026)"
 description: "Cómo cargar productos de forma masiva: la plantilla de cada plataforma, los campos obligatorios y las reglas de URL de imágenes para Amazon, eBay, Etsy, Shopify y Trendyol, además de una lista de verificación."
 pubDate: 2026-11-27
 readingMinutes: 7

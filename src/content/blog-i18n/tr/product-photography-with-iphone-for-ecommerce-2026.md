@@ -1,5 +1,6 @@
 ---
 title: "E-ticaret için iPhone ile ürün fotoğrafçılığı: pratik bir 2026 kurulumu"
+seoTitle: "iPhone ile Ürün Fotoğrafçılığı: 2026 Kurulumu"
 description: "Telefonunuzla ürün fotoğrafları nasıl çekilir: ışık, arka plan, yedi açı, kamera ayarları, düzenleme akışı ve listelemeleri hazırlayan kontrol listesi."
 pubDate: 2026-11-27
 readingMinutes: 7

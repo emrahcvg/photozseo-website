@@ -1,5 +1,6 @@
 ---
 title: "Tamanhos de fotos do catálogo Instagram, WhatsApp e Facebook (guia 2026)"
+seoTitle: "Tamanhos de fotos: Instagram, WhatsApp, Facebook"
 description: "Instagram Shops, Facebook Shops e WhatsApp catalogam tamanhos de fotos: proporção quadrada, mínimo de 500 px, limite de 8 MB, regras de corte e qual proporção é segura."
 pubDate: 2026-11-27
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "2026 年の Amazon 製品写真要件"
+seoTitle: "2026年のAmazon商品写真の要件"
 description: "Amazon が製品画像に適用する正確なサイズ、ファイル タイプ、背景ルール、および最初のアップロード時にそれらを渡す方法。"
 pubDate: 2026-05-08
 readingMinutes: 5

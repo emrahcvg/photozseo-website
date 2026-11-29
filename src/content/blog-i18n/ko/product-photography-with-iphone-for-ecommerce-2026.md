@@ -1,5 +1,6 @@
 ---
 title: "전자상거래용 iPhone를 사용한 제품 사진: 실용적인 2026년 설정"
+seoTitle: "iPhone 상품 촬영: 2026년 촬영 환경"
 description: "휴대폰으로 제품 사진을 찍는 방법: 조명, 배경, 7개 각도, 카메라 설정, 편집 흐름 및 목록 준비 체크리스트."
 pubDate: 2026-11-27
 readingMinutes: 7

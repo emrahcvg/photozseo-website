@@ -1,5 +1,6 @@
 ---
 title: "제품 사진 SEO 2026: Google 및 ChatGPT가 실제로 읽은 13개 필드"
+seoTitle: "상품 사진 SEO: 중요한 13가지 항목"
 description: "검색 엔진과 LLM이 2026년 제품 목록에서 추출한 내용과 두 가지 모두에 바늘을 움직이는 13가지 입력에 대한 필드별 분석입니다."
 pubDate: 2026-05-12
 readingMinutes: 9

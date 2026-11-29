@@ -1,5 +1,6 @@
 ---
 title: "Fotografías de productos de dropshipping: desde imágenes de proveedores hasta un listado compatible (2026)"
+seoTitle: "Fotos dropshipping: del proveedor al listado"
 description: "¿Puedes utilizar fotos de proveedores en tu tienda dropshipping? Cómo verificar los derechos de uso, cambiar el tamaño, limpiar, cambiar el nombre y evitar problemas de imágenes duplicadas en 2026."
 pubDate: 2026-11-27
 readingMinutes: 7

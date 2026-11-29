@@ -1,5 +1,6 @@
 ---
 title: "Kommunale Produkte lokaler Hersteller: Fotos und Online-Eintragsführer 2026"
+seoTitle: "Lokale Produzenten: Fotos & Listing-Ratgeber"
 description: "Wie eine Kommune Produkte lokaler Produzenten und Frauenkooperativen fotografieren und in einem einheitlichen Katalog mit einem gemeinsamen visuellen Standard auflisten kann."
 pubDate: 2026-11-27
 readingMinutes: 8

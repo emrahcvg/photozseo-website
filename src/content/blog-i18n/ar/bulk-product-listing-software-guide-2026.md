@@ -1,5 +1,6 @@
 ---
 title: "برنامج قائمة المنتجات المجمعة: كيفية عمل تحميلات CSV/XLSX على Amazon وeBay وEtsy وShopify وTrendyol (2026)"
+seoTitle: "دليل برامج إدراج المنتجات بالجملة (2026)"
 description: "كيفية تحميل المنتجات بشكل مجمّع: قالب كل منصة، والحقول المطلوبة وقواعد عنوان URL للصورة لـ Amazon، وeBay، وEtsy، وShopify، وTrendyol، بالإضافة إلى قائمة مرجعية."
 pubDate: 2026-11-27
 readingMinutes: 7

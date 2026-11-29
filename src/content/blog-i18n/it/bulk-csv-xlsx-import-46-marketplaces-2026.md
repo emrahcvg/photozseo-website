@@ -1,5 +1,6 @@
 ---
 title: "Importazione in blocco di CSV/XLSX in 46 marketplace: rilevamento automatico di 41 piattaforme"
+seoTitle: "Import CSV/XLSX di massa su 46 marketplace"
 description: "Rilascia un'esportazione Shopify, Amazon o Etsy in photoZseo. Rileviamo 41 firme di piattaforme, estraiamo foto in parallelo e riesportiamo in 46 mercati."
 pubDate: 2026-05-16
 readingMinutes: 7

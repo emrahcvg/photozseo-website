@@ -1,5 +1,6 @@
 ---
 title: "Requisitos de la fotografía del producto Amazon en 2026"
+seoTitle: "Requisitos de fotos de producto Amazon 2026"
 description: "Tamaños exactos, tipos de archivos y reglas de fondo que Amazon aplica a las imágenes de productos y cómo transmitirlas en la primera carga."
 pubDate: 2026-05-08
 readingMinutes: 5

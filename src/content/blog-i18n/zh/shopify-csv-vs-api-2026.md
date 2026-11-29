@@ -1,5 +1,6 @@
 ---
 title: "Shopify CSV 上传与直接 API：到 2026 年，它实际上可以为独立卖家扩展"
+seoTitle: "Shopify CSV 与 Admin API：谁更易扩展（2026）"
 description: "2026 年通过 CSV 与管理 API 导入 Shopify 产品的实际细分 — 速率限制、错误恢复、审计跟踪以及每条路径何时获胜。"
 pubDate: 2026-05-12
 readingMinutes: 9

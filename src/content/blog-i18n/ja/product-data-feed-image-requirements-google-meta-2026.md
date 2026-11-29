@@ -1,5 +1,6 @@
 ---
 title: "製品データ フィード画像の要件: Google Merchant Center およびメタ カタログ (2026)"
+seoTitle: "商品フィードの画像ルール: Google・Meta(2026)"
 description: "Google Merchant Center およびメタ カタログ フィードの画像仕様: 最小ピクセル、推奨サイズ、形式、ファイル制限、画像にフラグが付けられる理由。"
 pubDate: 2026-11-27
 readingMinutes: 6

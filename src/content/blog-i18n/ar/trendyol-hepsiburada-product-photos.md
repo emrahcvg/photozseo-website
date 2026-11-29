@@ -1,5 +1,6 @@
 ---
 title: "البيع على Trendyol وHepsiburada: نصائح حول صور المنتج للأسواق التركية"
+seoTitle: "نصائح صور المنتج لـ Trendyol وHepsiburada"
 description: "إرشادات عملية لصور المنتج لـ Trendyol وHepsiburada، أكبر الأسواق في تركيا: الأحجام والخلفيات البيضاء وصور الأزياء الشخصية وأسماء الملفات التركية وملفات القوائم."
 pubDate: 2026-11-26
 readingMinutes: 5

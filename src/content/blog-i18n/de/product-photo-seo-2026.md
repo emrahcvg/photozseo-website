@@ -1,5 +1,6 @@
 ---
 title: "Produktfoto SEO 2026: Die 13 Felder Google und ChatGPT werden tatsächlich gelesen"
+seoTitle: "Produktfoto-SEO: Die 13 wichtigsten Felder"
 description: "Eine feldweise Aufschlüsselung dessen, was Suchmaschinen und LLMs im Jahr 2026 aus einer Produktliste extrahieren – und die 13 Eingaben, die für beide den Ausschlag geben."
 pubDate: 2026-05-12
 readingMinutes: 9

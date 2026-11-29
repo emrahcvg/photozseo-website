@@ -1,5 +1,6 @@
 ---
 title: "So entfernen Sie den Hintergrund von Produktfotos auf iPhone (3 Möglichkeiten)"
+seoTitle: "Hintergrund von Produktfotos entfernen (iPhone)"
 description: "Drei Möglichkeiten, den Hintergrund von Produktfotos auf iPhone zu entfernen: der integrierte Fotoausschnitt, ein reinweißer Marktplatzhintergrund und die Stapelentfernung für einen ganzen Katalog – alles auf dem Gerät."
 pubDate: 2026-11-26
 readingMinutes: 5

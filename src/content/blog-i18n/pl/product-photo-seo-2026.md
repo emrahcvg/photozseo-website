@@ -1,5 +1,6 @@
 ---
 title: "Zdjęcie produktu SEO 2026: faktycznie czytane jest 13 pól Google i ChatGPT"
+seoTitle: "SEO zdjęć produktów: 13 istotnych pól"
 description: "Zestawienie poszczególnych pól tego, co wyszukiwarki i firmy LLM wyodrębniają z listy produktów w 2026 r. oraz 13 danych wejściowych, które poruszają igłę w obu przypadkach."
 pubDate: 2026-05-12
 readingMinutes: 9

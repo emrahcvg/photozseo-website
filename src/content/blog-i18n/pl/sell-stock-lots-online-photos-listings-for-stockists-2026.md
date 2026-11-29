@@ -1,5 +1,6 @@
 ---
 title: "Sprzedawaj partie zapasów online 2026: przepływ zdjęć i ofert dla sprzedawców"
+seoTitle: "Sprzedaż partii towaru online: zdjęcia i oferty"
 description: "Jak sprzedawcy szybko fotografują setki nadwyżek, produktów z likwidacji i uszkodzonych pudełek, sprzedają je w całości lub pojedynczo i prowadzą uczciwe, łatwe do przeszukiwania oferty."
 pubDate: 2026-11-27
 readingMinutes: 7

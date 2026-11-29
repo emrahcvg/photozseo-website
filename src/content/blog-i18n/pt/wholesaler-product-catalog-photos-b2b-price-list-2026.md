@@ -1,5 +1,6 @@
 ---
 title: "Fotos do catálogo de produtos do atacadista e lista de preços B2B 2026"
+seoTitle: "Fotos de catálogo de atacado e preços B2B"
 description: "Como atacadistas com milhares de SKUs criam um padrão fotográfico consistente, corrigem imagens de fornecedores, emitem listas de preços e cotações B2B e migram para os mercados."
 pubDate: 2026-11-27
 readingMinutes: 8

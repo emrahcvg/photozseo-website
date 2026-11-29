@@ -1,5 +1,6 @@
 ---
 title: "2026'da çevrimiçi satıcılar için en iyi ürün listeleme araçları (ve nasıl seçileceği)"
+seoTitle: "Satıcılar İçin En İyi İlan Araçları (2026)"
 description: "Dört tür ürün listeleme aracı mevcuttur: çok kanallı yöneticiler, yayın araçları, fotoğraf hazırlama araçları ve pazar yeri şablonları. İşte doğru olanı nasıl seçeceğiniz."
 pubDate: 2026-11-27
 readingMinutes: 7

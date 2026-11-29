@@ -1,5 +1,6 @@
 ---
 title: "Trendyol اور Hepsiburada پر فروخت: ترکی کے بازاروں کے لیے پروڈکٹ فوٹو ٹپس"
+seoTitle: "Trendyol اور Hepsiburada پروڈکٹ فوٹو ٹپس"
 description: "Trendyol اور Hepsiburada، ترکی کے سب سے بڑے بازاروں کے لیے عملی مصنوعات کی تصویری رہنمائی: سائز، سفید پس منظر، پورٹریٹ فیشن فوٹو، ترکی فائل کے نام اور فہرست سازی کی فائلیں۔"
 pubDate: 2026-11-26
 readingMinutes: 5

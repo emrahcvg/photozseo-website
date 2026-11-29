@@ -1,5 +1,6 @@
 ---
 title: "photoZseo dla Chrome jest już dostępny: przygotuj zdjęcia produktów z rynku w swojej przeglądarce"
+seoTitle: "photoZseo dla Chrome już dostępne: zdjęcia"
 description: "Rozszerzenie photoZseo Chrome jest teraz dostępne w sklepie internetowym Chrome. Zbieraj zdjęcia produktów podczas przeglądania, zmieniaj ich rozmiar na potrzeby rynków, zmieniaj ich nazwy pod kątem SEO i eksportuj ZIP, CSV lub Excel. Na początek za darmo."
 pubDate: 2026-11-27
 readingMinutes: 4

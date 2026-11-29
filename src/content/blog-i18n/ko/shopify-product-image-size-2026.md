@@ -1,5 +1,6 @@
 ---
 title: "Shopify 제품 이미지 크기 2026: 2048 × 2048 px가 안전한 선택인 이유"
+seoTitle: "Shopify 상품 이미지 크기 2026: 2048×2048"
 description: "Shopify에서는 정사각형 제품 사진의 경우 2048×2048px를 권장합니다. 정사각형 이미지가 테마에 중요한 이유, 파일 크기, 페이지 속도를 유지하는 방법은 다음과 같습니다."
 pubDate: 2026-11-26
 readingMinutes: 4

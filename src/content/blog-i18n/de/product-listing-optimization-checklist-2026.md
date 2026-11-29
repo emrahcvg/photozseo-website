@@ -1,5 +1,6 @@
 ---
 title: "Checkliste zur Optimierung von Produktlisten für 2026: Titel, Bilder, Attribute und Beschreibungen"
+seoTitle: "Checkliste: Produktlisting optimieren (2026)"
 description: "So optimieren Sie Produktlistings im Jahr 2026: eine praktische Checkliste für Titel, Bilder, Attribute, Beschreibungen, Alternativtexte und Dateinamen, mit verifizierten Plattformbeschränkungen."
 pubDate: 2026-11-27
 readingMinutes: 7

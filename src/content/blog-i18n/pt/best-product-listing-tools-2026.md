@@ -1,5 +1,6 @@
 ---
 title: "As melhores ferramentas de lista de produtos para vendedores online em 2026 (e como escolher)"
+seoTitle: "Melhores ferramentas de anúncios (2026)"
 description: "Existem quatro tipos de ferramentas de listagem de produtos: gerenciadores multicanais, ferramentas de feed, ferramentas de preparação de fotos e modelos de mercado. Veja como escolher o caminho certo."
 pubDate: 2026-11-27
 readingMinutes: 7

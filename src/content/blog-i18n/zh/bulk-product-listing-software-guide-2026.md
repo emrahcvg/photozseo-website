@@ -1,5 +1,6 @@
 ---
 title: "批量产品列表软件：CSV/XLSX 上传如何在 Amazon、eBay、Etsy、Shopify 和 Trendyol 上工作 (2026)"
+seoTitle: "批量商品刊登软件指南（2026）"
 description: "如何批量上传产品：Amazon、eBay、Etsy、Shopify 和 Trendyol 的每个平台的模板、必填字段和图片 URL 规则，以及清单。"
 pubDate: 2026-11-27
 readingMinutes: 7

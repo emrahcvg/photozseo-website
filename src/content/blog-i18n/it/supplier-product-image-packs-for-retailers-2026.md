@@ -1,5 +1,6 @@
 ---
 title: "Pacchetto di immagini dei prodotti dei fornitori per i rivenditori: come realizzarne uno nel 2026"
+seoTitle: "Pacchetti immagini fornitore per rivenditori"
 description: "Come i fornitori creano un pacchetto di immagini di prodotto per i rivenditori: struttura delle cartelle, denominazione dei file, livelli di dimensioni, una nota sui diritti di utilizzo e un CSV di mappatura SKU."
 pubDate: 2026-11-27
 readingMinutes: 7

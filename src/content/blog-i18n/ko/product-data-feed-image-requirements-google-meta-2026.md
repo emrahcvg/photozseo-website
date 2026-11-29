@@ -1,5 +1,6 @@
 ---
 title: "제품 데이터 피드 이미지 요구사항: Google Merchant Center 및 메타 카탈로그(2026)"
+seoTitle: "상품 피드 이미지 규칙: Google·Meta(2026)"
 description: "Google Merchant Center 및 Meta Catalog 피드의 이미지 사양: 최소 픽셀, 권장 크기, 형식, 파일 제한 및 이미지에 플래그가 지정되는 이유."
 pubDate: 2026-11-27
 readingMinutes: 6
