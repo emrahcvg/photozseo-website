@@ -1,5 +1,6 @@
 ---
 title: "How to resize product photos for multiple marketplaces at once"
+seoTitle: "Resize Product Photos for Multiple Marketplaces"
 description: "Amazon, eBay, Etsy, Shopify and Trendyol each want different image sizes. A step-by-step workflow to shoot once and export every marketplace version — sizes, backgrounds, compression and file names."
 pubDate: 2026-11-26
 readingMinutes: 5

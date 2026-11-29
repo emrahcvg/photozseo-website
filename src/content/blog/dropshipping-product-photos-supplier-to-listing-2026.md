@@ -1,5 +1,6 @@
 ---
 title: "Dropshipping product photos: from supplier images to a compliant listing (2026)"
+seoTitle: "Dropshipping Product Photos: Supplier to Listing"
 description: "Can you use supplier photos in your dropshipping store? How to check usage rights, resize, clean up, rename and avoid duplicate-image problems in 2026."
 pubDate: 2026-11-27
 readingMinutes: 7

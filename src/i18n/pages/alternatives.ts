@@ -3,7 +3,7 @@ import type { PageSet } from './types';
 // Rakip fiyatları sık değiştiği için yazılmaz; yalnız kalıcı ürün tipi ve odak karşılaştırılır.
 export const alternatives: PageSet = {
   en: {
-    title: 'photoZseo alternatives: Photoroom, Canva, Pixelcut and other product photo apps compared',
+    title: 'photoZseo alternatives: Photoroom, Canva, Pixelcut',
     desc: 'How photoZseo compares with Photoroom, Pixelcut, Picsart, Canva and Claid.ai for marketplace sellers: background removal, marketplace sizes, SEO text and CSV listing files.',
     crumb: 'Alternatives',
     kicker: 'Comparison',

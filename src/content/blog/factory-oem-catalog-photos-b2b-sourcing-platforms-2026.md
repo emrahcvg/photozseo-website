@@ -1,5 +1,6 @@
 ---
 title: "Factory OEM catalog photos for B2B sourcing platforms in 2026: what buyers need to see"
+seoTitle: "Factory OEM Catalog Photos for B2B Sourcing"
 description: "How an OEM/ODM factory should shoot a buyer-facing catalog: product page images, sample and detail photos, RFQ replies and a quote PDF, with a checklist."
 pubDate: 2026-11-27
 readingMinutes: 8

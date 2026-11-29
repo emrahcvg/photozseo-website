@@ -1,5 +1,6 @@
 ---
 title: "Supplier product image pack for retailers: how to build one in 2026"
+seoTitle: "Supplier Product Image Packs for Retailers"
 description: "How suppliers build a product image pack for resellers: folder structure, file naming, size tiers, a usage-rights note and a SKU-mapping CSV."
 pubDate: 2026-11-27
 readingMinutes: 7

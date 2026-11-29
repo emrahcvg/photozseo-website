@@ -1,5 +1,6 @@
 ---
 title: "How to name product photos for SEO (with examples)"
+seoTitle: "How to Name Product Photos for SEO"
 description: "Google recommends short, descriptive image file names instead of IMG_0421.jpg. Here is a simple naming pattern for product photos, with examples for marketplaces and online stores."
 pubDate: 2026-11-26
 readingMinutes: 4

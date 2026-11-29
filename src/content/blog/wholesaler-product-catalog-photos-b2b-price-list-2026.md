@@ -1,5 +1,6 @@
 ---
 title: "Wholesaler Product Catalog Photos and B2B Price List 2026"
+seoTitle: "Wholesaler Catalog Photos & B2B Price List 2026"
 description: "How wholesalers with thousands of SKUs build a consistent photo standard, fix supplier images, issue B2B price lists and quotes, and move to marketplaces."
 pubDate: 2026-11-27
 readingMinutes: 8

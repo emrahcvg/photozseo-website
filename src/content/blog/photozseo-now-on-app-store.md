@@ -1,5 +1,6 @@
 ---
 title: "photoZseo is now on the App Store: one product photo, 46 marketplaces"
+seoTitle: "photoZseo Is on the App Store: 46 Marketplaces"
 description: "photoZseo: SEO Product Photo is live on the App Store for iPhone and iPad. Free to download with a free plan; paid plans from $9.99/month. Here is what it does and how much it costs."
 pubDate: 2026-11-26
 readingMinutes: 4

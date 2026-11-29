@@ -1,5 +1,6 @@
 ---
 title: "Free bulk image resizer for ecommerce: what to look for and how to do it (2026)"
+seoTitle: "Free Bulk Image Resizer for Ecommerce (2026)"
 description: "How to batch resize product photos for free for Amazon, Etsy and Shopify: built-in OS tools, browser tools, and the quality traps that ruin listings."
 pubDate: 2026-11-27
 readingMinutes: 7

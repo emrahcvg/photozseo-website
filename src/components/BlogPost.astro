@@ -6,10 +6,11 @@ import { BLOG_UI } from '../i18n/blog-ui';
 import { APP_STORE_URL } from '../i18n/meta';
 import Figure from './Figure.astro';
 import { FIGURE_PLACEMENT } from '../i18n/figures';
+import { blogEntries } from '../lib/blog';
 
 interface Props {
   data: {
-    title: string; description: string; pubDate: Date; readingMinutes: number; tags: string[];
+    title: string; seoTitle?: string; description: string; pubDate: Date; readingMinutes: number; tags: string[];
     tldr?: string[]; faqs?: { q: string; a: string }[];
   };
   Content: any;
@@ -24,6 +25,20 @@ const prefix = lang === defaultLang ? '' : `/${lang}`;
 const site = 'https://photozseo.com';
 const url = `${site}${prefix}/blog/${slug}`;
 const figId = FIGURE_PLACEMENT[slug];
+
+// İlgili yazılar: aynı dilde, ortak etiket sayısına (sonra tarihe) göre ilk 3 — iç bağlantı ağı.
+const { items: allPosts } = await blogEntries();
+const related = allPosts
+  .filter((p) => p.lang === lang && p.slug !== slug)
+  .map((p) => ({
+    slug: p.slug,
+    title: (p.entry.data as { title: string }).title,
+    score: ((p.entry.data as { tags?: string[] }).tags ?? []).filter((t) => data.tags.includes(t)).length,
+    // Eşit puanlıları yazıya göre dağıt (hep aynı yeni yazılar öne çıkmasın); build'ler arası sabit.
+    spread: [...(p.slug + '|' + slug)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7),
+  }))
+  .sort((a, b) => b.score - a.score || a.spread - b.spread)
+  .slice(0, 3);
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -67,7 +82,7 @@ const faqSchema = data.faqs && data.faqs.length > 0
   : null;
 ---
 
-<Layout title={data.title} description={data.description} lang={lang} altLangs={altLangs}>
+<Layout title={data.seoTitle ?? data.title} description={data.description} lang={lang} altLangs={altLangs}>
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
@@ -130,6 +145,17 @@ const faqSchema = data.faqs && data.faqs.length > 0
           ))}
         </div>
       </section>
+    )}
+
+    {related.length > 0 && (
+      <nav class="post-related" aria-label={ui.related}>
+        <h2>{ui.related}</h2>
+        <ul>
+          {related.map((r) => (
+            <li><a href={`${prefix}/blog/${r.slug}/`}>{r.title}</a></li>
+          ))}
+        </ul>
+      </nav>
     )}
 
     <footer class="post-footer" data-reveal>
@@ -348,6 +374,20 @@ const faqSchema = data.faqs && data.faqs.length > 0
       margin: 0 0 18px;
     }
     .post-faq-list { display: flex; flex-direction: column; gap: 8px; }
+    .post-related { margin: 40px 0 0; }
+    .post-related h2 {
+      font-size: clamp(18px, 2.2vw, 22px);
+      font-weight: 600; color: var(--text);
+      letter-spacing: -0.015em;
+      margin: 0 0 14px;
+    }
+    .post-related ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+    .post-related a {
+      display: block; padding: 14px 18px;
+      border: 1px solid var(--border); border-radius: 14px;
+      color: var(--text); text-decoration: none; line-height: 1.4;
+    }
+    .post-related a:hover, .post-related a:focus-visible { border-color: rgba(79,209,197,0.30); }
     .post-faq details {
       background: rgba(255,255,255,0.03);
       border: 1px solid var(--border);

@@ -1,5 +1,6 @@
 ---
 title: "Bulk CSV/XLSX import to 46 marketplaces — auto-detect 41 platforms"
+seoTitle: "Bulk CSV/XLSX Import to 46 Marketplaces"
 description: "Drop a Shopify, Amazon or Etsy export into photoZseo. We detect 41 platform signatures, pull photos in parallel and re-export to 46 marketplaces."
 pubDate: 2026-05-16
 readingMinutes: 7

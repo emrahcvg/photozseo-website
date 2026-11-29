@@ -1,5 +1,6 @@
 ---
 title: "Municipality local producer products: photos and online listings guide 2026"
+seoTitle: "Local Producer Products: Photos & Listings Guide"
 description: "How a municipality can photograph and list products from local producers and women's cooperatives in one consistent catalog, with a shared visual standard."
 pubDate: 2026-11-27
 readingMinutes: 8

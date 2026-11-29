@@ -6,7 +6,7 @@ const lim = (n: number | null, unl: string) => (n === null ? unl : n.toLocaleStr
 
 export const pricing: PageSet = {
   en: {
-    title: 'photoZseo pricing 2026: a free plan plus Starter, Pro and Business subscriptions',
+    title: 'photoZseo pricing 2026: free plan, Starter, Pro, Business',
     desc: `photoZseo is free to download with a free plan. Paid plans: Starter ${usd(starter.monthly!)}/mo, Pro ${usd(pro.monthly!)}/mo, Business ${usd(business.monthly!)}/mo. Annual plans save 40% and include a ${TRIAL_DAYS}-day free trial.`,
     crumb: 'Pricing',
     kicker: 'Pricing · iPhone & iPad',

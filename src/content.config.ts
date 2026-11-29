@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 
 const blogSchema = z.object({
     title: z.string(),
+    seoTitle: z.string().optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
     readingMinutes: z.number().default(4),

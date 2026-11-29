@@ -1,5 +1,6 @@
 ---
 title: "Sell Stock Lots Online 2026: Photo and Listing Workflow for Stockists"
+seoTitle: "Sell Stock Lots Online: Photo & Listing Workflow"
 description: "How stockists photograph hundreds of surplus, liquidation and damaged-box items fast, sell them as lots or singles, and keep honest, searchable listings."
 pubDate: 2026-11-27
 readingMinutes: 7

@@ -1,5 +1,6 @@
 ---
 title: "Manufacturer product photography for export and marketplaces 2026"
+seoTitle: "Manufacturer Product Photography for Export"
 description: "How a manufacturer can photograph its own products and sell direct or export: consistent shots, colour variants, HS codes, multilingual copy and marketplaces."
 pubDate: 2026-11-27
 readingMinutes: 7

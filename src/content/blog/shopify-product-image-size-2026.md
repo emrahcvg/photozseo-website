@@ -1,5 +1,6 @@
 ---
 title: "Shopify product image size 2026: why 2048 × 2048 px is the safe choice"
+seoTitle: "Shopify Product Image Size 2026: Use 2048×2048"
 description: "Shopify recommends 2048 × 2048 px for square product photos. Here is why square images matter for your theme, how big the files should be, and how to keep pages fast."
 pubDate: 2026-11-26
 readingMinutes: 4

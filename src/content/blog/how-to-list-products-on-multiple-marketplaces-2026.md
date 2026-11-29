@@ -1,5 +1,6 @@
 ---
 title: "How to list products on multiple marketplaces at once (2026 workflow)"
+seoTitle: "List Products on Multiple Marketplaces at Once"
 description: "A step-by-step multichannel workflow: one master product record, one source photo set, then per-marketplace resizing, titles and checks for Amazon, eBay and Etsy."
 pubDate: 2026-11-27
 readingMinutes: 7

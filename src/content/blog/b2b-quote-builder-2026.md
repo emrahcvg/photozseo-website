@@ -1,5 +1,6 @@
 ---
 title: "B2B quote builder for e-commerce: VAT, IBAN, HS codes and e-signature in 2026"
+seoTitle: "B2B Quote Builder: VAT, IBAN & HS Codes (2026)"
 description: "A 2026 reference for indie e-commerce sellers building B2B quotes — VAT modes, IBAN, HS codes, Incoterms 2020, e-signature legality and a practical workflow."
 pubDate: 2026-05-12
 readingMinutes: 10

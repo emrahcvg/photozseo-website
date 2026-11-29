@@ -1,5 +1,6 @@
 ---
 title: "White background product photos: the RGB 255 rule explained"
+seoTitle: "White Background Product Photos: RGB 255 Rule"
 description: "Amazon and Walmart require a pure white main image (RGB 255, 255, 255). Why near-white fails, how to check your background, and how to get true white from an iPhone photo."
 pubDate: 2026-11-26
 readingMinutes: 4

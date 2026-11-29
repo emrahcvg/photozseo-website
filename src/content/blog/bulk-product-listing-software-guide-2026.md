@@ -1,5 +1,6 @@
 ---
 title: "Bulk product listing software: how CSV/XLSX uploads work on Amazon, eBay, Etsy, Shopify and Trendyol (2026)"
+seoTitle: "Bulk Product Listing Software Guide (2026)"
 description: "How to bulk upload products: each platform's template, required fields and image URL rules for Amazon, eBay, Etsy, Shopify and Trendyol, plus a checklist."
 pubDate: 2026-11-27
 readingMinutes: 7

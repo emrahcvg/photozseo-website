@@ -1,5 +1,6 @@
 ---
 title: "Product data feed image requirements: Google Merchant Center and Meta Catalog (2026)"
+seoTitle: "Product Feed Image Rules: Google & Meta (2026)"
 description: "Image specs for Google Merchant Center and Meta Catalog feeds: minimum pixels, recommended size, formats, file limits, and why images get flagged."
 pubDate: 2026-11-27
 readingMinutes: 6

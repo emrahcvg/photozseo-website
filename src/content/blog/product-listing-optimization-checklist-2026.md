@@ -1,5 +1,6 @@
 ---
 title: "Product listing optimization checklist for 2026: titles, images, attributes and descriptions"
+seoTitle: "Product Listing Optimization Checklist (2026)"
 description: "How to optimize product listings in 2026: a practical checklist for titles, images, attributes, descriptions, alt text and file names, with verified platform limits."
 pubDate: 2026-11-27
 readingMinutes: 7

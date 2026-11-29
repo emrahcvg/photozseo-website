@@ -1,5 +1,6 @@
 ---
 title: "Product photo SEO 2026: the 13 fields Google and ChatGPT actually read"
+seoTitle: "Product Photo SEO: The 13 Fields That Matter"
 description: "A field-by-field breakdown of what search engines and LLMs extract from a product listing in 2026 — and the 13 inputs that move the needle for both."
 pubDate: 2026-05-12
 readingMinutes: 9

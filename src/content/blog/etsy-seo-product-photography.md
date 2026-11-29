@@ -1,5 +1,6 @@
 ---
 title: "Etsy SEO: how product photography actually moves rankings"
+seoTitle: "Etsy SEO: How Product Photos Move Rankings"
 description: "Why the right photo gets found on Etsy — filename structure, alt text, and the specs that map to Etsy's image crawler."
 pubDate: 2026-05-09
 readingMinutes: 4

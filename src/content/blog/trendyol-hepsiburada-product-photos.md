@@ -1,5 +1,6 @@
 ---
 title: "Selling on Trendyol and Hepsiburada: product photo tips for Turkish marketplaces"
+seoTitle: "Trendyol & Hepsiburada Product Photo Tips"
 description: "Practical product photo guidance for Trendyol and Hepsiburada, Turkey's largest marketplaces: sizes, white backgrounds, portrait fashion photos, Turkish file names and listing files."
 pubDate: 2026-11-26
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "Product listing mistakes that get listings suppressed or rejected (2026)"
+seoTitle: "Listing Mistakes That Get Products Suppressed"
 description: "Why Amazon listings get suppressed, eBay photos get blocked and Etsy listings get removed: image, title and attribute causes, checked against official pages."
 pubDate: 2026-11-27
 readingMinutes: 7

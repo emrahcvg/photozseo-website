@@ -1,5 +1,6 @@
 ---
 title: "Alt text for product images: 12 examples and a simple formula"
+seoTitle: "Product Image Alt Text: 12 Examples & Formula"
 description: "Google calls alt text the most important metadata for an image. A simple formula for writing product image alt text, with good and bad examples for clothing, home goods and electronics."
 pubDate: 2026-11-26
 readingMinutes: 5

@@ -1,5 +1,6 @@
 ---
 title: "Surplus asset sale photos for institutions: how to photograph and list inventory in 2026"
+seoTitle: "Surplus Asset Sale Photos for Institutions"
 description: "How public bodies, schools, hospitals, nonprofits and companies can photograph surplus and scrap items consistently, name files by asset number and keep an audit-ready archive."
 pubDate: 2026-11-27
 readingMinutes: 7

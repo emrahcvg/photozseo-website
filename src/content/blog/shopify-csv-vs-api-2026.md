@@ -1,5 +1,6 @@
 ---
 title: "Shopify CSV upload vs direct API: which actually scales for indie sellers in 2026"
+seoTitle: "Shopify CSV vs Admin API: Which Scales? (2026)"
 description: "A practical 2026 breakdown of Shopify product imports via CSV versus the Admin API — rate limits, error recovery, audit trail, and when each path wins."
 pubDate: 2026-05-12
 readingMinutes: 9

@@ -1,5 +1,6 @@
 ---
 title: "Instagram, WhatsApp and Facebook catalog photo sizes (2026 guide)"
+seoTitle: "Instagram, WhatsApp & Facebook Photo Sizes 2026"
 description: "Instagram Shops, Facebook Shops and WhatsApp catalog photo sizes: square ratio, 500 px minimum, 8 MB limit, cropping rules and which ratio is safe."
 pubDate: 2026-11-27
 readingMinutes: 5

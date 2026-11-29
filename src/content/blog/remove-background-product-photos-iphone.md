@@ -1,5 +1,6 @@
 ---
 title: "How to remove the background from product photos on iPhone (3 ways)"
+seoTitle: "Remove Product Photo Backgrounds on iPhone"
 description: "Three ways to remove the background from product photos on iPhone: the built-in Photos cut-out, a pure white marketplace background, and batch removal for a whole catalog — all on the device."
 pubDate: 2026-11-26
 readingMinutes: 5

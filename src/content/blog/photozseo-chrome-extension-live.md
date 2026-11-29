@@ -1,5 +1,6 @@
 ---
 title: "photoZseo for Chrome is live: prepare marketplace product photos from your browser"
+seoTitle: "photoZseo for Chrome Is Live: Marketplace Photos"
 description: "The photoZseo Chrome extension is now on the Chrome Web Store. Collect product photos while you browse, resize them for marketplaces, rename them for SEO and export ZIP, CSV or Excel. Free to start."
 pubDate: 2026-11-27
 readingMinutes: 4

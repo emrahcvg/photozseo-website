@@ -1,5 +1,6 @@
 ---
 title: "Product photography with an iPhone for ecommerce: a practical 2026 setup"
+seoTitle: "Product Photography with an iPhone: 2026 Setup"
 description: "How to take product photos with your phone: light, background, seven angles, camera settings, editing flow and a checklist that gets listings ready."
 pubDate: 2026-11-27
 readingMinutes: 7
