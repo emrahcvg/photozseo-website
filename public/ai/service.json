@@ -1,5 +1,15 @@
 {
   "name": "photoZseo",
+  "type": "product photo and listing tools for online sellers",
+  "description": "Services photoZseo provides to online sellers: marketplace-ready product images, SEO listing fields, listing file exports, B2B quotes and a Chrome extension.",
+  "updated": "2026-11-29",
+  "capabilities": [
+    "Resize, compress and rename product photos for 46 marketplaces",
+    "Generate 13 SEO listing fields in 15 languages",
+    "Export listings as CSV, XLSX and JSON in marketplace column layouts",
+    "Create branded B2B PDF quotes with VAT, IBAN, Incoterms and HS codes",
+    "Collect product photos and details from product pages with a Chrome extension"
+  ],
   "services": [
     {
       "name": "Marketplace image presets",

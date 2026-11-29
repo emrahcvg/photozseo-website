@@ -112,6 +112,7 @@ export const WEBSITE_JSONLD = {
   '@id': 'https://photozseo.com/#website',
   name: 'photoZseo',
   url: 'https://photozseo.com',
+  description: 'Free iPhone & iPad app that resizes product photos for 46 marketplaces, removes backgrounds and fills SEO titles, descriptions and alt text.',
   publisher: { '@id': 'https://photozseo.com/#org' },
   inLanguage: [...APP.languages],
 };
