@@ -1,6 +1,7 @@
-// Özellik sayfaları için yalnızca İngilizce ek içerik (örnek, SSS, ilgili rehberler).
-// Çeviriler ayrı bir toplu çeviri turunda eklenir; o zamana kadar yalnızca EN sayfada görünür.
+// Özellik sayfaları için ek içerik (örnek, SSS, ilgili rehberler).
+// EN burada; diğer 14 dil feature-extra.gen.json içinde (lang -> slug -> FeatureExtra).
 // İçerik, sayfadaki mevcut gerçeklere (ui.ts feature.* metinleri) dayanır — yeni iddia eklemeyin.
+import generated from './feature-extra.gen.json';
 
 export interface FeatureExtra {
   examplesTitle: string;
@@ -95,3 +96,11 @@ export const FEATURE_EXTRA: Record<'seo-filenames' | 'platform-presets', Feature
     ],
   },
 };
+
+type Slug = 'seo-filenames' | 'platform-presets';
+
+/** Dile göre ek içerik; çevirisi olmayan dilde undefined (sayfa yalnızca temel bölümleri gösterir). */
+export function getFeatureExtra(lang: string, slug: Slug): FeatureExtra | undefined {
+  if (lang === 'en') return FEATURE_EXTRA[slug];
+  return (generated as unknown as Record<string, Partial<Record<Slug, FeatureExtra>>>)[lang]?.[slug];
+}

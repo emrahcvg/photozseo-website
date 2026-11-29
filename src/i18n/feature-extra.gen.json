@@ -1,0 +1,1794 @@
+{
+ "ar": {
+  "seo-filenames": {
+   "examplesTitle": "منتج واحد، خمس صور، خمسة أسماء ملفات نظيفة",
+   "examplesIntro": "تكتب اسم المنتج مرة واحدة وتختار وسم اتجاه لكل لقطة. يبني photoZseo اسم الملف من الاثنين، فتتبع كل صور المنتج نفسه النمط ذاته.",
+   "examplesHead": [
+    "وسم الاتجاه",
+    "اسم الملف"
+   ],
+   "examples": [
+    [
+     "أمامي",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "خلفي",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "جانبي",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "تفصيلي",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "علوي",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "قارن ذلك بـ IMG_0421.jpg: الاسم الوصفي المفصول بشرطات وبأحرف صغيرة يخبر محركات البحث وفريقك بما تعرضه الصورة قبل أن يفتحها أحد.",
+   "faqTitle": "أسماء ملفات SEO: أسئلة شائعة",
+   "faqs": [
+    {
+     "q": "هل عليّ إعادة تسمية كل صورة يدويًا؟",
+     "a": "لا. تكتب اسم المنتج مرة واحدة، وتختار وسم الاتجاه (أمامي أو خلفي أو جانبي أو تفصيلي أو علوي) لكل صورة، ويولّد photoZseo أسماء الملفات بصيغة موحدة بأحرف صغيرة ومفصولة بشرطات."
+    },
+    {
+     "q": "ماذا يحدث مع أسماء المنتجات غير الإنجليزية؟",
+     "a": "التركية والعربية واليابانية والهندية وغيرها من الأنظمة الكتابية مدعومة. تتم تسوية الأحرف وتحويلها إلى الحروف اللاتينية عند الحاجة لتبقى أسماء الملفات آمنة للمنصات والزواحف."
+    },
+    {
+     "q": "هل يبقى اسم الملف مع الصورة عند التصدير؟",
+     "a": "نعم. ينتقل اسم الملف المناسب لـ SEO مع الملف إلى AirDrop أو Shopify أو البريد الإلكتروني أو تطبيق الملفات، أينما أرسلته."
+    },
+    {
+     "q": "هل يتم توليد النص البديل أيضًا؟",
+     "a": "نعم. يُبنى النص البديل الوصفي من اسم المنتج ووسم الاتجاه والمشهد، فتُنجز إمكانية الوصول والظهور في البحث في خطوة واحدة."
+    }
+   ],
+   "guidesTitle": "تعمّق أكثر",
+   "guides": [
+    {
+     "href": "/ar/blog/how-to-name-product-photos-for-seo/",
+     "label": "كيفية تسمية صور المنتج لتحسين محركات البحث (مع أمثلة)"
+    },
+    {
+     "href": "/ar/blog/product-image-alt-text-examples/",
+     "label": "نص بديل لصور المنتج: 12 مثالاً وصيغة بسيطة"
+    },
+    {
+     "href": "/ar/blog/product-photo-seo-2026/",
+     "label": "صورة المنتج SEO 2026: تمت قراءة الحقول الثلاثة عشر Google وChatGPT بالفعل"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "الصورة نفسها، وقواعد أسواق مختلفة",
+   "examplesIntro": "يطلب كل سوق شيئًا مختلفًا. يطبّق الإعداد المسبق الحجم ونسبة العرض إلى الارتفاع والصيغة والضغط واسم الملف معًا، فلا تبحث عن الأرقام في كل مرة.",
+   "examplesHead": [
+    "السوق",
+    "ما يطلبه"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: صور 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: نسبة أبعاد 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: نسبة أبعاد 1:1"
+    ]
+   ],
+   "examplesNote": "هذه أمثلة من الإعدادات المسبقة الـ 46. القواعد تتغير، لذا يحدّث كل إصدار إعدادات الحجم والصيغة ووزن الملف للمنصات في التطبيق.",
+   "faqTitle": "الإعدادات المسبقة للمنصات: أسئلة شائعة",
+   "faqs": [
+    {
+     "q": "كم سوقًا يغطي التطبيق؟",
+     "a": "هناك 46 إعدادًا مسبقًا للمنصات، منها Amazon وEtsy وShopify وeBay وWalmart وTikTok Shop وInstagram."
+    },
+    {
+     "q": "هل المواصفات محدّثة باستمرار؟",
+     "a": "يحدّث كل إصدار من التطبيق قواعد الحجم والصيغة ووزن الملف لكل سوق، فلا تعتمد على دليل قديم."
+    },
+    {
+     "q": "هل يمكنني تصدير صورة واحدة لعدة أسواق دفعة واحدة؟",
+     "a": "نعم. يمكنك تصدير الصورة نفسها لعدة منصات في خطوة واحدة. تُضغط النتيجة في ملف zip وتصبح جاهزة للرفع."
+    },
+    {
+     "q": "كيف أنقل الملفات إلى متجري؟",
+     "a": "صدّر إلى Shopify بصيغة CSV أو XLSX أو DOCX، أو أرسل الملفات عبر AirDrop أو الملفات أو البريد أو أرشيف zip للرفع الجماعي."
+    }
+   ],
+   "guidesTitle": "أدلة الأسواق",
+   "guides": [
+    {
+     "href": "/ar/blog/amazon-product-photo-specs-2026/",
+     "label": "متطلبات صورة المنتج Amazon في عام 2026"
+    },
+    {
+     "href": "/ar/blog/shopify-product-image-size-2026/",
+     "label": "حجم صورة المنتج Shopify 2026: لماذا يعد 2048 × 2048 بكسل هو الاختيار الآمن"
+    },
+    {
+     "href": "/ar/blog/ebay-product-photo-requirements-2026/",
+     "label": "متطلبات صور eBay لعام 2026: الحجم والقواعد وما الذي يؤدي إلى حظر القائمة"
+    },
+    {
+     "href": "/ar/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "كيفية تغيير حجم صور المنتج لأسواق متعددة في وقت واحد"
+    }
+   ]
+  }
+ },
+ "de": {
+  "seo-filenames": {
+   "examplesTitle": "Ein Produkt, fünf Fotos, fünf saubere Dateinamen",
+   "examplesIntro": "Sie geben den Produktnamen einmal ein und wählen für jede Aufnahme ein Richtungs-Tag. photoZseo erstellt den Dateinamen aus beidem, sodass alle Fotos desselben Produkts dem gleichen Muster folgen.",
+   "examplesHead": [
+    "Richtungs-Tag",
+    "Dateiname"
+   ],
+   "examples": [
+    [
+     "Vorne",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Hinten",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Seite",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Detail",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Oben",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Vergleichen Sie das mit IMG_0421.jpg: Ein beschreibender, klein geschriebener Name mit Bindestrichen verrät Suchmaschinen und Ihrem Team, was das Bild zeigt, bevor es jemand öffnet.",
+   "faqTitle": "SEO-Dateinamen: häufige Fragen",
+   "faqs": [
+    {
+     "q": "Muss ich jedes Foto von Hand umbenennen?",
+     "a": "Nein. Sie geben den Produktnamen einmal ein, wählen pro Foto ein Richtungs-Tag (vorne, hinten, Seite, Detail oder oben), und photoZseo erzeugt die Dateinamen in einem einheitlichen Format: klein geschrieben und mit Bindestrichen getrennt."
+    },
+    {
+     "q": "Was passiert bei Produktnamen, die nicht auf Englisch sind?",
+     "a": "Türkisch, Arabisch, Japanisch, Hindi und weitere Schriften werden unterstützt. Zeichen werden normalisiert und bei Bedarf romanisiert, damit der Dateiname für Plattformen und Crawler sicher bleibt."
+    },
+    {
+     "q": "Bleibt der Dateiname beim Export am Foto?",
+     "a": "Ja. Der SEO-Dateiname bleibt bei der Datei, egal ob Sie sie per AirDrop, an Shopify, per E-Mail oder in die Dateien-App senden."
+    },
+    {
+     "q": "Wird auch Alt-Text erzeugt?",
+     "a": "Ja. Ein beschreibender Alt-Text wird aus Ihrem Produktnamen, dem Richtungs-Tag und der Szene erstellt, sodass Barrierefreiheit und Sichtbarkeit in der Suche in einem Schritt erledigt sind."
+    }
+   ],
+   "guidesTitle": "Mehr erfahren",
+   "guides": [
+    {
+     "href": "/de/blog/how-to-name-product-photos-for-seo/",
+     "label": "So benennen Sie Produktfotos für SEO (mit Beispielen)"
+    },
+    {
+     "href": "/de/blog/product-image-alt-text-examples/",
+     "label": "Alternativtext für Produktbilder: 12 Beispiele und eine einfache Formel"
+    },
+    {
+     "href": "/de/blog/product-photo-seo-2026/",
+     "label": "Produktfoto SEO 2026: Die 13 Felder Google und ChatGPT werden tatsächlich gelesen"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "Dasselbe Foto, unterschiedliche Marktplatzregeln",
+   "examplesIntro": "Jeder Marktplatz verlangt etwas anderes. Ein Preset wendet Größe, Seitenverhältnis, Format, Komprimierung und Dateiname gemeinsam an, sodass Sie die Werte nicht jedes Mal nachschlagen müssen.",
+   "examplesHead": [
+    "Marktplatz",
+    "Anforderung"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: Bilder mit 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: Seitenverhältnis 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: Seitenverhältnis 1:1"
+    ]
+   ],
+   "examplesNote": "Dies sind Beispiele für die 46 Presets. Regeln ändern sich, daher aktualisiert jede Version Größe, Format und Dateigewicht für die Plattformen in der App.",
+   "faqTitle": "Plattform-Presets: häufige Fragen",
+   "faqs": [
+    {
+     "q": "Wie viele Marktplätze werden abgedeckt?",
+     "a": "Es gibt 46 Plattform-Presets, darunter Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop und Instagram."
+    },
+    {
+     "q": "Sind die Spezifikationen aktuell?",
+     "a": "Jede Version der App aktualisiert die Regeln für Größe, Format und Dateigewicht für jeden Marktplatz, sodass Sie nicht mit einem veralteten Leitfaden arbeiten."
+    },
+    {
+     "q": "Kann ich ein Foto für mehrere Marktplätze gleichzeitig exportieren?",
+     "a": "Ja. Sie können dasselbe Foto in einem Durchgang für mehrere Plattformen exportieren. Das Ergebnis wird gezippt und ist bereit zum Hochladen."
+    },
+    {
+     "q": "Wie bekomme ich die Dateien in meinen Shop?",
+     "a": "Exportieren Sie nach Shopify als CSV, XLSX oder DOCX, oder senden Sie die Dateien per AirDrop, Dateien, Mail oder ZIP-Archiv für den Massen-Upload."
+    }
+   ],
+   "guidesTitle": "Marktplatz-Ratgeber",
+   "guides": [
+    {
+     "href": "/de/blog/amazon-product-photo-specs-2026/",
+     "label": "Amazon-Produktfotoanforderungen im Jahr 2026"
+    },
+    {
+     "href": "/de/blog/shopify-product-image-size-2026/",
+     "label": "Shopify Produktbildgröße 2026: Warum 2048 × 2048 px die sichere Wahl ist"
+    },
+    {
+     "href": "/de/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay-Fotoanforderungen 2026: Größe, Regeln und was zur Sperrung eines Eintrags führt"
+    },
+    {
+     "href": "/de/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "So ändern Sie die Größe von Produktfotos für mehrere Marktplätze gleichzeitig"
+    }
+   ]
+  }
+ },
+ "es": {
+  "seo-filenames": {
+   "examplesTitle": "Un producto, cinco fotos, cinco nombres de archivo limpios",
+   "examplesIntro": "Escribes el nombre del producto una vez y eliges una etiqueta de dirección para cada toma. photoZseo crea el nombre de archivo con ambos, así todas las fotos del mismo producto siguen el mismo patrón.",
+   "examplesHead": [
+    "Etiqueta de dirección",
+    "Nombre de archivo"
+   ],
+   "examples": [
+    [
+     "Frontal",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Trasera",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Lateral",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Detalle",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Superior",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Compáralo con IMG_0421.jpg: un nombre descriptivo, en minúsculas y separado por guiones indica a los buscadores y a tu equipo qué muestra la imagen antes de abrirla.",
+   "faqTitle": "Nombres de archivo SEO: preguntas frecuentes",
+   "faqs": [
+    {
+     "q": "¿Tengo que renombrar cada foto a mano?",
+     "a": "No. Escribes el nombre del producto una vez, eliges una etiqueta de dirección (frontal, trasera, lateral, detalle o superior) por foto, y photoZseo genera los nombres de archivo en un formato coherente, en minúsculas y separado por guiones."
+    },
+    {
+     "q": "¿Qué pasa con los nombres de producto que no están en inglés?",
+     "a": "Se admiten turco, árabe, japonés, hindi y otras escrituras. Los caracteres se normalizan y se romanizan cuando es necesario para que el nombre de archivo sea seguro para plataformas y rastreadores."
+    },
+    {
+     "q": "¿El nombre de archivo se mantiene con la foto al exportar?",
+     "a": "Sí. El nombre de archivo SEO viaja con el archivo a AirDrop, Shopify, el correo o la app Archivos, adondequiera que lo envíes."
+    },
+    {
+     "q": "¿También se genera el texto alternativo?",
+     "a": "Sí. Se crea un texto alternativo descriptivo a partir del nombre del producto, la etiqueta de dirección y la escena, de modo que la accesibilidad y la visibilidad en buscadores se resuelven en un solo paso."
+    }
+   ],
+   "guidesTitle": "Profundiza más",
+   "guides": [
+    {
+     "href": "/es/blog/how-to-name-product-photos-for-seo/",
+     "label": "Cómo nombrar fotos de productos para SEO (con ejemplos)"
+    },
+    {
+     "href": "/es/blog/product-image-alt-text-examples/",
+     "label": "Texto alternativo para imágenes de productos: 12 ejemplos y una fórmula sencilla"
+    },
+    {
+     "href": "/es/blog/product-photo-seo-2026/",
+     "label": "Foto del producto SEO 2026: los 13 campos que Google y ChatGPT realmente leen"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "La misma foto, distintas reglas de cada marketplace",
+   "examplesIntro": "Cada marketplace pide algo diferente. Un preset aplica juntos el tamaño, la relación de aspecto, el formato, la compresión y el nombre de archivo, así no tienes que buscar las cifras cada vez.",
+   "examplesHead": [
+    "Marketplace",
+    "Qué solicita"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: imágenes de 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: relación de aspecto 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: relación de aspecto 1:1"
+    ]
+   ],
+   "examplesNote": "Estos son ejemplos de los 46 presets. Las reglas cambian, por eso cada versión actualiza los ajustes de tamaño, formato y peso de archivo de las plataformas de la app.",
+   "faqTitle": "Presets de plataforma: preguntas frecuentes",
+   "faqs": [
+    {
+     "q": "¿Cuántos marketplaces cubre?",
+     "a": "Hay 46 presets de plataforma, entre ellos Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop e Instagram."
+    },
+    {
+     "q": "¿Las especificaciones están actualizadas?",
+     "a": "Cada versión de la app actualiza las reglas de tamaño, formato y peso de archivo de cada marketplace, así no trabajas con una guía desfasada."
+    },
+    {
+     "q": "¿Puedo exportar una foto para varios marketplaces a la vez?",
+     "a": "Sí. Puedes exportar la misma foto para varias plataformas de una sola vez. El resultado se comprime en zip y queda listo para subir."
+    },
+    {
+     "q": "¿Cómo paso los archivos a mi tienda?",
+     "a": "Exporta a Shopify como CSV, XLSX o DOCX, o envía los archivos por AirDrop, Archivos, Mail o un archivo zip para carga masiva."
+    }
+   ],
+   "guidesTitle": "Guías de marketplaces",
+   "guides": [
+    {
+     "href": "/es/blog/amazon-product-photo-specs-2026/",
+     "label": "Requisitos de la fotografía del producto Amazon en 2026"
+    },
+    {
+     "href": "/es/blog/shopify-product-image-size-2026/",
+     "label": "Tamaño de imagen del producto Shopify 2026: por qué 2048 × 2048 px es la opción segura"
+    },
+    {
+     "href": "/es/blog/ebay-product-photo-requirements-2026/",
+     "label": "Requisitos de la fotografía eBay 2026: tamaño, reglas y qué bloquea un listado"
+    },
+    {
+     "href": "/es/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Cómo cambiar el tamaño de las fotografías de productos para varios mercados a la vez"
+    }
+   ]
+  }
+ },
+ "fa": {
+  "seo-filenames": {
+   "examplesTitle": "یک محصول، پنج عکس، پنج نام فایل تمیز",
+   "examplesIntro": "نام محصول را یک بار می‌نویسید و برای هر عکس یک برچسب جهت انتخاب می‌کنید. photoZseo نام فایل را از هر دو می‌سازد، بنابراین همه عکس‌های یک محصول از یک الگو پیروی می‌کنند.",
+   "examplesHead": [
+    "برچسب جهت",
+    "نام فایل"
+   ],
+   "examples": [
+    [
+     "جلو",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "پشت",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "کنار",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "جزئیات",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "بالا",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "آن را با IMG_0421.jpg مقایسه کنید: نام توصیفی، با خط تیره و حروف کوچک، پیش از باز شدن عکس به موتورهای جستجو و تیم شما می‌گوید تصویر چه چیزی را نشان می‌دهد.",
+   "faqTitle": "نام فایل SEO: پرسش‌های متداول",
+   "faqs": [
+    {
+     "q": "آیا باید نام هر عکس را دستی تغییر دهم؟",
+     "a": "خیر. نام محصول را یک بار می‌نویسید، برای هر عکس یک برچسب جهت (جلو، پشت، کنار، جزئیات یا بالا) انتخاب می‌کنید و photoZseo نام فایل‌ها را با قالبی یکدست، با حروف کوچک و خط تیره می‌سازد."
+    },
+    {
+     "q": "با نام محصولات غیرانگلیسی چه می‌شود؟",
+     "a": "ترکی، عربی، ژاپنی، هندی و دیگر خط‌ها پشتیبانی می‌شوند. نویسه‌ها نرمال‌سازی می‌شوند و در صورت نیاز به حروف لاتین تبدیل می‌شوند تا نام فایل برای پلتفرم‌ها و خزنده‌ها ایمن بماند."
+    },
+    {
+     "q": "آیا هنگام خروجی گرفتن نام فایل همراه عکس می‌ماند؟",
+     "a": "بله. نام فایل SEO همراه فایل به AirDrop، Shopify، ایمیل یا برنامه Files می‌رود، هر جا که بفرستید."
+    },
+    {
+     "q": "آیا متن جایگزین هم ساخته می‌شود؟",
+     "a": "بله. متن جایگزین توصیفی از نام محصول، برچسب جهت و صحنه ساخته می‌شود، بنابراین دسترس‌پذیری و دیده‌شدن در جستجو در یک مرحله انجام می‌شود."
+    }
+   ],
+   "guidesTitle": "بیشتر بخوانید",
+   "guides": [
+    {
+     "href": "/fa/blog/how-to-name-product-photos-for-seo/",
+     "label": "نحوه نام گذاری عکس های محصول برای سئو (با مثال)"
+    },
+    {
+     "href": "/fa/blog/product-image-alt-text-examples/",
+     "label": "متن جایگزین برای تصاویر محصول: 12 مثال و یک فرمول ساده"
+    },
+    {
+     "href": "/fa/blog/product-photo-seo-2026/",
+     "label": "عکس محصول SEO 2026: 13 قسمت Google و ChatGPT در واقع خوانده می شوند"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "یک عکس، قوانین متفاوت بازارها",
+   "examplesIntro": "هر بازار چیز متفاوتی می‌خواهد. یک پیش‌تنظیم اندازه، نسبت تصویر، قالب، فشرده‌سازی و نام فایل را با هم اعمال می‌کند، پس لازم نیست هر بار اعداد را جستجو کنید.",
+   "examplesHead": [
+    "بازار",
+    "خواسته‌ها"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: تصاویر 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: نسبت تصویر 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: نسبت تصویر 1:1"
+    ]
+   ],
+   "examplesNote": "اینها نمونه‌هایی از 46 پیش‌تنظیم هستند. قوانین تغییر می‌کنند، بنابراین هر نسخه تنظیمات اندازه، قالب و حجم فایل پلتفرم‌های برنامه را به‌روز می‌کند.",
+   "faqTitle": "پیش‌تنظیم‌های پلتفرم: پرسش‌های متداول",
+   "faqs": [
+    {
+     "q": "چند بازار پوشش داده می‌شود؟",
+     "a": "46 پیش‌تنظیم پلتفرم وجود دارد، از جمله Amazon، Etsy، Shopify، eBay، Walmart، TikTok Shop و Instagram."
+    },
+    {
+     "q": "آیا مشخصات به‌روز نگه داشته می‌شوند؟",
+     "a": "هر نسخه از برنامه قوانین اندازه، قالب و حجم فایل هر بازار را به‌روز می‌کند، پس با یک راهنمای قدیمی کار نمی‌کنید."
+    },
+    {
+     "q": "آیا می‌توانم یک عکس را هم‌زمان برای چند بازار خروجی بگیرم؟",
+     "a": "بله. می‌توانید یک عکس را در یک مرحله برای چند پلتفرم خروجی بگیرید. نتیجه فشرده (zip) و آماده بارگذاری است."
+    },
+    {
+     "q": "فایل‌ها را چگونه وارد فروشگاهم کنم؟",
+     "a": "به‌صورت CSV، XLSX یا DOCX برای Shopify خروجی بگیرید، یا فایل‌ها را با AirDrop، Files، Mail یا بایگانی zip برای بارگذاری انبوه بفرستید."
+    }
+   ],
+   "guidesTitle": "راهنمای بازارها",
+   "guides": [
+    {
+     "href": "/fa/blog/amazon-product-photo-specs-2026/",
+     "label": "مورد نیاز عکس محصول Amazon در سال 2026"
+    },
+    {
+     "href": "/fa/blog/shopify-product-image-size-2026/",
+     "label": "اندازه تصویر محصول Shopify 2026: چرا 2048 × 2048 پیکسل انتخاب مطمئنی است"
+    },
+    {
+     "href": "/fa/blog/ebay-product-photo-requirements-2026/",
+     "label": "نیازهای عکس eBay 2026: اندازه، قوانین و مواردی که فهرست را مسدود می کند"
+    },
+    {
+     "href": "/fa/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "چگونه اندازه عکس های محصول را برای چندین بازار به طور همزمان تغییر دهیم"
+    }
+   ]
+  }
+ },
+ "fr": {
+  "seo-filenames": {
+   "examplesTitle": "Un produit, cinq photos, cinq noms de fichier propres",
+   "examplesIntro": "Vous saisissez le nom du produit une seule fois et choisissez une étiquette d'orientation pour chaque prise de vue. photoZseo construit le nom de fichier à partir des deux, de sorte que toutes les photos d'un même produit suivent le même schéma.",
+   "examplesHead": [
+    "Étiquette d'orientation",
+    "Nom de fichier"
+   ],
+   "examples": [
+    [
+     "Face",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Dos",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Côté",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Détail",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Dessus",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Comparez avec IMG_0421.jpg : un nom descriptif, en minuscules et séparé par des tirets indique aux moteurs de recherche et à votre équipe ce que montre l'image avant même de l'ouvrir.",
+   "faqTitle": "Noms de fichier SEO : questions fréquentes",
+   "faqs": [
+    {
+     "q": "Dois-je renommer chaque photo à la main ?",
+     "a": "Non. Vous saisissez le nom du produit une seule fois, choisissez une étiquette d'orientation (face, dos, côté, détail ou dessus) pour chaque photo, et photoZseo génère les noms de fichier dans un format cohérent, en minuscules et séparé par des tirets."
+    },
+    {
+     "q": "Que se passe-t-il avec les noms de produits qui ne sont pas en anglais ?",
+     "a": "Le turc, l'arabe, le japonais, l'hindi et d'autres écritures sont pris en charge. Les caractères sont normalisés, puis romanisés si nécessaire pour que le nom de fichier reste compatible avec les plateformes et les robots d'indexation."
+    },
+    {
+     "q": "Le nom de fichier reste-t-il attaché à la photo lors de l'export ?",
+     "a": "Oui. Le nom de fichier SEO suit le fichier vers AirDrop, Shopify, l'e-mail ou l'app Fichiers, où que vous l'envoyiez."
+    },
+    {
+     "q": "Le texte alternatif est-il aussi généré ?",
+     "a": "Oui. Un texte alternatif descriptif est créé à partir du nom du produit, de l'étiquette d'orientation et de la scène, ce qui règle l'accessibilité et la visibilité dans les recherches en une seule étape."
+    }
+   ],
+   "guidesTitle": "Aller plus loin",
+   "guides": [
+    {
+     "href": "/fr/blog/how-to-name-product-photos-for-seo/",
+     "label": "Comment nommer des photos de produits pour le référencement (avec des exemples)"
+    },
+    {
+     "href": "/fr/blog/product-image-alt-text-examples/",
+     "label": "Texte alternatif pour les images de produits : 12 exemples et une formule simple"
+    },
+    {
+     "href": "/fr/blog/product-photo-seo-2026/",
+     "label": "Photo produit SEO 2026 : les 13 champs Google et ChatGPT réellement lus"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "Une même photo, des règles de marketplace différentes",
+   "examplesIntro": "Chaque marketplace exige des choses différentes. Un préréglage applique ensemble la taille, le format d'image, le type de fichier, la compression et le nom de fichier, sans que vous ayez à chercher les chiffres à chaque fois.",
+   "examplesHead": [
+    "Marketplace",
+    "Ce qui est demandé"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon : images de 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy : format 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop : format 1:1"
+    ]
+   ],
+   "examplesNote": "Ce sont des exemples parmi les 46 préréglages. Les règles évoluent : chaque version met donc à jour les réglages de taille, de format et de poids de fichier des plateformes de l'app.",
+   "faqTitle": "Préréglages de plateforme : questions fréquentes",
+   "faqs": [
+    {
+     "q": "Combien de marketplaces sont couvertes ?",
+     "a": "Il existe 46 préréglages de plateforme, dont Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop et Instagram."
+    },
+    {
+     "q": "Les spécifications sont-elles à jour ?",
+     "a": "Chaque version de l'app met à jour les règles de taille, de format et de poids de fichier de chaque marketplace, pour que vous ne travailliez pas avec un guide obsolète."
+    },
+    {
+     "q": "Puis-je exporter une photo pour plusieurs marketplaces à la fois ?",
+     "a": "Oui. Vous pouvez exporter la même photo pour plusieurs plateformes en une seule opération. Le résultat est compressé en zip et prêt à être téléversé."
+    },
+    {
+     "q": "Comment importer les fichiers dans ma boutique ?",
+     "a": "Exportez vers Shopify en CSV, XLSX ou DOCX, ou envoyez les fichiers via AirDrop, Fichiers, Mail ou une archive zip pour un téléversement en masse."
+    }
+   ],
+   "guidesTitle": "Guides des marketplaces",
+   "guides": [
+    {
+     "href": "/fr/blog/amazon-product-photo-specs-2026/",
+     "label": "Exigences relatives aux photos de produits Amazon en 2026"
+    },
+    {
+     "href": "/fr/blog/shopify-product-image-size-2026/",
+     "label": "Taille de l'image du produit Shopify 2026 : pourquoi 2048 × 2048 px est le choix sûr"
+    },
+    {
+     "href": "/fr/blog/ebay-product-photo-requirements-2026/",
+     "label": "Exigences relatives aux photos eBay 2026 : taille, règles et éléments qui bloquent une annonce"
+    },
+    {
+     "href": "/fr/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Comment redimensionner les photos de produits pour plusieurs marchés à la fois"
+    }
+   ]
+  }
+ },
+ "hi": {
+  "seo-filenames": {
+   "examplesTitle": "एक प्रोडक्ट, पाँच फ़ोटो, पाँच साफ़ फ़ाइल नाम",
+   "examplesIntro": "आप प्रोडक्ट का नाम एक बार लिखते हैं और हर शॉट के लिए एक दिशा टैग चुनते हैं। photoZseo दोनों से फ़ाइल नाम बनाता है, इसलिए एक ही प्रोडक्ट की हर फ़ोटो एक ही पैटर्न में रहती है।",
+   "examplesHead": [
+    "दिशा टैग",
+    "फ़ाइल नाम"
+   ],
+   "examples": [
+    [
+     "सामने",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "पीछे",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "बगल",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "डिटेल",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "ऊपर",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "इसकी तुलना IMG_0421.jpg से करें: वर्णनात्मक, हाइफ़न से जुड़ा, छोटे अक्षरों वाला नाम सर्च इंजन और आपकी टीम को फ़ोटो खोले बिना ही बता देता है कि उसमें क्या है।",
+   "faqTitle": "SEO फ़ाइल नाम: अक्सर पूछे जाने वाले सवाल",
+   "faqs": [
+    {
+     "q": "क्या मुझे हर फ़ोटो का नाम हाथ से बदलना होगा?",
+     "a": "नहीं। आप प्रोडक्ट का नाम एक बार लिखते हैं, हर फ़ोटो के लिए दिशा टैग (सामने, पीछे, बगल, डिटेल या ऊपर) चुनते हैं, और photoZseo एक जैसे, छोटे अक्षरों वाले, हाइफ़न से जुड़े फ़ाइल नाम बना देता है।"
+    },
+    {
+     "q": "अंग्रेज़ी के अलावा अन्य भाषाओं के प्रोडक्ट नामों का क्या होता है?",
+     "a": "तुर्की, अरबी, जापानी, हिंदी और अन्य लिपियाँ समर्थित हैं। अक्षरों को सामान्यीकृत किया जाता है और ज़रूरत होने पर रोमन लिपि में बदला जाता है, ताकि फ़ाइल नाम प्लेटफ़ॉर्म और क्रॉलर के लिए सुरक्षित रहे।"
+    },
+    {
+     "q": "एक्सपोर्ट करने पर क्या फ़ाइल नाम फ़ोटो के साथ रहता है?",
+     "a": "हाँ। SEO फ़ाइल नाम फ़ाइल के साथ AirDrop, Shopify, ईमेल या Files ऐप में, जहाँ भी आप उसे भेजें, पहुँचता है।"
+    },
+    {
+     "q": "क्या Alt टेक्स्ट भी बनता है?",
+     "a": "हाँ। आपके प्रोडक्ट के नाम, दिशा टैग और दृश्य से वर्णनात्मक Alt टेक्स्ट बनता है, इसलिए एक ही चरण में एक्सेसिबिलिटी और सर्च दृश्यता दोनों संभल जाती हैं।"
+    }
+   ],
+   "guidesTitle": "और गहराई से जानें",
+   "guides": [
+    {
+     "href": "/hi/blog/how-to-name-product-photos-for-seo/",
+     "label": "SEO के लिए उत्पाद फ़ोटो को नाम कैसे दें (उदाहरण के साथ)"
+    },
+    {
+     "href": "/hi/blog/product-image-alt-text-examples/",
+     "label": "उत्पाद छवियों के लिए वैकल्पिक पाठ: 12 उदाहरण और एक सरल सूत्र"
+    },
+    {
+     "href": "/hi/blog/product-photo-seo-2026/",
+     "label": "उत्पाद फ़ोटो SEO 2026: 13 फ़ील्ड Google और ChatGPT वास्तव में पढ़े जाते हैं"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "एक ही फ़ोटो, अलग-अलग मार्केटप्लेस नियम",
+   "examplesIntro": "हर मार्केटप्लेस की माँग अलग होती है। एक प्रीसेट साइज़, आस्पेक्ट रेशियो, फ़ॉर्मेट, कंप्रेशन और फ़ाइल नाम एक साथ लागू करता है, इसलिए आपको हर बार आँकड़े खोजने नहीं पड़ते।",
+   "examplesHead": [
+    "मार्केटप्लेस",
+    "क्या माँगता है"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: 2000×2000 इमेज"
+    ],
+    [
+     "Etsy",
+     "Etsy: 3:4 आस्पेक्ट रेशियो"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: 1:1 आस्पेक्ट रेशियो"
+    ]
+   ],
+   "examplesNote": "ये 46 प्रीसेट के कुछ उदाहरण हैं। नियम बदलते रहते हैं, इसलिए हर रिलीज़ ऐप में मौजूद प्लेटफ़ॉर्म के साइज़, फ़ॉर्मेट और फ़ाइल-वज़न सेटिंग को ताज़ा करती है।",
+   "faqTitle": "प्लेटफ़ॉर्म प्रीसेट: अक्सर पूछे जाने वाले सवाल",
+   "faqs": [
+    {
+     "q": "कितने मार्केटप्लेस शामिल हैं?",
+     "a": "46 प्लेटफ़ॉर्म प्रीसेट हैं, जिनमें Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop और Instagram शामिल हैं।"
+    },
+    {
+     "q": "क्या स्पेसिफ़िकेशन अप-टू-डेट रखे जाते हैं?",
+     "a": "ऐप की हर रिलीज़ हर मार्केटप्लेस के साइज़, फ़ॉर्मेट और फ़ाइल-वज़न नियम ताज़ा करती है, इसलिए आपको पुरानी गाइड पर निर्भर नहीं रहना पड़ता।"
+    },
+    {
+     "q": "क्या मैं एक फ़ोटो को एक साथ कई मार्केटप्लेस के लिए एक्सपोर्ट कर सकता हूँ?",
+     "a": "हाँ। आप एक ही फ़ोटो को एक ही बार में कई प्लेटफ़ॉर्म के लिए एक्सपोर्ट कर सकते हैं। नतीजा ज़िप होकर अपलोड के लिए तैयार मिलता है।"
+    },
+    {
+     "q": "फ़ाइलें अपने स्टोर में कैसे पहुँचाऊँ?",
+     "a": "Shopify के लिए CSV, XLSX या DOCX में एक्सपोर्ट करें, या बल्क अपलोड के लिए फ़ाइलें AirDrop, Files, Mail या ज़िप आर्काइव से भेजें।"
+    }
+   ],
+   "guidesTitle": "मार्केटप्लेस गाइड",
+   "guides": [
+    {
+     "href": "/hi/blog/amazon-product-photo-specs-2026/",
+     "label": "2026 में Amazon उत्पाद फोटो आवश्यकताएँ"
+    },
+    {
+     "href": "/hi/blog/shopify-product-image-size-2026/",
+     "label": "Shopify उत्पाद छवि आकार 2026: क्यों 2048 × 2048 px सुरक्षित विकल्प है"
+    },
+    {
+     "href": "/hi/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay फोटो आवश्यकताएँ 2026: आकार, नियम और किस कारण से सूची अवरुद्ध हो जाती है"
+    },
+    {
+     "href": "/hi/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "एक साथ कई बाज़ारों के लिए उत्पाद फ़ोटो का आकार कैसे बदलें"
+    }
+   ]
+  }
+ },
+ "it": {
+  "seo-filenames": {
+   "examplesTitle": "Un prodotto, cinque foto, cinque nomi file puliti",
+   "examplesIntro": "Inserisci il nome del prodotto una sola volta e scegli un tag di direzione per ogni scatto. photoZseo costruisce il nome file da entrambi, così ogni foto dello stesso prodotto segue lo stesso schema.",
+   "examplesHead": [
+    "Tag di direzione",
+    "Nome file"
+   ],
+   "examples": [
+    [
+     "Fronte",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Retro",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Lato",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Dettaglio",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Alto",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Confronta con IMG_0421.jpg: un nome descrittivo, in minuscolo e separato da trattini dice ai motori di ricerca e al tuo team cosa mostra l'immagine ancora prima di aprirla.",
+   "faqTitle": "Nomi file SEO: domande frequenti",
+   "faqs": [
+    {
+     "q": "Devo rinominare ogni foto a mano?",
+     "a": "No. Inserisci il nome del prodotto una sola volta, scegli un tag di direzione (fronte, retro, lato, dettaglio o alto) per ogni foto e photoZseo genera i nomi file in un formato coerente, in minuscolo e separato da trattini."
+    },
+    {
+     "q": "Cosa succede con i nomi di prodotto non in inglese?",
+     "a": "Turco, arabo, giapponese, hindi e altre scritture sono supportati. I caratteri vengono normalizzati e, quando serve, romanizzati per mantenere il nome file sicuro per piattaforme e crawler."
+    },
+    {
+     "q": "Il nome file resta con la foto quando la esporto?",
+     "a": "Sì. Il nome file SEO accompagna il file in AirDrop, Shopify, e-mail o nell'app File, ovunque tu lo invii."
+    },
+    {
+     "q": "Viene generato anche il testo alternativo?",
+     "a": "Sì. Il testo alternativo descrittivo viene creato dal nome del prodotto, dal tag di direzione e dalla scena, così accessibilità e visibilità nelle ricerche si gestiscono in un solo passaggio."
+    }
+   ],
+   "guidesTitle": "Approfondisci",
+   "guides": [
+    {
+     "href": "/it/blog/how-to-name-product-photos-for-seo/",
+     "label": "Come nominare le foto dei prodotti per la SEO (con esempi)"
+    },
+    {
+     "href": "/it/blog/product-image-alt-text-examples/",
+     "label": "Testo alternativo per le immagini dei prodotti: 12 esempi e una formula semplice"
+    },
+    {
+     "href": "/it/blog/product-photo-seo-2026/",
+     "label": "Foto del prodotto SEO 2026: i 13 campi Google e ChatGPT vengono effettivamente letti"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "Stessa foto, regole diverse per ogni marketplace",
+   "examplesIntro": "Ogni marketplace richiede cose diverse. Un preset applica insieme dimensioni, proporzioni, formato, compressione e nome file, così non devi cercare i numeri ogni volta.",
+   "examplesHead": [
+    "Marketplace",
+    "Cosa richiede"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: immagini 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: proporzioni 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: proporzioni 1:1"
+    ]
+   ],
+   "examplesNote": "Questi sono esempi dei 46 preset. Le regole cambiano, quindi ogni release aggiorna le impostazioni di dimensioni, formato e peso del file per le piattaforme nell'app.",
+   "faqTitle": "Preset delle piattaforme: domande frequenti",
+   "faqs": [
+    {
+     "q": "Quanti marketplace sono coperti?",
+     "a": "Ci sono 46 preset di piattaforma, tra cui Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop e Instagram."
+    },
+    {
+     "q": "Le specifiche sono aggiornate?",
+     "a": "Ogni release dell'app aggiorna le regole di dimensioni, formato e peso del file per ogni marketplace, così non lavori con una guida obsoleta."
+    },
+    {
+     "q": "Posso esportare una foto per più marketplace contemporaneamente?",
+     "a": "Sì. Puoi esportare la stessa foto per più piattaforme in un solo passaggio. Il risultato è compresso in zip e pronto da caricare."
+    },
+    {
+     "q": "Come porto i file nel mio negozio?",
+     "a": "Esporta su Shopify come CSV, XLSX o DOCX, oppure invia i file tramite AirDrop, File, Mail o un archivio zip per il caricamento in blocco."
+    }
+   ],
+   "guidesTitle": "Guide ai marketplace",
+   "guides": [
+    {
+     "href": "/it/blog/amazon-product-photo-specs-2026/",
+     "label": "Requisiti per le foto dei prodotti Amazon nel 2026"
+    },
+    {
+     "href": "/it/blog/shopify-product-image-size-2026/",
+     "label": "Shopify dimensione immagine prodotto 2026: perché 2048 × 2048 px è la scelta sicura"
+    },
+    {
+     "href": "/it/blog/ebay-product-photo-requirements-2026/",
+     "label": "Requisiti per le foto eBay 2026: dimensioni, regole e cosa blocca un annuncio"
+    },
+    {
+     "href": "/it/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Come ridimensionare le foto dei prodotti per più marketplace contemporaneamente"
+    }
+   ]
+  }
+ },
+ "ja": {
+  "seo-filenames": {
+   "examplesTitle": "1つの商品、5枚の写真、5つのきれいなファイル名",
+   "examplesIntro": "商品名を一度入力し、撮影ごとに方向タグを選びます。photoZseoが両方からファイル名を作成するので、同じ商品のすべての写真が同じパターンになります。",
+   "examplesHead": [
+    "方向タグ",
+    "ファイル名"
+   ],
+   "examples": [
+    [
+     "正面",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "背面",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "側面",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "ディテール",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "上面",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "IMG_0421.jpg と比べてみてください。内容がわかる、ハイフン区切り・小文字のファイル名なら、画像を開く前から検索エンジンやチームに何が写っているかが伝わります。",
+   "faqTitle": "SEOファイル名: よくある質問",
+   "faqs": [
+    {
+     "q": "すべての写真を手作業でリネームする必要がありますか?",
+     "a": "いいえ。商品名を一度入力し、写真ごとに方向タグ(正面、背面、側面、ディテール、上面)を選ぶだけで、photoZseoが小文字・ハイフン区切りの統一形式でファイル名を生成します。"
+    },
+    {
+     "q": "英語以外の商品名はどうなりますか?",
+     "a": "トルコ語、アラビア語、日本語、ヒンディー語などの文字に対応しています。プラットフォームやクローラーでも安全なファイル名にするため、文字は正規化され、必要に応じてローマ字化されます。"
+    },
+    {
+     "q": "書き出してもファイル名は写真に残りますか?",
+     "a": "はい。SEOファイル名は、AirDrop、Shopify、メール、ファイルアプリなど、送信先にそのままファイルと一緒に渡されます。"
+    },
+    {
+     "q": "代替テキストも生成されますか?",
+     "a": "はい。商品名、方向タグ、シーンから説明的な代替テキストが作成されるため、アクセシビリティと検索での見つけやすさを一度に対応できます。"
+    }
+   ],
+   "guidesTitle": "さらに詳しく",
+   "guides": [
+    {
+     "href": "/ja/blog/how-to-name-product-photos-for-seo/",
+     "label": "SEOのための商品写真の名前の付け方（例付き）"
+    },
+    {
+     "href": "/ja/blog/product-image-alt-text-examples/",
+     "label": "製品画像の代替テキスト: 12 の例と簡単な式"
+    },
+    {
+     "href": "/ja/blog/product-photo-seo-2026/",
+     "label": "製品写真 SEO 2026: Google と ChatGPT が実際に読み取る 13 フィールド"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "同じ写真でも、マーケットプレイスごとにルールが違う",
+   "examplesIntro": "マーケットプレイスごとに要件は異なります。プリセットを使えば、サイズ、アスペクト比、形式、圧縮、ファイル名がまとめて適用されるので、毎回数値を調べる必要はありません。",
+   "examplesHead": [
+    "マーケットプレイス",
+    "要件"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: 2000×2000の画像"
+    ],
+    [
+     "Etsy",
+     "Etsy: 3:4のアスペクト比"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: 1:1のアスペクト比"
+    ]
+   ],
+   "examplesNote": "これらは46のプリセットのうちの例です。ルールは変わるため、アプリの各リリースで、対応プラットフォームのサイズ、形式、ファイル容量の設定を更新しています。",
+   "faqTitle": "プラットフォームプリセット: よくある質問",
+   "faqs": [
+    {
+     "q": "いくつのマーケットプレイスに対応していますか?",
+     "a": "Amazon、Etsy、Shopify、eBay、Walmart、TikTok Shop、Instagramを含む46のプラットフォームプリセットがあります。"
+    },
+    {
+     "q": "仕様は最新に保たれていますか?",
+     "a": "アプリの各リリースで、すべてのマーケットプレイスのサイズ、形式、ファイル容量のルールを更新しているため、古いガイドを参照する必要はありません。"
+    },
+    {
+     "q": "1枚の写真を複数のマーケットプレイス向けに一度に書き出せますか?",
+     "a": "はい。同じ写真を複数のプラットフォーム向けに一括で書き出せます。結果はzipにまとめられ、そのままアップロードできます。"
+    },
+    {
+     "q": "ファイルをストアに取り込むにはどうすればいいですか?",
+     "a": "ShopifyへCSV、XLSX、DOCXで書き出すか、AirDrop、ファイル、メール、またはzipアーカイブで送って一括アップロードできます。"
+    }
+   ],
+   "guidesTitle": "マーケットプレイスガイド",
+   "guides": [
+    {
+     "href": "/ja/blog/amazon-product-photo-specs-2026/",
+     "label": "2026 年の Amazon 製品写真要件"
+    },
+    {
+     "href": "/ja/blog/shopify-product-image-size-2026/",
+     "label": "Shopify 製品画像サイズ 2026: 2048 × 2048 px が安全な選択である理由"
+    },
+    {
+     "href": "/ja/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay 写真要件 2026: サイズ、ルール、リストがブロックされるもの"
+    },
+    {
+     "href": "/ja/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "複数のマーケットプレイスの商品写真のサイズを一度に変更する方法"
+    }
+   ]
+  }
+ },
+ "ko": {
+  "seo-filenames": {
+   "examplesTitle": "상품 하나, 사진 다섯 장, 깔끔한 파일명 다섯 개",
+   "examplesIntro": "상품명을 한 번만 입력하고 사진마다 방향 태그를 선택하세요. photoZseo가 둘을 조합해 파일명을 만들기 때문에 같은 상품의 모든 사진이 같은 규칙을 따릅니다.",
+   "examplesHead": [
+    "방향 태그",
+    "파일명"
+   ],
+   "examples": [
+    [
+     "정면",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "뒷면",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "측면",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "디테일",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "상단",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "IMG_0421.jpg와 비교해 보세요. 내용을 설명하는 하이픈 구분 소문자 이름은 사진을 열기 전에도 검색 엔진과 팀원에게 무엇이 담겼는지 알려 줍니다.",
+   "faqTitle": "SEO 파일명: 자주 묻는 질문",
+   "faqs": [
+    {
+     "q": "모든 사진의 이름을 직접 바꿔야 하나요?",
+     "a": "아니요. 상품명을 한 번만 입력하고 사진마다 방향 태그(정면, 뒷면, 측면, 디테일, 상단)를 선택하면 photoZseo가 소문자와 하이픈으로 구성된 일관된 형식의 파일명을 생성합니다."
+    },
+    {
+     "q": "영어가 아닌 상품명은 어떻게 되나요?",
+     "a": "터키어, 아랍어, 일본어, 힌디어 등 다양한 문자를 지원합니다. 플랫폼과 크롤러에서 안전하게 쓰도록 문자를 정규화하고, 필요하면 로마자로 변환합니다."
+    },
+    {
+     "q": "내보낼 때도 파일명이 사진과 함께 유지되나요?",
+     "a": "네. SEO 파일명은 AirDrop, Shopify, 이메일, 파일 앱 등 어디로 보내든 파일과 함께 전달됩니다."
+    },
+    {
+     "q": "대체 텍스트도 생성되나요?",
+     "a": "네. 상품명, 방향 태그, 장면을 바탕으로 설명형 대체 텍스트가 만들어져 접근성과 검색 노출을 한 번에 처리할 수 있습니다."
+    }
+   ],
+   "guidesTitle": "더 알아보기",
+   "guides": [
+    {
+     "href": "/ko/blog/how-to-name-product-photos-for-seo/",
+     "label": "SEO를 위한 제품 사진 이름 지정 방법(예시 포함)"
+    },
+    {
+     "href": "/ko/blog/product-image-alt-text-examples/",
+     "label": "제품 이미지에 대한 대체 텍스트: 12가지 예시 및 간단한 공식"
+    },
+    {
+     "href": "/ko/blog/product-photo-seo-2026/",
+     "label": "제품 사진 SEO 2026: Google 및 ChatGPT가 실제로 읽은 13개 필드"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "같은 사진, 다른 마켓플레이스 규칙",
+   "examplesIntro": "마켓플레이스마다 요구 사항이 다릅니다. 프리셋은 크기, 가로세로 비율, 형식, 압축, 파일명을 한 번에 적용하므로 매번 수치를 찾아볼 필요가 없습니다.",
+   "examplesHead": [
+    "마켓플레이스",
+    "요구 사항"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: 2000×2000 이미지"
+    ],
+    [
+     "Etsy",
+     "Etsy: 3:4 가로세로 비율"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: 1:1 가로세로 비율"
+    ]
+   ],
+   "examplesNote": "46개 프리셋 중 일부 예시입니다. 규칙은 바뀌므로 앱의 각 릴리스에서 지원 플랫폼의 크기, 형식, 파일 용량 설정을 새로 업데이트합니다.",
+   "faqTitle": "플랫폼 프리셋: 자주 묻는 질문",
+   "faqs": [
+    {
+     "q": "몇 개의 마켓플레이스를 지원하나요?",
+     "a": "Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop, Instagram을 포함해 46개의 플랫폼 프리셋이 있습니다."
+    },
+    {
+     "q": "사양은 최신 상태로 유지되나요?",
+     "a": "앱의 각 릴리스에서 모든 마켓플레이스의 크기, 형식, 파일 용량 규칙을 업데이트하므로 오래된 가이드를 보고 작업할 필요가 없습니다."
+    },
+    {
+     "q": "사진 한 장을 여러 마켓플레이스용으로 한 번에 내보낼 수 있나요?",
+     "a": "네. 같은 사진을 여러 플랫폼용으로 한 번에 내보낼 수 있습니다. 결과는 zip으로 묶여 바로 업로드할 수 있습니다."
+    },
+    {
+     "q": "파일을 스토어에 어떻게 올리나요?",
+     "a": "Shopify로 CSV, XLSX, DOCX 형식으로 내보내거나 AirDrop, 파일, 메일 또는 zip 압축 파일로 보내 일괄 업로드할 수 있습니다."
+    }
+   ],
+   "guidesTitle": "마켓플레이스 가이드",
+   "guides": [
+    {
+     "href": "/ko/blog/amazon-product-photo-specs-2026/",
+     "label": "2026년 Amazon 제품 사진 요구 사항"
+    },
+    {
+     "href": "/ko/blog/shopify-product-image-size-2026/",
+     "label": "Shopify 제품 이미지 크기 2026: 2048 × 2048 px가 안전한 선택인 이유"
+    },
+    {
+     "href": "/ko/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay 사진 요구 사항 2026: 크기, 규칙 및 목록이 차단되는 항목"
+    },
+    {
+     "href": "/ko/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "여러 마켓플레이스의 제품 사진 크기를 한 번에 조정하는 방법"
+    }
+   ]
+  }
+ },
+ "pl": {
+  "seo-filenames": {
+   "examplesTitle": "Jeden produkt, pięć zdjęć, pięć czystych nazw plików",
+   "examplesIntro": "Wpisujesz nazwę produktu raz i wybierasz znacznik kierunku dla każdego ujęcia. photoZseo tworzy nazwę pliku z obu, więc każde zdjęcie tego samego produktu ma ten sam wzorzec.",
+   "examplesHead": [
+    "Znacznik kierunku",
+    "Nazwa pliku"
+   ],
+   "examples": [
+    [
+     "Przód",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Tył",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Bok",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Detal",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Góra",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Porównaj to z IMG_0421.jpg: opisowa nazwa pisana małymi literami i rozdzielona myślnikami mówi wyszukiwarkom i Twojemu zespołowi, co przedstawia zdjęcie, zanim ktokolwiek je otworzy.",
+   "faqTitle": "Nazwy plików SEO: najczęstsze pytania",
+   "faqs": [
+    {
+     "q": "Czy muszę zmieniać nazwę każdego zdjęcia ręcznie?",
+     "a": "Nie. Wpisujesz nazwę produktu raz, wybierasz znacznik kierunku (przód, tył, bok, detal lub góra) dla każdego zdjęcia, a photoZseo generuje nazwy plików w spójnym formacie: małe litery, rozdzielone myślnikami."
+    },
+    {
+     "q": "Co z nazwami produktów, które nie są po angielsku?",
+     "a": "Obsługiwane są pismo tureckie, arabskie, japońskie, hindi i inne. Znaki są normalizowane i w razie potrzeby zapisywane w transliteracji łacińskiej, aby nazwa pliku była bezpieczna dla platform i robotów."
+    },
+    {
+     "q": "Czy nazwa pliku zostaje ze zdjęciem po eksporcie?",
+     "a": "Tak. Nazwa pliku SEO podróżuje razem z plikiem do AirDrop, Shopify, poczty lub aplikacji Pliki, gdziekolwiek go wyślesz."
+    },
+    {
+     "q": "Czy tekst alternatywny też jest generowany?",
+     "a": "Tak. Opisowy tekst alternatywny powstaje z nazwy produktu, znacznika kierunku i sceny, więc dostępność i widoczność w wyszukiwarce załatwiasz w jednym kroku."
+    }
+   ],
+   "guidesTitle": "Dowiedz się więcej",
+   "guides": [
+    {
+     "href": "/pl/blog/how-to-name-product-photos-for-seo/",
+     "label": "Jak nazwać zdjęcia produktów pod kątem SEO (z przykładami)"
+    },
+    {
+     "href": "/pl/blog/product-image-alt-text-examples/",
+     "label": "Tekst alternatywny dla zdjęć produktów: 12 przykładów i prosta formuła"
+    },
+    {
+     "href": "/pl/blog/product-photo-seo-2026/",
+     "label": "Zdjęcie produktu SEO 2026: faktycznie czytane jest 13 pól Google i ChatGPT"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "To samo zdjęcie, różne zasady marketplace'ów",
+   "examplesIntro": "Każdy marketplace wymaga czegoś innego. Preset stosuje razem rozmiar, proporcje, format, kompresję i nazwę pliku, więc nie musisz za każdym razem szukać tych wartości.",
+   "examplesHead": [
+    "Marketplace",
+    "Czego wymaga"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: obrazy 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: proporcje 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: proporcje 1:1"
+    ]
+   ],
+   "examplesNote": "To przykłady z 46 presetów. Zasady się zmieniają, dlatego każde wydanie odświeża ustawienia rozmiaru, formatu i wagi pliku dla platform w aplikacji.",
+   "faqTitle": "Presety platform: najczęstsze pytania",
+   "faqs": [
+    {
+     "q": "Ile marketplace'ów jest obsługiwanych?",
+     "a": "Dostępnych jest 46 presetów platform, w tym Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop i Instagram."
+    },
+    {
+     "q": "Czy specyfikacje są aktualizowane?",
+     "a": "Każde wydanie aplikacji odświeża zasady dotyczące rozmiaru, formatu i wagi pliku dla każdego marketplace'u, więc nie pracujesz według nieaktualnego poradnika."
+    },
+    {
+     "q": "Czy mogę wyeksportować jedno zdjęcie na kilka marketplace'ów naraz?",
+     "a": "Tak. Możesz wyeksportować to samo zdjęcie dla wielu platform w jednym przebiegu. Wynik jest spakowany do archiwum zip i gotowy do przesłania."
+    },
+    {
+     "q": "Jak przenieść pliki do mojego sklepu?",
+     "a": "Wyeksportuj do Shopify jako CSV, XLSX lub DOCX albo wyślij pliki przez AirDrop, Pliki, Pocztę lub archiwum zip do masowego przesyłania."
+    }
+   ],
+   "guidesTitle": "Poradniki o marketplace'ach",
+   "guides": [
+    {
+     "href": "/pl/blog/amazon-product-photo-specs-2026/",
+     "label": "Wymagania dotyczące zdjęć produktów Amazon w 2026 r"
+    },
+    {
+     "href": "/pl/blog/shopify-product-image-size-2026/",
+     "label": "Shopify rozmiar obrazu produktu 2026: dlaczego 2048 × 2048 px to bezpieczny wybór"
+    },
+    {
+     "href": "/pl/blog/ebay-product-photo-requirements-2026/",
+     "label": "Wymagania dotyczące zdjęć eBay 2026: rozmiar, zasady i elementy blokowania wpisu"
+    },
+    {
+     "href": "/pl/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Jak zmienić rozmiar zdjęć produktów dla wielu rynków jednocześnie"
+    }
+   ]
+  }
+ },
+ "pt": {
+  "seo-filenames": {
+   "examplesTitle": "Um produto, cinco fotos, cinco nomes de arquivo limpos",
+   "examplesIntro": "Você digita o nome do produto uma vez e escolhe uma etiqueta de direção para cada foto. O photoZseo monta o nome do arquivo com ambos, então toda foto do mesmo produto segue o mesmo padrão.",
+   "examplesHead": [
+    "Etiqueta de direção",
+    "Nome do arquivo"
+   ],
+   "examples": [
+    [
+     "Frente",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Costas",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Lado",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Detalhe",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Topo",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Compare com IMG_0421.jpg: um nome descritivo, em minúsculas e separado por hifens diz aos mecanismos de busca e à sua equipe o que a imagem mostra antes mesmo de alguém abri-la.",
+   "faqTitle": "Nomes de arquivo SEO: perguntas frequentes",
+   "faqs": [
+    {
+     "q": "Preciso renomear cada foto manualmente?",
+     "a": "Não. Você digita o nome do produto uma vez, escolhe uma etiqueta de direção (frente, costas, lado, detalhe ou topo) por foto, e o photoZseo gera os nomes de arquivo em um formato consistente, em minúsculas e separado por hifens."
+    },
+    {
+     "q": "O que acontece com nomes de produto que não estão em inglês?",
+     "a": "Turco, árabe, japonês, hindi e outros alfabetos são compatíveis. Os caracteres são normalizados e romanizados quando necessário para manter o nome do arquivo seguro para plataformas e rastreadores."
+    },
+    {
+     "q": "O nome do arquivo permanece com a foto ao exportar?",
+     "a": "Sim. O nome de arquivo SEO acompanha o arquivo no AirDrop, Shopify, e-mail ou app Arquivos, para onde quer que você o envie."
+    },
+    {
+     "q": "O texto alternativo também é gerado?",
+     "a": "Sim. O texto alternativo descritivo é criado a partir do nome do produto, da etiqueta de direção e da cena, então acessibilidade e visibilidade na busca são resolvidas em uma única etapa."
+    }
+   ],
+   "guidesTitle": "Aprofunde-se",
+   "guides": [
+    {
+     "href": "/pt/blog/how-to-name-product-photos-for-seo/",
+     "label": "Como nomear fotos de produtos para SEO (com exemplos)"
+    },
+    {
+     "href": "/pt/blog/product-image-alt-text-examples/",
+     "label": "Texto alternativo para imagens de produtos: 12 exemplos e uma fórmula simples"
+    },
+    {
+     "href": "/pt/blog/product-photo-seo-2026/",
+     "label": "Foto do produto SEO 2026: os 13 campos Google e ChatGPT realmente lidos"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "A mesma foto, regras diferentes de marketplace",
+   "examplesIntro": "Cada marketplace pede algo diferente. Uma predefinição aplica tamanho, proporção, formato, compressão e nome de arquivo juntos, então você não precisa consultar os números toda vez.",
+   "examplesHead": [
+    "Marketplace",
+    "O que exige"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: imagens de 2000×2000"
+    ],
+    [
+     "Etsy",
+     "Etsy: proporção 3:4"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: proporção 1:1"
+    ]
+   ],
+   "examplesNote": "Estes são exemplos das 46 predefinições. As regras mudam, por isso cada versão atualiza os ajustes de tamanho, formato e peso do arquivo das plataformas no app.",
+   "faqTitle": "Predefinições de plataforma: perguntas frequentes",
+   "faqs": [
+    {
+     "q": "Quantos marketplaces são cobertos?",
+     "a": "São 46 predefinições de plataforma, incluindo Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop e Instagram."
+    },
+    {
+     "q": "As especificações são mantidas atualizadas?",
+     "a": "Cada versão do app atualiza as regras de tamanho, formato e peso do arquivo de cada marketplace, então você não trabalha com um guia desatualizado."
+    },
+    {
+     "q": "Posso exportar uma foto para vários marketplaces de uma vez?",
+     "a": "Sim. Você pode exportar a mesma foto para várias plataformas em uma única passagem. O resultado vem compactado em zip e pronto para enviar."
+    },
+    {
+     "q": "Como coloco os arquivos na minha loja?",
+     "a": "Exporte para o Shopify como CSV, XLSX ou DOCX, ou envie os arquivos por AirDrop, Arquivos, Mail ou um arquivo zip para upload em massa."
+    }
+   ],
+   "guidesTitle": "Guias de marketplaces",
+   "guides": [
+    {
+     "href": "/pt/blog/amazon-product-photo-specs-2026/",
+     "label": "Requisitos de foto do produto Amazon em 2026"
+    },
+    {
+     "href": "/pt/blog/shopify-product-image-size-2026/",
+     "label": "Tamanho da imagem do produto Shopify 2026: por que 2.048 × 2.048 px é a escolha segura"
+    },
+    {
+     "href": "/pt/blog/ebay-product-photo-requirements-2026/",
+     "label": "Requisitos de foto eBay 2026: tamanho, regras e o que bloqueia uma listagem"
+    },
+    {
+     "href": "/pt/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Como redimensionar fotos de produtos para vários mercados ao mesmo tempo"
+    }
+   ]
+  }
+ },
+ "tr": {
+  "seo-filenames": {
+   "examplesTitle": "Bir ürün, beş fotoğraf, beş temiz dosya adı",
+   "examplesIntro": "Ürün adını bir kez yazar, her çekim için bir yön etiketi seçersiniz. photoZseo dosya adını ikisinden oluşturur; böylece aynı ürünün tüm fotoğrafları aynı düzeni izler.",
+   "examplesHead": [
+    "Yön etiketi",
+    "Dosya adı"
+   ],
+   "examples": [
+    [
+     "Ön",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "Arka",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "Yan",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "Detay",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "Üst",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "Bunu IMG_0421.jpg ile karşılaştırın: açıklayıcı, tire ile ayrılmış, küçük harfli bir ad, kimse resmi açmadan önce arama motorlarına ve ekibinize fotoğrafta ne olduğunu söyler.",
+   "faqTitle": "SEO dosya adları: sık sorulan sorular",
+   "faqs": [
+    {
+     "q": "Her fotoğrafı elle yeniden adlandırmam gerekiyor mu?",
+     "a": "Hayır. Ürün adını bir kez yazar, her fotoğraf için bir yön etiketi (ön, arka, yan, detay veya üst) seçersiniz; photoZseo dosya adlarını tutarlı, küçük harfli ve tire ile ayrılmış biçimde oluşturur."
+    },
+    {
+     "q": "İngilizce olmayan ürün adlarında ne olur?",
+     "a": "Türkçe, Arapça, Japonca, Hintçe ve diğer yazılar desteklenir. Karakterler normalleştirilir ve dosya adının platformlar ve tarayıcılar için güvenli kalması gerektiğinde Latin harflerine çevrilir."
+    },
+    {
+     "q": "Dışa aktarırken dosya adı fotoğrafla birlikte kalır mı?",
+     "a": "Evet. SEO dosya adı, AirDrop, Shopify, e-posta veya Dosyalar uygulaması gibi nereye gönderirseniz gönderin dosyayla birlikte gider."
+    },
+    {
+     "q": "Alt metin de oluşturuluyor mu?",
+     "a": "Evet. Açıklayıcı alt metin; ürün adınızdan, yön etiketinden ve sahneden oluşturulur; böylece erişilebilirlik ve arama görünürlüğü tek adımda halledilir."
+    }
+   ],
+   "guidesTitle": "Daha derine inin",
+   "guides": [
+    {
+     "href": "/tr/blog/how-to-name-product-photos-for-seo/",
+     "label": "SEO için ürün fotoğrafları nasıl adlandırılır (örneklerle)"
+    },
+    {
+     "href": "/tr/blog/product-image-alt-text-examples/",
+     "label": "Ürün görselleri için alternatif metin: 12 örnek ve basit bir formül"
+    },
+    {
+     "href": "/tr/blog/product-photo-seo-2026/",
+     "label": "Ürün fotoğrafı SEO 2026: Google ve ChatGPT'nin gerçekte okuduğu 13 alan"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "Aynı fotoğraf, farklı pazaryeri kuralları",
+   "examplesIntro": "Her pazaryeri farklı şeyler ister. Bir ön ayar; boyut, en-boy oranı, biçim, sıkıştırma ve dosya adını birlikte uygular; böylece değerleri her seferinde aramanız gerekmez.",
+   "examplesHead": [
+    "Pazaryeri",
+    "Ne istiyor"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: 2000×2000 görseller"
+    ],
+    [
+     "Etsy",
+     "Etsy: 3:4 en-boy oranı"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: 1:1 en-boy oranı"
+    ]
+   ],
+   "examplesNote": "Bunlar 46 ön ayardan örneklerdir. Kurallar değişir; bu nedenle her sürüm, uygulamadaki platformların boyut, biçim ve dosya ağırlığı ayarlarını yeniler.",
+   "faqTitle": "Platform ön ayarları: sık sorulan sorular",
+   "faqs": [
+    {
+     "q": "Kaç pazaryeri kapsanıyor?",
+     "a": "Amazon, Etsy, Shopify, eBay, Walmart, TikTok Shop ve Instagram dahil 46 platform ön ayarı vardır."
+    },
+    {
+     "q": "Özellikler güncel tutuluyor mu?",
+     "a": "Uygulamanın her sürümü her pazaryeri için boyut, biçim ve dosya ağırlığı kurallarını yeniler; böylece eskimiş bir rehbere göre çalışmazsınız."
+    },
+    {
+     "q": "Bir fotoğrafı aynı anda birden fazla pazaryeri için dışa aktarabilir miyim?",
+     "a": "Evet. Aynı fotoğrafı tek seferde birden fazla platform için dışa aktarabilirsiniz. Sonuç zip olarak sıkıştırılır ve yüklemeye hazırdır."
+    },
+    {
+     "q": "Dosyaları mağazama nasıl aktarırım?",
+     "a": "Shopify'a CSV, XLSX veya DOCX olarak dışa aktarın ya da dosyaları toplu yükleme için AirDrop, Dosyalar, Mail veya zip arşivi ile gönderin."
+    }
+   ],
+   "guidesTitle": "Pazaryeri rehberleri",
+   "guides": [
+    {
+     "href": "/tr/blog/amazon-product-photo-specs-2026/",
+     "label": "2026'da Amazon ürün fotoğrafı gereksinimleri"
+    },
+    {
+     "href": "/tr/blog/shopify-product-image-size-2026/",
+     "label": "Shopify ürün görseli boyutu 2026: neden 2048 × 2048 piksel güvenli seçimdir"
+    },
+    {
+     "href": "/tr/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay fotoğraf gereksinimleri 2026: boyut, kurallar ve bir girişin engellenmesine neden olan şeyler"
+    },
+    {
+     "href": "/tr/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "Birden fazla pazar yeri için ürün fotoğrafları aynı anda nasıl yeniden boyutlandırılır?"
+    }
+   ]
+  }
+ },
+ "ur": {
+  "seo-filenames": {
+   "examplesTitle": "ایک پروڈکٹ، پانچ فوٹو، پانچ صاف فائل نام",
+   "examplesIntro": "آپ پروڈکٹ کا نام ایک بار لکھتے ہیں اور ہر شاٹ کے لیے ایک سمتی ٹیگ چنتے ہیں۔ photoZseo دونوں سے فائل نام بناتا ہے، اس لیے ایک ہی پروڈکٹ کی ہر فوٹو ایک ہی پیٹرن پر چلتی ہے۔",
+   "examplesHead": [
+    "سمتی ٹیگ",
+    "فائل نام"
+   ],
+   "examples": [
+    [
+     "سامنے",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "پیچھے",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "سائیڈ",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "تفصیل",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "اوپر",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "اس کا موازنہ IMG_0421.jpg سے کریں: وضاحتی، ہائفن سے جڑا، چھوٹے حروف والا نام سرچ انجنوں اور آپ کی ٹیم کو تصویر کھولنے سے پہلے ہی بتا دیتا ہے کہ اس میں کیا ہے۔",
+   "faqTitle": "SEO فائل نام: عام سوالات",
+   "faqs": [
+    {
+     "q": "کیا مجھے ہر فوٹو کا نام ہاتھ سے بدلنا ہوگا؟",
+     "a": "نہیں۔ آپ پروڈکٹ کا نام ایک بار لکھتے ہیں، ہر فوٹو کے لیے سمتی ٹیگ (سامنے، پیچھے، سائیڈ، تفصیل یا اوپر) چنتے ہیں، اور photoZseo یکساں، چھوٹے حروف والے، ہائفن سے جڑے فائل نام بنا دیتا ہے۔"
+    },
+    {
+     "q": "انگریزی کے علاوہ دیگر زبانوں کے پروڈکٹ ناموں کا کیا ہوتا ہے؟",
+     "a": "ترکی، عربی، جاپانی، ہندی اور دیگر رسم الخط معاون ہیں۔ حروف کو معیاری بنایا جاتا ہے اور ضرورت پڑنے پر رومن رسم الخط میں بدلا جاتا ہے تاکہ فائل نام پلیٹ فارمز اور کرالرز کے لیے محفوظ رہے۔"
+    },
+    {
+     "q": "ایکسپورٹ کرنے پر کیا فائل نام فوٹو کے ساتھ رہتا ہے؟",
+     "a": "جی ہاں۔ SEO فائل نام فائل کے ساتھ AirDrop، Shopify، ای میل یا Files ایپ میں، جہاں بھی آپ اسے بھیجیں، پہنچتا ہے۔"
+    },
+    {
+     "q": "کیا Alt ٹیکسٹ بھی بنتا ہے؟",
+     "a": "جی ہاں۔ آپ کے پروڈکٹ کے نام، سمتی ٹیگ اور منظر سے وضاحتی Alt ٹیکسٹ بنتا ہے، اس لیے ایک ہی مرحلے میں رسائی اور سرچ میں نمایاں ہونا دونوں سنبھل جاتے ہیں۔"
+    }
+   ],
+   "guidesTitle": "مزید گہرائی میں جانیں",
+   "guides": [
+    {
+     "href": "/ur/blog/how-to-name-product-photos-for-seo/",
+     "label": "SEO کے لیے پروڈکٹ کی تصاویر کا نام کیسے رکھیں (مثال کے ساتھ)"
+    },
+    {
+     "href": "/ur/blog/product-image-alt-text-examples/",
+     "label": "مصنوعات کی تصاویر کے لیے Alt متن: 12 مثالیں اور ایک سادہ فارمولا"
+    },
+    {
+     "href": "/ur/blog/product-photo-seo-2026/",
+     "label": "پروڈکٹ فوٹو SEO 2026: 13 فیلڈز Google اور ChatGPT اصل میں پڑھتے ہیں۔"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "ایک ہی فوٹو، مختلف مارکیٹ پلیس اصول",
+   "examplesIntro": "ہر مارکیٹ پلیس کی مانگ مختلف ہوتی ہے۔ ایک پری سیٹ سائز، اسپیکٹ ریشو، فارمیٹ، کمپریشن اور فائل نام ایک ساتھ لاگو کرتا ہے، اس لیے آپ کو ہر بار اعداد و شمار تلاش نہیں کرنے پڑتے۔",
+   "examplesHead": [
+    "مارکیٹ پلیس",
+    "کیا مانگتا ہے"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon: 2000×2000 امیجز"
+    ],
+    [
+     "Etsy",
+     "Etsy: 3:4 اسپیکٹ ریشو"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop: 1:1 اسپیکٹ ریشو"
+    ]
+   ],
+   "examplesNote": "یہ 46 پری سیٹس میں سے چند مثالیں ہیں۔ اصول بدلتے رہتے ہیں، اس لیے ہر ریلیز ایپ میں موجود پلیٹ فارمز کے سائز، فارمیٹ اور فائل وزن کی سیٹنگز کو تازہ کرتی ہے۔",
+   "faqTitle": "پلیٹ فارم پری سیٹس: عام سوالات",
+   "faqs": [
+    {
+     "q": "کتنے مارکیٹ پلیسز شامل ہیں؟",
+     "a": "46 پلیٹ فارم پری سیٹس ہیں، جن میں Amazon، Etsy، Shopify، eBay، Walmart، TikTok Shop اور Instagram شامل ہیں۔"
+    },
+    {
+     "q": "کیا اسپیسفیکیشنز تازہ رکھی جاتی ہیں؟",
+     "a": "ایپ کی ہر ریلیز ہر مارکیٹ پلیس کے سائز، فارمیٹ اور فائل وزن کے اصول تازہ کرتی ہے، اس لیے آپ کو پرانی گائیڈ پر انحصار نہیں کرنا پڑتا۔"
+    },
+    {
+     "q": "کیا میں ایک فوٹو کو ایک ساتھ کئی مارکیٹ پلیسز کے لیے ایکسپورٹ کر سکتا ہوں؟",
+     "a": "جی ہاں۔ آپ ایک ہی فوٹو کو ایک ہی بار میں کئی پلیٹ فارمز کے لیے ایکسپورٹ کر سکتے ہیں۔ نتیجہ زپ ہو کر اپ لوڈ کے لیے تیار ملتا ہے۔"
+    },
+    {
+     "q": "فائلیں اپنے اسٹور میں کیسے پہنچاؤں؟",
+     "a": "Shopify کے لیے CSV، XLSX یا DOCX میں ایکسپورٹ کریں، یا بلک اپ لوڈ کے لیے فائلیں AirDrop، Files، Mail یا زپ آرکائیو کے ذریعے بھیجیں۔"
+    }
+   ],
+   "guidesTitle": "مارکیٹ پلیس گائیڈز",
+   "guides": [
+    {
+     "href": "/ur/blog/amazon-product-photo-specs-2026/",
+     "label": "2026 میں Amazon پروڈکٹ کی تصویر کی ضروریات"
+    },
+    {
+     "href": "/ur/blog/shopify-product-image-size-2026/",
+     "label": "Shopify پروڈکٹ امیج سائز 2026: کیوں 2048 × 2048 px محفوظ انتخاب ہے"
+    },
+    {
+     "href": "/ur/blog/ebay-product-photo-requirements-2026/",
+     "label": "eBay تصویر کے تقاضے 2026: سائز، قواعد اور فہرست کو بلاک کیا جاتا ہے۔"
+    },
+    {
+     "href": "/ur/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "ایک ہی وقت میں متعدد بازاروں کے لیے مصنوعات کی تصاویر کا سائز تبدیل کرنے کا طریقہ"
+    }
+   ]
+  }
+ },
+ "zh": {
+  "seo-filenames": {
+   "examplesTitle": "一件商品，五张图片，五个整洁的文件名",
+   "examplesIntro": "您只需输入一次商品名称，并为每张照片选择一个方向标签。photoZseo 会结合两者生成文件名，让同一商品的所有图片遵循相同的命名规则。",
+   "examplesHead": [
+    "方向标签",
+    "文件名"
+   ],
+   "examples": [
+    [
+     "正面",
+     "blue-leather-bag-front.webp"
+    ],
+    [
+     "背面",
+     "blue-leather-bag-back.webp"
+    ],
+    [
+     "侧面",
+     "blue-leather-bag-side.webp"
+    ],
+    [
+     "细节",
+     "blue-leather-bag-detail.webp"
+    ],
+    [
+     "顶部",
+     "blue-leather-bag-top.webp"
+    ]
+   ],
+   "examplesNote": "与 IMG_0421.jpg 对比一下：描述性、以连字符分隔的小写文件名，能在有人打开图片之前，就让搜索引擎和您的团队知道图片内容。",
+   "faqTitle": "SEO 文件名：常见问题",
+   "faqs": [
+    {
+     "q": "我需要手动重命名每张照片吗？",
+     "a": "不需要。您只需输入一次商品名称，并为每张照片选择方向标签（正面、背面、侧面、细节或顶部），photoZseo 就会以统一的小写、连字符分隔格式生成文件名。"
+    },
+    {
+     "q": "非英文的商品名称会怎样处理？",
+     "a": "支持土耳其语、阿拉伯语、日语、印地语及其他文字。字符会被规范化，必要时会转写为拉丁字母，以确保文件名对各平台和爬虫安全。"
+    },
+    {
+     "q": "导出时文件名会随照片保留吗？",
+     "a": "会。无论您发送到 AirDrop、Shopify、电子邮件还是“文件”应用，SEO 文件名都会随文件一起传递。"
+    },
+    {
+     "q": "也会生成 Alt 文本吗？",
+     "a": "会。描述性 Alt 文本由您的商品名称、方向标签和场景生成，一步即可兼顾无障碍访问和搜索可见性。"
+    }
+   ],
+   "guidesTitle": "深入了解",
+   "guides": [
+    {
+     "href": "/zh/blog/how-to-name-product-photos-for-seo/",
+     "label": "如何为 SEO 命名产品照片（附示例）"
+    },
+    {
+     "href": "/zh/blog/product-image-alt-text-examples/",
+     "label": "产品图片的替代文本：12 个示例和一个简单的公式"
+    },
+    {
+     "href": "/zh/blog/product-photo-seo-2026/",
+     "label": "产品照片SEO 2026：Google和ChatGPT实际读取的13个字段"
+    }
+   ]
+  },
+  "platform-presets": {
+   "examplesTitle": "同一张图片，不同平台的规则",
+   "examplesIntro": "每个电商平台的要求各不相同。预设会同时应用尺寸、宽高比、格式、压缩和文件名，让您不必每次都去查数值。",
+   "examplesHead": [
+    "电商平台",
+    "要求"
+   ],
+   "examples": [
+    [
+     "Amazon",
+     "Amazon：2000×2000 图片"
+    ],
+    [
+     "Etsy",
+     "Etsy：3:4 宽高比"
+    ],
+    [
+     "TikTok Shop",
+     "TikTok Shop：1:1 宽高比"
+    ]
+   ],
+   "examplesNote": "这些只是 46 个预设中的示例。规则会变化，因此每个版本都会更新应用内各平台的尺寸、格式和文件大小设置。",
+   "faqTitle": "平台预设：常见问题",
+   "faqs": [
+    {
+     "q": "支持多少个电商平台？",
+     "a": "共有 46 个平台预设，包括 Amazon、Etsy、Shopify、eBay、Walmart、TikTok Shop 和 Instagram。"
+    },
+    {
+     "q": "规格会保持最新吗？",
+     "a": "应用的每个版本都会更新每个电商平台的尺寸、格式和文件大小规则，让您不必依赖过时的指南。"
+    },
+    {
+     "q": "可以一次为多个电商平台导出同一张图片吗？",
+     "a": "可以。您可以一次性为多个平台导出同一张图片，结果会打包为 zip，随时可上传。"
+    },
+    {
+     "q": "如何把文件导入我的店铺？",
+     "a": "可导出为 CSV、XLSX 或 DOCX 格式用于 Shopify，也可通过 AirDrop、“文件”、邮件或 zip 压缩包发送，以便批量上传。"
+    }
+   ],
+   "guidesTitle": "电商平台指南",
+   "guides": [
+    {
+     "href": "/zh/blog/amazon-product-photo-specs-2026/",
+     "label": "2026年Amazon产品照片要求"
+    },
+    {
+     "href": "/zh/blog/shopify-product-image-size-2026/",
+     "label": "Shopify 产品图片尺寸 2026：为什么 2048 × 2048 px 是安全的选择"
+    },
+    {
+     "href": "/zh/blog/ebay-product-photo-requirements-2026/",
+     "label": "2026 年 eBay 照片要求：尺寸、规则以及哪些内容会被屏蔽"
+    },
+    {
+     "href": "/zh/blog/resize-product-photos-multiple-marketplaces/",
+     "label": "如何同时调整多个市场的产品照片大小"
+    }
+   ]
+  }
+ }
+}

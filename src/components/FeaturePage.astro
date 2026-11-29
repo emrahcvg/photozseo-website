@@ -1,7 +1,7 @@
 ---
 import type { Lang } from '../i18n/ui';
 import { useTranslations, defaultLang } from '../i18n/ui';
-import { FEATURE_EXTRA } from '../i18n/feature-extra';
+import { getFeatureExtra } from '../i18n/feature-extra';
 
 interface Props {
   slug: 'seo-filenames' | 'platform-presets';
@@ -13,8 +13,7 @@ const t = useTranslations(lang);
 const prefix = lang === defaultLang ? '' : `/${lang}`;
 
 const key = (suffix: string) => `feature.${slug}.${suffix}` as any;
-// Ek içerik şimdilik yalnızca İngilizce (çeviriler ayrı turda).
-const extra = lang === defaultLang ? FEATURE_EXTRA[slug] : undefined;
+const extra = getFeatureExtra(lang, slug);
 ---
 
 <section class="feat-hero">
