@@ -96,6 +96,19 @@ const fullTitle = title.includes('photoZseo') ? title : `${title} | photoZseo`;
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <link rel="alternate" type="application/rss+xml" title="photoZseo Blog" href="/rss.xml" />
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+      gtag('set', 'url_passthrough', false);
+      gtag('js', new Date());
+    </script>
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQS69CCV"></script>
     <script type="application/ld+json" set:html={JSON.stringify(siteJsonLd)} />
     <slot name="head" />
   </head>
