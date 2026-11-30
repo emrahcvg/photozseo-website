@@ -84,6 +84,7 @@ photoZseo for Chrome is a separate desktop product, not the iPhone & iPad app: a
 
 ## Optional
 
+- [Full text version](https://photozseo.com/llms-full.txt): This file plus the complete text of every English guide.
 - [Machine-readable summary](https://photozseo.com/ai/summary.json): Product facts as JSON.
 - [Machine-readable FAQ](https://photozseo.com/ai/faq.json): Common questions and answers as JSON.
 - [Machine-readable service description](https://photozseo.com/ai/service.json): Capabilities and requirements as JSON.
