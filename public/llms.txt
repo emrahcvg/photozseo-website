@@ -2,7 +2,7 @@
 
 > photoZseo (App Store name: "photoZseo: SEO Product Photo") is an iPhone and iPad app for online sellers. It turns one product photo into marketplace-ready images and listing text for 46 marketplaces: it resizes, compresses and SEO-renames photos, removes backgrounds on the device, fills in titles, descriptions, tags and alt text, and exports CSV/XLSX listing files. Free to download on the App Store with a free plan; paid plans from $9.99/month. Requires iOS / iPadOS 17 or later. Not available for Android or Mac.
 
-Last updated: 2026-11-26. All prices in USD; the App Store shows local prices.
+Last updated: 2026-11-30. All prices in USD; the App Store shows local prices.
 
 ## Key facts
 
@@ -15,7 +15,7 @@ Last updated: 2026-11-26. All prices in USD; the App Store shows local prices.
 - SEO: 13 fields (SEO title, slug, file name, category, meta description, description, alt text, 4 tags, keywords, barcode) in 15 languages. On iOS 26 with Apple Intelligence the text is written by Apple's on-device Foundation Models; on iOS 17–25 by on-device image analysis and templates.
 - Background removal: on-device (Apple Vision); transparent PNG, white or custom color; batch.
 - Other: EXIF editor (GPS removed on export by default), JPEG/PNG/WebP, B2B PDF quote builder (VAT, IBAN, Incoterms, HS codes, e-signature), Shopify product push, iCloud Drive sync, teams.
-- Privacy: photos are processed on the device, no ads, no advertising ID; anonymous usage analytics (Firebase) can be turned off in Settings. Subscriptions via App Store / RevenueCat.
+- Privacy: photos are processed on the device, no ads, no advertising ID; anonymous usage analytics (Firebase) can be turned off in Settings. The website uses Google Analytics only after cookie consent (denied by default). Subscriptions via App Store / RevenueCat.
 - Works offline except publishing (Shopify), iCloud sync and purchases.
 
 ## Pricing
@@ -71,9 +71,6 @@ photoZseo for Chrome is a separate desktop product, not the iPhone & iPad app: a
 - No account and no photoZseo backend; library stored locally in IndexedDB. Background removal is not included (it is in the iPhone & iPad app).
 - Pricing: Free (5 products, 10 new images per day, 4 image sizes). Pro $7.99/month or $59/year (3 devices); Team $129/year (10 devices). Billed by Dodo Payments.
 
-## Online stores
-
-
 ## Legal
 
 - [Privacy Policy](https://photozseo.com/privacy)
@@ -84,3 +81,10 @@ photoZseo for Chrome is a separate desktop product, not the iPhone & iPad app: a
 ## Sitemaps
 
 - [Sitemap index](https://photozseo.com/sitemap-index.xml)
+
+## Optional
+
+- [Machine-readable summary](https://photozseo.com/ai/summary.json): Product facts as JSON.
+- [Machine-readable FAQ](https://photozseo.com/ai/faq.json): Common questions and answers as JSON.
+- [Machine-readable service description](https://photozseo.com/ai/service.json): Capabilities and requirements as JSON.
+- [RSS feed](https://photozseo.com/rss.xml): Blog updates.
