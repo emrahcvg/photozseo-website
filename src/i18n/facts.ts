@@ -4,7 +4,7 @@
 
 import { APP_STORE_ID, APP_STORE_URL } from './meta';
 
-export const FACTS_UPDATED = '2026-11-26';
+export const FACTS_UPDATED = '2026-11-30';
 
 export const APP = {
   name: 'photoZseo',
@@ -86,6 +86,7 @@ export function appJsonLd(pageUrl: string, description: string, featureList?: st
     ...(featureList ? { featureList } : {}),
     offers: offersJsonLd(),
     publisher: { '@id': 'https://photozseo.com/#org' },
+    author: { '@id': 'https://photozseo.com/#org' },
     dateModified: FACTS_UPDATED,
   };
 }

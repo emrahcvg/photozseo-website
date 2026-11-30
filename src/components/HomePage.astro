@@ -1,7 +1,8 @@
 ---
 import { defaultLang, type Lang } from '../i18n/ui';
 import { getHomeContent, enHomeContent, HOME_UPDATED_LANGS } from '../i18n/home';
-import { PLANS, usd, appJsonLd, TRIAL_DAYS } from '../i18n/facts';
+import { PLANS, usd, appJsonLd, TRIAL_DAYS, FACTS_UPDATED } from '../i18n/facts';
+import { ABOUT_BLOCK } from '../i18n/home-about';
 import { APP_STORE_URL, DOWNLOAD_URL } from '../i18n/meta';
 import { EXT_NAV, CHROME_ICON } from '../i18n/extension';
 import ExtensionCallout from './ExtensionCallout.astro';
@@ -23,6 +24,8 @@ const c = getHomeContent(lang);
 const isUpdated = HOME_UPDATED_LANGS.includes(lang);
 const pr = isUpdated && c.pricing.plans.length === PLANS.length ? c.pricing : enHomeContent.pricing;
 const prefix = lang === defaultLang ? '' : `/${lang}`;
+const about = ABOUT_BLOCK[lang] ?? ABOUT_BLOCK.en;
+const updatedLabel = new Date(`${FACTS_UPDATED}T00:00:00Z`).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 const features = c.features.items.map((item, idx) => ({
   n: String(idx + 1).padStart(2, '0'),
@@ -124,6 +127,19 @@ const features = c.features.items.map((item, idx) => ({
 <!-- Chrome extension -->
 <ExtensionCallout lang={lang} variant="home" />
 
+<!-- About / definition -->
+<section id="about" class="about-block">
+  <div class="container">
+    <div class="about-inner" data-reveal>
+      <h2 class="section-title">{about.h2}</h2>
+      <p class="about-text">{about.p}</p>
+      <p class="about-meta">
+        <span>{about.by}</span> · <span>{about.updated}: <time datetime={FACTS_UPDATED}>{updatedLabel}</time></span>
+      </p>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq" class="faq">
   <div class="container">
@@ -134,7 +150,7 @@ const features = c.features.items.map((item, idx) => ({
     <div class="faq-list">
       {c.faq.items.map((item) => (
         <details data-reveal>
-          <summary>{item.q}</summary>
+          <summary><h3 class="faq-q">{item.q}</h3></summary>
           <p>{item.a}</p>
         </details>
       ))}
@@ -364,6 +380,11 @@ const features = c.features.items.map((item, idx) => ({
     display: flex; justify-content: space-between; align-items: center; gap: 12px;
   }
   summary::-webkit-details-marker { display: none; }
+  .faq-q { font: inherit; margin: 0; }
+  .about-block { padding: 64px 0 24px; }
+  .about-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+  .about-text { color: var(--text-muted); font-size: 17px; line-height: 1.7; margin-top: 14px; }
+  .about-meta { color: var(--text-muted); font-size: 13px; margin-top: 16px; opacity: 0.8; }
   summary::after {
     content: '+'; color: var(--accent); font-size: 24px; line-height: 1; flex-shrink: 0;
     transition: transform .15s ease;
