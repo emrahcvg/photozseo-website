@@ -1,7 +1,8 @@
 User-agent: *
 Allow: /
 # Online mağaza geçici olarak askıda
-Disallow: /market
+Disallow: /market$
+Disallow: /market/
 Disallow: /store/
 
 # AI / LLM crawlers — explicitly welcomed (content is public product listings).

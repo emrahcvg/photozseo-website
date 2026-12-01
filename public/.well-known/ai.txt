@@ -2,7 +2,8 @@
 # Public marketing, documentation and blog content may be read, summarized and cited with attribution.
 User-Agent: *
 Allow: /
-Disallow: /market
+Disallow: /market$
+Disallow: /market/
 Disallow: /store/
 Disallow: /api/
 Summary: https://photozseo.com/ai/summary.json
