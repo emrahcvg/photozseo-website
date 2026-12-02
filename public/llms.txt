@@ -37,6 +37,19 @@ Last updated: 2026-11-30. All prices in USD; the App Store shows local prices.
 - [Support](https://photozseo.com/support): Help and contact (support@photozseo.com).
 - Other languages: every page above (and the blog) is also available under a language prefix — /tr/ (Turkish; main pages written natively, blog machine-translated) and machine-translated /de/, /es/, /fr/, /it/, /pt/, /pl/, /ja/, /ko/, /zh/, /ar/, /hi/, /fa/, /ur/ — e.g. [/tr/pricing](https://photozseo.com/tr/pricing), [/de/pricing](https://photozseo.com/de/pricing). The English pages are the reference version.
 
+## Video tutorials
+
+- [All video tutorials](https://photozseo.com/tutorials): Nine short videos (75–100 s each, English narration, subtitles in 15 languages) covering every menu of the iPhone and iPad app. Each page has the embedded YouTube video, chapters, a step image per chapter and the full transcript.
+- [Projects Home Screen – Every Menu Explained (iPhone & iPad)](https://photozseo.com/tutorials/projects-home-screen): A complete walkthrough of the photoZseo Projects home screen, the place where every product you photograph lives.
+- [Inside a Project – Photos, Product Data, SEO & Export Check](https://photozseo.com/tutorials/product-project-photos-seo): Everything inside a photoZseo project: the photo grid, the product info card, and the All Push Data editor with its Product, Media, SEO, Shipping and Trade tabs.
+- [Remove Product Photo Backgrounds on iPhone (Single & Batch)](https://photozseo.com/tutorials/remove-product-photo-background): How to clean up product photos in photoZseo: the photo menu, the full-screen viewer, and background removal powered by Apple's Vision technology, one photo at a time or in batches.
+- [Make Product Stories for WhatsApp & Instagram on iPhone](https://photozseo.com/tutorials/product-stories-whatsapp-instagram): Turn any product into a shareable story with photoZseo's Story composer: image or video, 9:16, 1:1 or 3:4, Ken Burns motion, effects, slogans and auto stickers, then share from the iOS share sheet.
+- [B2B Quotes & Proforma Invoices on iPhone (PDF + Online Approval)](https://photozseo.com/tutorials/b2b-quotes-proforma-invoices): Sell wholesale from your iPhone: collect products in a cart, add the customer, set quantities, volume pricing, VAT, Incoterms and bank details, then issue a Quote or a Proforma Invoice as a PDF, or send an online approval link.
+- [Export Product Listings to Amazon, Shopify, eBay & More (CSV / XLSX)](https://photozseo.com/tutorials/export-listings-amazon-shopify-ebay): How to export a product from photoZseo: pass the Export Safety Check, pick your platforms from 49 export targets, choose CSV, XLSX or both, and get one file per platform plus renamed photos, ready to share or save to Files. Also: the catalog PDF, Export Platforms settings and Capture Formats.
+- [Print Barcode Labels on Avery Sheets from iPhone (EAN-13, Code 128)](https://photozseo.com/tutorials/print-barcode-labels-avery): How to print barcode labels with photoZseo: generate an EAN-13 barcode, pick products from a customer, choose an Avery format, select the fields to print, set quantities, then share or AirPrint the PDF. Plus Label Defaults.
+- [Settings – Camera, AI Enhancements, Shopify & Team Workplace](https://photozseo.com/tutorials/settings-camera-ai-shopify): A tour of photoZseo's Settings for shooting, enhancing and selling: Camera & Capture helpers, Fast Capture Mode, AI & Enhancements, Publish & Sell (export platforms, marketplace defaults, online store, Shopify) and Workplace for teams.
+- [Settings – Business Profile, Watermark, iCloud Sync & Data](https://photozseo.com/tutorials/settings-business-profile-data): The business and data side of photoZseo's Settings: Business Profile, Sender Profile, Watermark Logo, documents, iCloud Sync, appearance and language, App Lock, Recently Deleted, storage and import, subscription, and erasing data or deleting your account.
+
 ## Guides (blog)
 
 - [photoZseo is now on the App Store](https://photozseo.com/blog/photozseo-now-on-app-store): Launch announcement, features, pricing and requirements (26 November 2026).
@@ -81,6 +94,7 @@ photoZseo for Chrome is a separate desktop product, not the iPhone & iPad app: a
 ## Sitemaps
 
 - [Sitemap index](https://photozseo.com/sitemap-index.xml)
+- [Video sitemap](https://photozseo.com/video-sitemap.xml)
 
 ## Optional
 

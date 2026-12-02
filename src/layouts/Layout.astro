@@ -6,6 +6,7 @@ import { ORG_JSONLD, WEBSITE_JSONLD } from '../i18n/facts';
 import { NAV_EXTRA } from '../i18n/pages/nav';
 import { FOOTER_UI } from '../i18n/footer-ui';
 import { EXT_NAV, CHROME_ICON } from '../i18n/extension';
+import { TUTORIALS_UI } from '../i18n/tutorials-ui';
 
 interface Props {
   title: string;
@@ -123,6 +124,7 @@ const fullTitle = title.includes('photoZseo') ? title : `${title} | photoZseo`;
           <a href={`${prefix}/#features`}>{c.nav.features}</a>
           <a href={NAV_EXTRA[lang]?.has.pricing ? `${prefix}/pricing` : `${prefix}/#pricing`}>{c.nav.pricing}</a>
           <a href={lnSizes.href}>{fu.guides}</a>
+          <a href={`${prefix}/tutorials`}>{TUTORIALS_UI[lang].nav}</a>
           {blogLangs.has(lang) && <a href={`${prefix}/blog`}>{c.nav.blog}</a>}
           <a href={`${prefix}/support`}>{c.nav.support}</a>
         </div>
@@ -173,6 +175,7 @@ const fullTitle = title.includes('photoZseo') ? title : `${title} | photoZseo`;
           <div class="footer-col">
             <h2>{fu.resources}</h2>
             {blogLangs.has(lang) ? <a href={`${prefix}/blog`}>{c.nav.blog}</a> : <a href="/blog">Blog</a>}
+            <a href={`${prefix}/tutorials`}>{TUTORIALS_UI[lang].nav}</a>
             <a href={lnSizes.href}>{lnSizes.label}</a>
             <a href={lnAlt.href}>{lnAlt.label}</a>
           </div>

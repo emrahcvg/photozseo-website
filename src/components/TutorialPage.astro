@@ -1,0 +1,126 @@
+---
+import { type Lang, defaultLang } from '../i18n/ui';
+import { TUTORIALS_UI } from '../i18n/tutorials-ui';
+import { APP_STORE_URL } from '../i18n/meta';
+import { TUTORIALS, SITE, loc, hubPath, videoPath, imgBase, ytHl, ytCc, clock, minutesLabel, videoJsonLd, prefixFor, type Tutorial } from '../lib/tutorials';
+
+interface Props { video: Tutorial; lang: Lang }
+const { video, lang } = Astro.props;
+const u = TUTORIALS_UI[lang];
+const l = loc(video, lang);
+const img = imgBase(video.slug);
+const idx = TUTORIALS.findIndex((v) => v.slug === video.slug);
+const prev = TUTORIALS[idx - 1];
+const next = TUTORIALS[idx + 1];
+const pageUrl = `${SITE}${videoPath(lang, video.slug)}`;
+const homeUrl = `${SITE}${prefixFor(lang)}/`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    videoJsonLd(video, lang),
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'photoZseo', item: homeUrl },
+        { '@type': 'ListItem', position: 2, name: u.nav, item: `${SITE}${hubPath(lang)}` },
+        { '@type': 'ListItem', position: 3, name: l.title, item: pageUrl },
+      ],
+    },
+  ],
+};
+const partLabel = u.part.replace('{n}', String(video.n));
+---
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+<article class="tut">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={`${prefixFor(lang)}/`}>photoZseo</a><span aria-hidden="true">›</span>
+      <a href={hubPath(lang)}>{u.nav}</a><span aria-hidden="true">›</span>
+      <span>{partLabel}</span>
+    </nav>
+    <p class="kicker">{partLabel} · {minutesLabel(lang, video.duration)} · {u.subtitles}</p>
+    <h1>{l.title}</h1>
+    <p class="summary">{l.summary}</p>
+
+    <div class="yt" data-id={video.youtubeId} data-hl={ytHl(lang)} data-cc={lang === defaultLang ? '' : ytCc(lang)} data-title={l.fullTitle}>
+      <button type="button" class="yt-play" aria-label={`${u.play}: ${l.title}`}>
+        <img src={`${img}/cover.webp`} alt={l.fullTitle} width="1280" height="720" fetchpriority="high" decoding="async" />
+        <span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+      </button>
+    </div>
+    <p class="yt-link"><a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} rel="noopener" target="_blank">{u.watchYt} ↗</a></p>
+
+    <section class="chapters" aria-labelledby="ch-h">
+      <h2 id="ch-h">{u.chapters}</h2>
+      <ol>
+        {video.chapters.map((c, i) => (
+          <li><a href={`?t=${c.t}`} data-seek={c.t}><time datetime={`PT${c.t}S`}>{clock(c.t)}</time> {l.chapters[i]}</a></li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="steps" aria-labelledby="st-h">
+      <h2 id="st-h">{u.steps}</h2>
+      {video.chapters.map((c, i) => (
+        <div class="step">
+          <h3><a href={`?t=${c.t}`} data-seek={c.t}><span class="num">{i + 1}</span>{l.chapters[i]}</a></h3>
+          <figure>
+            <img src={`${img}/step-${String(i + 1).padStart(2, '0')}.webp`} alt={`${l.chapters[i]} – ${l.title}`} width="1280" height="720" loading="lazy" decoding="async" />
+          </figure>
+          {l.transcript[i] && <p>{l.transcript[i]}</p>}
+        </div>
+      ))}
+    </section>
+
+    <nav class="pager" aria-label={u.all}>
+      {prev ? <a class="pg prev" href={videoPath(lang, prev.slug)}><small>← {u.prev}</small>{loc(prev, lang).title}</a> : <span />}
+      {next ? <a class="pg next" href={videoPath(lang, next.slug)}><small>{u.next} →</small>{loc(next, lang).title}</a> : <span />}
+    </nav>
+    <p class="all"><a href={hubPath(lang)}>{u.all}</a></p>
+
+    <section class="cta">
+      <h2>{u.ctaTitle}</h2>
+      <p>{u.ctaText}</p>
+      <a class="btn-store" href={APP_STORE_URL} rel="noopener">App Store</a>
+    </section>
+  </div>
+</article>
+<script is:inline src="/tutorial-player.js" defer></script>
+
+<style>
+  .tut { color: var(--text); }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 24px 72px; }
+  .crumbs { display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--text-dim); margin-bottom: 18px; }
+  .crumbs a { color: var(--text-muted); }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--accent); }
+  h1 { font-size: clamp(28px, 4.4vw, 46px); line-height: 1.1; letter-spacing: -.02em; margin: 10px 0 14px; overflow-wrap: anywhere; }
+  .summary { font-size: 18px; line-height: 1.6; color: var(--text-muted); margin-bottom: 26px; }
+  .yt { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid var(--border); }
+  .yt-play { all: unset; cursor: pointer; display: block; width: 100%; height: 100%; position: relative; }
+  .yt-play img, .yt :global(iframe) { width: 100%; height: 100%; display: block; border: 0; object-fit: cover; }
+  .yt-btn { position: absolute; inset: 0; display: grid; place-items: center; transition: transform .15s ease; }
+  .yt-play:hover .yt-btn, .yt-play:focus-visible .yt-btn { transform: scale(1.08); }
+  .yt-play:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+  .yt-link { margin: 10px 0 0; font-size: 14px; }
+  .yt-link a, .chapters a, .all a { color: var(--accent); }
+  h2 { font-size: 24px; margin: 44px 0 14px; letter-spacing: -.01em; }
+  .chapters ol { list-style: none; display: grid; gap: 6px; }
+  .chapters time { font-family: var(--font-mono); color: var(--text-dim); margin-inline-end: 10px; font-size: 14px; }
+  .step { margin: 0 0 34px; }
+  .step h3 { font-size: 19px; margin-bottom: 12px; }
+  .step h3 a { color: var(--text); display: inline-flex; gap: 10px; align-items: baseline; }
+  .num { display: inline-grid; place-items: center; min-width: 26px; height: 26px; border-radius: 8px; background: rgba(79,209,197,.14); color: var(--accent); font-size: 14px; }
+  .step figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; }
+  .step p { margin-top: 12px; color: var(--text-muted); line-height: 1.7; }
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pg { display: block; padding: 16px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); color: var(--text); }
+  .pg small { display: block; color: var(--text-dim); margin-bottom: 4px; }
+  .pg.next { text-align: end; }
+  .all { margin-top: 16px; text-align: center; }
+  .cta { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--border); background: var(--bg-card); text-align: center; }
+  .cta h2 { margin: 0 0 8px; }
+  .cta p { color: var(--text-muted); margin-bottom: 18px; }
+  .btn-store { display: inline-block; padding: 12px 26px; border-radius: 14px; background: #fff; color: #0B0E1A; font-weight: 600; }
+  @media (max-width: 640px) { .pager { grid-template-columns: 1fr; } .pg.next { text-align: start; } .wrap { padding-top: 32px; } }
+</style>

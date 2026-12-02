@@ -1,0 +1,18 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import TutorialPage from '../../../components/TutorialPage.astro';
+import { languages, defaultLang, type Lang } from '../../../i18n/ui';
+import { TUTORIALS, loc, imgBase } from '../../../lib/tutorials';
+
+export function getStaticPaths() {
+  const langs = Object.keys(languages).filter((l) => l !== defaultLang);
+  return langs.flatMap((lang) => TUTORIALS.map((video) => ({ params: { lang, slug: video.slug }, props: { video } })));
+}
+
+const { video } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const l = loc(video, lang);
+---
+<Layout title={`${l.title} | photoZseo`} description={l.summary} lang={lang} ogImage={`${imgBase(video.slug)}/og.jpg`}>
+  <TutorialPage video={video} lang={lang} />
+</Layout>

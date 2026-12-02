@@ -1,0 +1,17 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import TutorialHub from '../../../components/TutorialHub.astro';
+import { languages, defaultLang, type Lang } from '../../../i18n/ui';
+import { TUTORIALS_UI } from '../../../i18n/tutorials-ui';
+import { imgBase, TUTORIALS } from '../../../lib/tutorials';
+
+export function getStaticPaths() {
+  return Object.keys(languages).filter((l) => l !== defaultLang).map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const u = TUTORIALS_UI[lang];
+---
+<Layout title={u.hubTitle} description={u.hubDesc} lang={lang} ogImage={`${imgBase(TUTORIALS[0].slug)}/og.jpg`}>
+  <TutorialHub lang={lang} />
+</Layout>
