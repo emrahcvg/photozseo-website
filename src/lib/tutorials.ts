@@ -40,7 +40,7 @@ export function videoJsonLd(v: Tutorial, lang: Lang) {
     name: l.fullTitle,
     description: l.summary,
     thumbnailUrl: [`${img}/cover-16x9.jpg`, `${img}/cover-4x3.jpg`, `${img}/cover-1x1.jpg`],
-    uploadDate: v.uploadDate,
+    uploadDate: v.uploadDate.includes('T') ? v.uploadDate : `${v.uploadDate}T12:00:00+03:00`,
     duration: isoDuration(v.duration),
     embedUrl: `https://www.youtube.com/embed/${v.youtubeId}`,
     url,
